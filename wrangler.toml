@@ -1,0 +1,8 @@
+name = "hub-assistente-ifba"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hub-assistente-db"
+database_id = "5bc0adad-2b6d-4829-9c7e-db380a89140b"

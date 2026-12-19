@@ -1,0 +1,14 @@
+{
+  "name": "hub-assistente-ifba",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "logs": "wrangler d1 execute hub-assistente-db --remote --command \"SELECT id, created_at, intent, message FROM query_logs ORDER BY id DESC LIMIT 30;\""
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

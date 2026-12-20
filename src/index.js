@@ -303,6 +303,10 @@ export default {
       return json({ ok: true, sessionId: body.sessionId || crypto.randomUUID() });
     }
 
+    if (request.method === 'POST' && path.endsWith('/api/assistant/context/clear')) {
+      return json({ ok: true });
+    }
+
     if (request.method === 'POST' && path.endsWith('/api/assistant/feedback')) {
       const body = await request.json().catch(() => ({}));
       if (env.DB) {

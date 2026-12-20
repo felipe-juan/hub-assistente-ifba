@@ -1,16 +1,43 @@
 {
-  "version": "2.0.50",
-  "updatedAt": "2026-08-11",
-  "period": "2026.2",
+  "version": "2.0.51",
+  "updatedAt": "2026-12-20",
+  "period": "2027.1",
+  "scheduleStatus": "preliminar",
+  "isPreliminary": true,
+  "scheduleNotice": "Prévia (16/12/2026) do quadro de horários BSI 2027.1 — salas ainda não informadas; horários e salas podem sofrer ajustes antes do início das aulas.",
   "source": {
-    "file": "https://ifbaedubr-my.sharepoint.com/:x:/g/personal/rodrigobonfim_ifba_edu_br/IQCqjeOoMcvWQoiikRSUwWOxAZSOwJaih1qWmWFq5Vxa73Y",
-    "version": "Versão 2",
-    "published_at": "2026-07-28",
-    "sha256": "ec6000abd72154f3675147a20b74f0ef02eda5fb7bcea59da8b00fa2fad10f16",
-    "professor_cards": 28,
-    "class_professor_records": 60
+    "file": "Horarios_Sistemas_de_Informacao_2027_1_Completo_Acessivel.xlsx",
+    "sheet": "Sistemas de Informação 2027.1",
+    "version": "Prévia (16/12/2026)",
+    "status": "preliminar",
+    "isPreliminary": true,
+    "roomsStatus": "nao_informada",
+    "published_at": "2026-12-16",
+    "sha256": "c24d90968e7fd46a38f07ad8875530e56267c9f51b2618359060a7f22f89bfb1",
+    "professor_cards": 30,
+    "class_professor_records": 60,
+    "unique_offerings": 54
   },
   "professors": [
+    {
+      "name": "Adeid Rodrigues Santos Silva",
+      "email": "",
+      "identifier": "adeid",
+      "semesters": [
+        "8º semestre"
+      ],
+      "classes": [
+        [
+          "Meio Ambiente",
+          "8º semestre",
+          "quinta-feira",
+          "18h30–20h10 e 20h20–22h",
+          "Sala não informada",
+          "SISV75 - 246 - 2027.1",
+          4
+        ]
+      ]
+    },
     {
       "name": "Alexandro dos Santos Silva",
       "email": "alexandrossilva@ifba.edu.br",
@@ -23,16 +50,39 @@
         [
           "Linguagem de Programação II",
           "3º semestre",
-          "segunda-feira",
+          "quarta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H108"
+          "Sala não informada",
+          "SISV05 - 1288 - 2027.1",
+          4
         ],
         [
           "Programação Web II",
           "5º semestre",
-          "terça-feira",
+          "segunda-feira",
           "18h30–20h10 e 20h20–22h",
-          "H205"
+          "Sala não informada",
+          "TEC30 - 1288 - 2027.1",
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Aline Silva Costa",
+      "email": "alinecosta@ifba.edu.br",
+      "identifier": "aline",
+      "semesters": [
+        "6º semestre"
+      ],
+      "classes": [
+        [
+          "Inteligência Artificial",
+          "6º semestre",
+          "segunda-feira",
+          "18h30–20h10 e 20h20–22h",
+          "Sala não informada",
+          "SISV68 - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -50,14 +100,18 @@
           "1º semestre",
           "quinta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H204"
+          "Sala não informada",
+          "MATV13 - 1288 - 2027.1",
+          4
         ],
         [
           "Matemática Discreta II",
           "2º semestre",
           "sexta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H008"
+          "Sala não informada",
+          "MATV14 - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -67,37 +121,35 @@
       "identifier": "amanda",
       "semesters": [
         "6º semestre",
-        "7º semestre",
-        "8º semestre"
+        "7º semestre"
       ],
       "classes": [
         [
+          "Atividades Curriculares de Extensão III",
+          "6º semestre",
+          "segunda-feira e terça-feira",
+          "16h40–18h20",
+          "Sala não informada",
+          "EXT39 - 1288 - 2027.1",
+          4
+        ],
+        [
           "Gestão de Projetos",
           "6º semestre",
-          "quarta-feira",
+          "terça-feira",
           "18h30–20h10 e 20h20–22h",
-          "H213"
-        ],
-        [
-          "Gestão e Governança de TI",
-          "7º semestre",
-          "segunda-feira",
-          "18h30–20h10 e 20h20–22h",
-          "H105"
-        ],
-        [
-          "Gestão de Projetos",
-          "7º semestre",
-          "quarta-feira",
-          "18h30–20h10 e 20h20–22h",
-          "H202"
+          "Sala não informada",
+          "SISV72 - 1288 - 2027.1",
+          4
         ],
         [
           "Sistemas de Apoio à Decisão",
-          "8º semestre",
-          "terça-feira",
+          "7º semestre",
+          "segunda-feira",
           "18h30–20h10 e 20h20–22h",
-          "H107"
+          "Sala não informada",
+          "SISV25 - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -106,31 +158,26 @@
       "email": "andrique.amorim@ifba.edu.br",
       "identifier": "andrique",
       "semesters": [
-        "4º semestre",
-        "5º semestre",
-        "6º semestre"
+        "4º semestre"
       ],
       "classes": [
         [
           "Atividades Curriculares de Extensão I",
           "4º semestre",
-          "quinta-feira e sexta-feira",
+          "quarta-feira e quinta-feira",
           "16h40–18h20",
-          "H205"
+          "Sala não informada",
+          "EXT25 - 1288 - 2027.1",
+          4
         ],
         [
-          "Programação Web",
-          "5º semestre",
+          "Banco de Dados I",
+          "4º semestre",
           "sexta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H205"
-        ],
-        [
-          "Comércio Eletrônico",
-          "6º semestre",
-          "quinta-feira",
-          "18h30–20h10 e 20h20–22h",
-          "H214"
+          "Sala não informada",
+          "SISV10 - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -147,23 +194,29 @@
         [
           "Programação Web I",
           "4º semestre",
-          "segunda-feira",
+          "quarta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H205"
+          "Sala não informada",
+          "TEC23 - 1288 - 2027.1",
+          4
         ],
         [
           "Inteligência Artificial",
           "6º semestre",
-          "sexta-feira",
+          "segunda-feira",
           "18h30–20h10 e 20h20–22h",
-          "H212"
+          "Sala não informada",
+          "SISV68 - 1288 - 2027.1",
+          4
         ],
         [
-          "Interface Homem Máquina",
+          "Interface Homem-Máquina",
           "7º semestre",
-          "quinta-feira",
+          "sexta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H212"
+          "Sala não informada",
+          "SISV19 - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -173,8 +226,7 @@
       "identifier": "camilo",
       "semesters": [
         "1º semestre",
-        "3º semestre",
-        "6º semestre"
+        "3º semestre"
       ],
       "classes": [
         [
@@ -182,21 +234,18 @@
           "1º semestre",
           "segunda-feira",
           "18h30–20h10 e 20h20–22h",
-          "H204"
+          "Sala não informada",
+          "SISV54 - 1288 - 2027.1",
+          4
         ],
         [
           "Sistemas Operacionais",
           "3º semestre",
-          "sábado",
-          "13h50–16h20 e 16h40–17h30",
-          "H211"
-        ],
-        [
-          "Atividades Curriculares de Extensão III",
-          "6º semestre",
-          "segunda-feira e terça-feira",
-          "16h40–18h20",
-          "H106"
+          "terça-feira",
+          "18h30–20h10 e 20h20–22h",
+          "Sala não informada",
+          "SISV07 - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -209,18 +258,22 @@
       ],
       "classes": [
         [
-          "Probabilidade e Estatística",
+          "Probabilidade e Estatística (T4)",
           "3º semestre",
-          "quarta-feira",
+          "segunda-feira e quinta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H108"
+          "Sala não informada",
+          "MATV06 - 1288 - T4 - 2027.1",
+          4
         ],
         [
-          "Probabilidade e Estatística",
+          "Probabilidade e Estatística (T3)",
           "3º semestre",
-          "segunda-feira",
+          "segunda-feira e quinta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H214"
+          "Sala não informada",
+          "MATV06 - 1288 - T3 - 2027.1",
+          4
         ]
       ]
     },
@@ -237,23 +290,29 @@
         [
           "Linguagem de Programação I",
           "2º semestre",
-          "segunda-feira",
+          "quarta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H008"
+          "Sala não informada",
+          "SISV02 - 1288 - 2027.1",
+          4
         ],
         [
           "Estruturas de Dados",
           "3º semestre",
-          "quinta-feira",
-          "18h30–20h10 e 20h20–22h",
-          "H108"
+          "sábado",
+          "13h50–16h20 e 16h40–17h30",
+          "Sala não informada",
+          "SISV06 - 1288 - 2027.1",
+          4
         ],
         [
           "Atividades Curriculares de Extensão II",
           "5º semestre",
-          "segunda-feira e quinta-feira",
+          "quarta-feira e quinta-feira",
           "16h40–18h20",
-          "H214"
+          "Sala não informada",
+          "EXT32 - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -270,23 +329,29 @@
         [
           "Engenharia de Software",
           "6º semestre",
-          "terça-feira",
+          "quarta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H213"
+          "Sala não informada",
+          "SISV20 - 1288 - 2027.1",
+          4
         ],
         [
           "Qualidade de Software",
           "7º semestre",
-          "sexta-feira",
+          "quinta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H105"
+          "Sala não informada",
+          "SISV71 - 1288 - 2027.1",
+          4
         ],
         [
-          "Arquitetura de Software",
+          "Optativa C",
           "8º semestre",
-          "segunda-feira",
+          "terça-feira",
           "18h30–20h10 e 20h20–22h",
-          "H213"
+          "Sala não informada",
+          "OptativaC - 246 - 2027.1",
+          4
         ]
       ]
     },
@@ -304,14 +369,18 @@
           "4º semestre",
           "quinta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H205"
+          "Sala não informada",
+          "SISV18 - 1288 - 2027.1",
+          4
         ],
         [
           "Processo de Desenvolvimento de Software",
           "5º semestre",
-          "sexta-feira",
+          "quarta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H214"
+          "Sala não informada",
+          "SISV64 - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -328,7 +397,18 @@
           "7º semestre",
           "quarta-feira",
           "16h40–18h20",
-          "H106"
+          "Sala não informada",
+          "SUP42 - 1288 - 2027.1",
+          2
+        ],
+        [
+          "Trabalho de Conclusão de Curso I",
+          "7º semestre",
+          "quarta-feira",
+          "16h40–18h20",
+          "Sala não informada",
+          "SISV34 - 246 - 2027.1",
+          2
         ]
       ]
     },
@@ -343,9 +423,11 @@
         [
           "Computador, Ética e Sociedade",
           "2º semestre",
-          "quinta-feira",
-          "18h30–20h10 e 20h20–22h",
-          "H008"
+          "sábado",
+          "13h50–16h20 e 16h40–17h30",
+          "Sala não informada",
+          "SISV56 - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -356,29 +438,35 @@
       "semesters": [
         "4º semestre",
         "5º semestre",
-        "6º semestre"
+        "7º semestre"
       ],
       "classes": [
         [
           "Redes de Computadores",
           "4º semestre",
-          "sexta-feira",
+          "segunda-feira",
           "18h30–20h10 e 20h20–22h",
-          "H202"
+          "Sala não informada",
+          "SISV78 - 1288 - 2027.1",
+          4
         ],
         [
           "Projeto e Administração de Redes",
           "5º semestre",
           "quinta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H202"
+          "Sala não informada",
+          "SISV65 - 1288 - 2027.1",
+          4
         ],
         [
-          "Segurança e Auditoria de Sistemas",
-          "6º semestre",
-          "quarta-feira",
+          "Optativa A",
+          "7º semestre",
+          "terça-feira",
           "18h30–20h10 e 20h20–22h",
-          "H106"
+          "Sala não informada",
+          "OptativaA - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -393,9 +481,11 @@
         [
           "Leitura e Produção de Gêneros Acadêmicos",
           "1º semestre",
-          "sábado",
-          "13h50–16h20 e 16h40–17h30",
-          "H204"
+          "sexta-feira",
+          "18h30–20h10 e 20h20–22h",
+          "Sala não informada",
+          "EDUV26 - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -406,29 +496,35 @@
       "semesters": [
         "2º semestre",
         "6º semestre",
-        "7º semestre"
+        "8º semestre"
       ],
       "classes": [
         [
           "Organização e Arquitetura de Computadores",
           "2º semestre",
-          "sábado",
-          "13h50–16h20 e 16h40–17h30",
-          "H008"
+          "segunda-feira",
+          "18h30–20h10 e 20h20–22h",
+          "Sala não informada",
+          "SISV03 - 1288 - 2027.1",
+          4
         ],
         [
           "Sistemas Distribuídos",
           "6º semestre",
-          "segunda-feira",
-          "18h30–20h10 e 20h20–22h",
-          "H212"
+          "sábado",
+          "13h50–16h20 e 16h40–17h30",
+          "Sala não informada",
+          "SISV79 - 1288 - 2027.1",
+          4
         ],
         [
-          "Segurança de Redes de Computadores",
-          "7º semestre",
+          "Trabalho de Conclusão de Curso II",
+          "8º semestre",
           "terça-feira",
-          "18h30–20h10 e 20h20–22h",
-          "H105"
+          "16h40–18h20",
+          "Sala não informada",
+          "SISV35 - 246 - 2027.1",
+          2
         ]
       ]
     },
@@ -437,8 +533,7 @@
       "email": "liojes@ifba.edu.br",
       "identifier": "liojes",
       "semesters": [
-        "1º semestre",
-        "8º semestre"
+        "1º semestre"
       ],
       "classes": [
         [
@@ -446,14 +541,9 @@
           "1º semestre",
           "quarta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H204"
-        ],
-        [
-          "Trabalho de Conclusão de Curso II",
-          "8º semestre",
-          "segunda-feira",
-          "16h40–18h20",
-          "H206"
+          "Sala não informada",
+          "SISV53 - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -469,16 +559,20 @@
         [
           "Administração",
           "2º semestre",
-          "quarta-feira",
+          "quinta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H008"
+          "Sala não informada",
+          "ADMV06 - 1288 - 2027.1",
+          4
         ],
         [
           "Organização, Sistemas e Métodos",
           "3º semestre",
           "sexta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H211"
+          "Sala não informada",
+          "ADMV02 - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -488,22 +582,55 @@
       "identifier": "luis paulo",
       "semesters": [
         "5º semestre",
-        "6º semestre"
+        "6º semestre",
+        "7º semestre"
       ],
       "classes": [
         [
-          "Complexidade de Algoritmos",
+          "Banco de Dados II",
           "5º semestre",
-          "quarta-feira",
-          "18h30–20h10 e 20h20–22h",
-          "H205"
+          "sábado",
+          "13h50–16h20 e 16h40–17h30",
+          "Sala não informada",
+          "SISV15 - 1288 - 2027.1",
+          4
         ],
         [
           "Programação para Dispositivos Móveis",
           "6º semestre",
-          "sábado",
-          "13h50–16h20 e 16h40–17h30",
-          "H212"
+          "sexta-feira",
+          "18h30–20h10 e 20h20–22h",
+          "Sala não informada",
+          "SISV73 - 1288 - 2027.1",
+          4
+        ],
+        [
+          "Desenvolvimento Distribuído na Internet",
+          "7º semestre",
+          "quarta-feira",
+          "18h30–20h10 e 20h20–22h",
+          "Sala não informada",
+          "SISV76 - 1288 - 2027.1",
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Marcela Alves Pereira",
+      "email": "marcela.pereira@ifba.edu.br",
+      "identifier": "marcela",
+      "semesters": [
+        "7º semestre"
+      ],
+      "classes": [
+        [
+          "Atividades Curriculares de Extensão IV",
+          "7º semestre",
+          "terça-feira e sexta-feira",
+          "16h40–18h20",
+          "Sala não informada",
+          "EXT45 - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -516,11 +643,13 @@
       ],
       "classes": [
         [
-          "Linguagem Brasileira de Sinais - Libras",
+          "Língua Brasileira de Sinais",
           "7º semestre",
-          "sábado",
-          "14h40–16h20 e 16h40–18h20",
-          "H214"
+          "terça-feira",
+          "18h30–20h10 e 20h20–22h",
+          "Sala não informada",
+          "EDUV27 - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -535,9 +664,11 @@
         [
           "Direito Cibernético",
           "3º semestre",
-          "terça-feira",
+          "quinta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H214"
+          "Sala não informada",
+          "HUM17 - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -554,23 +685,29 @@
         [
           "Banco de Dados I",
           "4º semestre",
-          "quarta-feira",
+          "sexta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H211"
+          "Sala não informada",
+          "SISV10 - 1288 - 2027.1",
+          4
         ],
         [
           "Banco de Dados II",
           "5º semestre",
-          "segunda-feira",
-          "18h30–20h10 e 20h20–22h",
-          "H202"
+          "sábado",
+          "13h50–16h20 e 16h40–17h30",
+          "Sala não informada",
+          "SISV15 - 1288 - 2027.1",
+          4
         ],
         [
           "Atividades Curriculares de Extensão IV",
           "7º semestre",
-          "segunda-feira e quarta-feira",
+          "terça-feira e sexta-feira",
           "16h40–18h20",
-          "H101"
+          "Sala não informada",
+          "EXT45 - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -587,7 +724,9 @@
           "2º semestre",
           "terça-feira",
           "18h30–20h10 e 20h20–22h",
-          "H008"
+          "Sala não informada",
+          "MATV15 - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -602,9 +741,11 @@
         [
           "Inglês Aplicado à Computação",
           "1º semestre",
-          "sexta-feira",
-          "18h30–20h10 e 20h20–22h",
-          "H204"
+          "sábado",
+          "13h50–16h20 e 16h40–17h30",
+          "Sala não informada",
+          "EDUV25 - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -613,48 +754,37 @@
       "email": "stenio@ifba.edu.br",
       "identifier": "stenio",
       "semesters": [
-        "4º semestre",
+        "5º semestre",
         "6º semestre",
         "7º semestre"
       ],
       "classes": [
         [
-          "Paradigmas de Linguagens de Programação",
-          "4º semestre",
-          "terça-feira",
+          "Complexidade de Algoritmos",
+          "5º semestre",
+          "sexta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H106"
+          "Sala não informada",
+          "SISV66 - 1288 - 2027.1",
+          4
         ],
         [
           "Segurança da Informação",
           "6º semestre",
           "quinta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H106"
+          "Sala não informada",
+          "TEC37 - 1288 - 2027.1",
+          4
         ],
         [
           "Estágio Supervisionado",
           "7º semestre",
           "quinta-feira",
           "16h40–18h20",
-          "H106"
-        ]
-      ]
-    },
-    {
-      "name": "Thiago Leonardo Bastos da Silva",
-      "email": "thiago.silva@ifba.edu.br",
-      "identifier": "thiago",
-      "semesters": [
-        "2º semestre"
-      ],
-      "classes": [
-        [
-          "Cálculo Diferencial Aplicado à Computação",
-          "2º semestre",
-          "terça-feira",
-          "18h30–20h10 e 20h20–22h",
-          "H202"
+          "Sala não informada",
+          "SISV80 - 246 - 2027.1",
+          2
         ]
       ]
     },
@@ -663,23 +793,17 @@
       "email": "ualacejesus@ifba.edu.br",
       "identifier": "ualace",
       "semesters": [
-        "5º semestre",
-        "6º semestre"
+        "5º semestre"
       ],
       "classes": [
         [
-          "Economia",
+          "Economia (T1)",
           "5º semestre",
-          "sábado",
-          "13h50–16h20 e 16h40–17h30",
-          "H202"
-        ],
-        [
-          "Contabilidade Geral e Custos",
-          "6º semestre",
-          "sexta-feira",
+          "terça-feira",
           "18h30–20h10 e 20h20–22h",
-          "H106"
+          "Sala não informada",
+          "ECOV02 - 1288 - T1 - 2027.1",
+          4
         ]
       ]
     },
@@ -696,7 +820,9 @@
           "4º semestre",
           "terça-feira",
           "18h30–20h10 e 20h20–22h",
-          "H212"
+          "Sala não informada",
+          "ADMV07 - 1288 - 2027.1",
+          4
         ]
       ]
     },
@@ -715,745 +841,2472 @@
           "1º semestre",
           "terça-feira",
           "18h30–20h10 e 20h20–22h",
-          "H204"
+          "Sala não informada",
+          "SISV52 - 1288 - 2027.1",
+          4
         ],
         [
           "Metodologia da Pesquisa Científica",
           "4º semestre",
           "sábado",
           "13h50–16h20 e 16h40–17h30",
-          "H205"
+          "Sala não informada",
+          "SISV60 - 1288 - 2027.1",
+          4
         ],
         [
-          "Inteligência do Negócio",
+          "Optativa D",
           "8º semestre",
           "quarta-feira",
           "18h30–20h10 e 20h20–22h",
-          "H214"
+          "Sala não informada",
+          "OptativaD - 246 - 2027.1",
+          4
         ]
       ]
     }
   ],
   "scheduleEntries": [
     {
-      "discipline": "Introdução à Ciência da Computação",
+      "discipline": "Leitura e Produção de Gêneros Acadêmicos",
+      "offerCode": "EDUV26 - 1288 - 2027.1",
+      "code": "EDUV26",
+      "credits": 4,
       "semester": "1º semestre",
       "semesterNumber": 1,
-      "day": "segunda-feira",
+      "day": "sexta-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H204",
-      "professor": "Camilo Alves Carvalho",
-      "professorIdentifier": "camilo",
-      "professorEmail": "camilocarvalho@ifba.edu.br"
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "João Rodrigues Pinto",
+      "professors": [
+        "João Rodrigues Pinto"
+      ],
+      "professorIdentifier": "joao",
+      "professorIdentifiers": [
+        "joao"
+      ],
+      "professorEmail": "joao_pinto@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Fundamentos de Sistemas de Informação",
+      "offerCode": "SISV52 - 1288 - 2027.1",
+      "code": "SISV52",
+      "credits": 4,
       "semester": "1º semestre",
       "semesterNumber": 1,
       "day": "terça-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H204",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
       "professor": "Viviane Maria Lélis Carvalho",
+      "professors": [
+        "Viviane Maria Lélis Carvalho"
+      ],
       "professorIdentifier": "viviane",
-      "professorEmail": "vivianelelis@ifba.edu.br"
+      "professorIdentifiers": [
+        "viviane"
+      ],
+      "professorEmail": "vivianelelis@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Algoritmo e Programação",
+      "offerCode": "SISV53 - 1288 - 2027.1",
+      "code": "SISV53",
+      "credits": 4,
       "semester": "1º semestre",
       "semesterNumber": 1,
       "day": "quarta-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H204",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
       "professor": "Liojes de Oliveira Carneiro",
+      "professors": [
+        "Liojes de Oliveira Carneiro"
+      ],
       "professorIdentifier": "liojes",
-      "professorEmail": "liojes@ifba.edu.br"
+      "professorIdentifiers": [
+        "liojes"
+      ],
+      "professorEmail": "liojes@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Introdução à Ciência da Computação",
+      "offerCode": "SISV54 - 1288 - 2027.1",
+      "code": "SISV54",
+      "credits": 4,
+      "semester": "1º semestre",
+      "semesterNumber": 1,
+      "day": "segunda-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Camilo Alves Carvalho",
+      "professors": [
+        "Camilo Alves Carvalho"
+      ],
+      "professorIdentifier": "camilo",
+      "professorIdentifiers": [
+        "camilo"
+      ],
+      "professorEmail": "camilocarvalho@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Matemática Discreta I",
+      "offerCode": "MATV13 - 1288 - 2027.1",
+      "code": "MATV13",
+      "credits": 4,
       "semester": "1º semestre",
       "semesterNumber": 1,
       "day": "quinta-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H204",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
       "professor": "Allan de Sousa Soares",
+      "professors": [
+        "Allan de Sousa Soares"
+      ],
       "professorIdentifier": "allan",
-      "professorEmail": "allansoares@ifba.edu.br"
+      "professorIdentifiers": [
+        "allan"
+      ],
+      "professorEmail": "allansoares@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Inglês Aplicado à Computação",
-      "semester": "1º semestre",
-      "semesterNumber": 1,
-      "day": "sexta-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H204",
-      "professor": "Polliana Freire dos Anjos de Oliveira",
-      "professorIdentifier": "polliana",
-      "professorEmail": "polliana.oliveira@ifba.edu.br"
-    },
-    {
-      "discipline": "Leitura e Produção de Gêneros Acadêmicos",
+      "offerCode": "EDUV25 - 1288 - 2027.1",
+      "code": "EDUV25",
+      "credits": 4,
       "semester": "1º semestre",
       "semesterNumber": 1,
       "day": "sábado",
       "hours": "13h50–16h20 e 16h40–17h30",
-      "room": "H204",
-      "professor": "João Rodrigues Pinto",
-      "professorIdentifier": "joao",
-      "professorEmail": "joao_pinto@ifba.edu.br"
+      "timeSlots": "2º Horário (13:50-14:40); 3º Horário (14:40-15:30); 4º Horário (15:30-16:20); 5º Horário (16:40-17:30)",
+      "room": "Sala não informada",
+      "professor": "Polliana Freire dos Anjos de Oliveira",
+      "professors": [
+        "Polliana Freire dos Anjos de Oliveira"
+      ],
+      "professorIdentifier": "polliana",
+      "professorIdentifiers": [
+        "polliana"
+      ],
+      "professorEmail": "polliana.oliveira@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Cálculo Diferencial Aplicado à Computação",
+      "offerCode": "MATV15 - 1288 - 2027.1",
+      "code": "MATV15",
+      "credits": 4,
+      "semester": "2º semestre",
+      "semesterNumber": 2,
+      "day": "terça-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Paulo Espinheira Menezes de Melo",
+      "professors": [
+        "Paulo Espinheira Menezes de Melo"
+      ],
+      "professorIdentifier": "paulo",
+      "professorIdentifiers": [
+        "paulo"
+      ],
+      "professorEmail": "paulomelo@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Linguagem de Programação I",
-      "semester": "2º semestre",
-      "semesterNumber": 2,
-      "day": "segunda-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H008",
-      "professor": "Cláudio Rodolfo Sousa de Oliveira",
-      "professorIdentifier": "claudio",
-      "professorEmail": "claudiorodolfo@ifba.edu.br"
-    },
-    {
-      "discipline": "Cálculo Diferencial Aplicado à Computação",
-      "semester": "2º semestre",
-      "semesterNumber": 2,
-      "day": "terça-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H008",
-      "professor": "Paulo Espinheira Menezes de Melo",
-      "professorIdentifier": "paulo",
-      "professorEmail": "paulomelo@ifba.edu.br"
-    },
-    {
-      "discipline": "Cálculo Diferencial Aplicado à Computação",
-      "semester": "2º semestre",
-      "semesterNumber": 2,
-      "day": "terça-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H202",
-      "professor": "Thiago Leonardo Bastos da Silva",
-      "professorIdentifier": "thiago",
-      "professorEmail": "thiago.silva@ifba.edu.br"
-    },
-    {
-      "discipline": "Administração",
+      "offerCode": "SISV02 - 1288 - 2027.1",
+      "code": "SISV02",
+      "credits": 4,
       "semester": "2º semestre",
       "semesterNumber": 2,
       "day": "quarta-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H008",
-      "professor": "Luana Lima Bittencourt Silva",
-      "professorIdentifier": "luana",
-      "professorEmail": "luanabittencourt@ifba.edu.br"
-    },
-    {
-      "discipline": "Computador, Ética e Sociedade",
-      "semester": "2º semestre",
-      "semesterNumber": 2,
-      "day": "quinta-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H008",
-      "professor": "Eliomar Luz Santos",
-      "professorIdentifier": "eliomar",
-      "professorEmail": "eliomarsantos@ifba.edu.br"
-    },
-    {
-      "discipline": "Matemática Discreta II",
-      "semester": "2º semestre",
-      "semesterNumber": 2,
-      "day": "sexta-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H008",
-      "professor": "Allan de Sousa Soares",
-      "professorIdentifier": "allan",
-      "professorEmail": "allansoares@ifba.edu.br"
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Cláudio Rodolfo Sousa de Oliveira",
+      "professors": [
+        "Cláudio Rodolfo Sousa de Oliveira"
+      ],
+      "professorIdentifier": "claudio",
+      "professorIdentifiers": [
+        "claudio"
+      ],
+      "professorEmail": "claudiorodolfo@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Organização e Arquitetura de Computadores",
+      "offerCode": "SISV03 - 1288 - 2027.1",
+      "code": "SISV03",
+      "credits": 4,
+      "semester": "2º semestre",
+      "semesterNumber": 2,
+      "day": "segunda-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Leonardo Barreto Campos",
+      "professors": [
+        "Leonardo Barreto Campos"
+      ],
+      "professorIdentifier": "leonardo",
+      "professorIdentifiers": [
+        "leonardo"
+      ],
+      "professorEmail": "leonardobcampos@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Computador, Ética e Sociedade",
+      "offerCode": "SISV56 - 1288 - 2027.1",
+      "code": "SISV56",
+      "credits": 4,
       "semester": "2º semestre",
       "semesterNumber": 2,
       "day": "sábado",
       "hours": "13h50–16h20 e 16h40–17h30",
-      "room": "H008",
-      "professor": "Leonardo Barreto Campos",
-      "professorIdentifier": "leonardo",
-      "professorEmail": "leonardobcampos@ifba.edu.br"
+      "timeSlots": "2º Horário (13:50-14:40); 3º Horário (14:40-15:30); 4º Horário (15:30-16:20); 5º Horário (16:40-17:30)",
+      "room": "Sala não informada",
+      "professor": "Eliomar Luz Santos",
+      "professors": [
+        "Eliomar Luz Santos"
+      ],
+      "professorIdentifier": "eliomar",
+      "professorIdentifiers": [
+        "eliomar"
+      ],
+      "professorEmail": "eliomarsantos@ifba.edu.br",
+      "isPreliminary": true
     },
     {
-      "discipline": "Linguagem de Programação II",
-      "semester": "3º semestre",
-      "semesterNumber": 3,
-      "day": "segunda-feira",
+      "discipline": "Matemática Discreta II",
+      "offerCode": "MATV14 - 1288 - 2027.1",
+      "code": "MATV14",
+      "credits": 4,
+      "semester": "2º semestre",
+      "semesterNumber": 2,
+      "day": "sexta-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H108",
-      "professor": "Alexandro dos Santos Silva",
-      "professorIdentifier": "alexandro",
-      "professorEmail": "alexandrossilva@ifba.edu.br"
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Allan de Sousa Soares",
+      "professors": [
+        "Allan de Sousa Soares"
+      ],
+      "professorIdentifier": "allan",
+      "professorIdentifiers": [
+        "allan"
+      ],
+      "professorEmail": "allansoares@ifba.edu.br",
+      "isPreliminary": true
     },
     {
-      "discipline": "Probabilidade e Estatística",
-      "semester": "3º semestre",
-      "semesterNumber": 3,
-      "day": "segunda-feira",
+      "discipline": "Administração",
+      "offerCode": "ADMV06 - 1288 - 2027.1",
+      "code": "ADMV06",
+      "credits": 4,
+      "semester": "2º semestre",
+      "semesterNumber": 2,
+      "day": "quinta-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H214",
-      "professor": "Carlos André Pereira de Jesus Silva",
-      "professorIdentifier": "carlos",
-      "professorEmail": "carlos.pereira@ifba.edu.br"
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Luana Lima Bittencourt Silva",
+      "professors": [
+        "Luana Lima Bittencourt Silva"
+      ],
+      "professorIdentifier": "luana",
+      "professorIdentifiers": [
+        "luana"
+      ],
+      "professorEmail": "luanabittencourt@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Direito Cibernético",
+      "offerCode": "HUM17 - 1288 - 2027.1",
+      "code": "HUM17",
+      "credits": 4,
       "semester": "3º semestre",
       "semesterNumber": 3,
-      "day": "terça-feira",
+      "day": "quinta-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H214",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
       "professor": "Ney Máximus Correia Silva Freitas",
+      "professors": [
+        "Ney Máximus Correia Silva Freitas"
+      ],
       "professorIdentifier": "ney",
-      "professorEmail": "neyyen@ifba.edu.br"
+      "professorIdentifiers": [
+        "ney"
+      ],
+      "professorEmail": "neyyen@ifba.edu.br",
+      "isPreliminary": true
     },
     {
-      "discipline": "Probabilidade e Estatística",
+      "discipline": "Linguagem de Programação II",
+      "offerCode": "SISV05 - 1288 - 2027.1",
+      "code": "SISV05",
+      "credits": 4,
       "semester": "3º semestre",
       "semesterNumber": 3,
       "day": "quarta-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H108",
-      "professor": "Carlos André Pereira de Jesus Silva",
-      "professorIdentifier": "carlos",
-      "professorEmail": "carlos.pereira@ifba.edu.br"
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Alexandro dos Santos Silva",
+      "professors": [
+        "Alexandro dos Santos Silva"
+      ],
+      "professorIdentifier": "alexandro",
+      "professorIdentifiers": [
+        "alexandro"
+      ],
+      "professorEmail": "alexandrossilva@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Estruturas de Dados",
+      "offerCode": "SISV06 - 1288 - 2027.1",
+      "code": "SISV06",
+      "credits": 4,
       "semester": "3º semestre",
       "semesterNumber": 3,
-      "day": "quinta-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H108",
+      "day": "sábado",
+      "hours": "13h50–16h20 e 16h40–17h30",
+      "timeSlots": "2º Horário (13:50-14:40); 3º Horário (14:40-15:30); 4º Horário (15:30-16:20); 5º Horário (16:40-17:30)",
+      "room": "Sala não informada",
       "professor": "Cláudio Rodolfo Sousa de Oliveira",
+      "professors": [
+        "Cláudio Rodolfo Sousa de Oliveira"
+      ],
       "professorIdentifier": "claudio",
-      "professorEmail": "claudiorodolfo@ifba.edu.br"
-    },
-    {
-      "discipline": "Organização, Sistemas e Métodos",
-      "semester": "3º semestre",
-      "semesterNumber": 3,
-      "day": "sexta-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H211",
-      "professor": "Luana Lima Bittencourt Silva",
-      "professorIdentifier": "luana",
-      "professorEmail": "luanabittencourt@ifba.edu.br"
+      "professorIdentifiers": [
+        "claudio"
+      ],
+      "professorEmail": "claudiorodolfo@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Sistemas Operacionais",
+      "offerCode": "SISV07 - 1288 - 2027.1",
+      "code": "SISV07",
+      "credits": 4,
       "semester": "3º semestre",
       "semesterNumber": 3,
-      "day": "sábado",
-      "hours": "13h50–16h20 e 16h40–17h30",
-      "room": "H211",
+      "day": "terça-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
       "professor": "Camilo Alves Carvalho",
+      "professors": [
+        "Camilo Alves Carvalho"
+      ],
       "professorIdentifier": "camilo",
-      "professorEmail": "camilocarvalho@ifba.edu.br"
+      "professorIdentifiers": [
+        "camilo"
+      ],
+      "professorEmail": "camilocarvalho@ifba.edu.br",
+      "isPreliminary": true
     },
     {
-      "discipline": "Programação Web I",
-      "semester": "4º semestre",
-      "semesterNumber": 4,
+      "discipline": "Probabilidade e Estatística (T4)",
+      "offerCode": "MATV06 - 1288 - T4 - 2027.1",
+      "code": "MATV06",
+      "credits": 4,
+      "semester": "3º semestre",
+      "semesterNumber": 3,
       "day": "segunda-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H205",
-      "professor": "Bruno Silvério Costa",
-      "professorIdentifier": "bruno",
-      "professorEmail": "brunosilverio@ifba.edu.br"
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Carlos André Pereira de Jesus Silva",
+      "professors": [
+        "Carlos André Pereira de Jesus Silva"
+      ],
+      "professorIdentifier": "carlos",
+      "professorIdentifiers": [
+        "carlos"
+      ],
+      "professorEmail": "carlos.pereira@ifba.edu.br",
+      "isPreliminary": true
     },
     {
-      "discipline": "Empreendedorismo",
-      "semester": "4º semestre",
-      "semesterNumber": 4,
-      "day": "terça-feira",
+      "discipline": "Probabilidade e Estatística (T4)",
+      "offerCode": "MATV06 - 1288 - T4 - 2027.1",
+      "code": "MATV06",
+      "credits": 4,
+      "semester": "3º semestre",
+      "semesterNumber": 3,
+      "day": "quinta-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H212",
-      "professor": "Valéria Melo Ferraz",
-      "professorIdentifier": "valeria",
-      "professorEmail": "valeriamelo@ifba.edu.br"
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Carlos André Pereira de Jesus Silva",
+      "professors": [
+        "Carlos André Pereira de Jesus Silva"
+      ],
+      "professorIdentifier": "carlos",
+      "professorIdentifiers": [
+        "carlos"
+      ],
+      "professorEmail": "carlos.pereira@ifba.edu.br",
+      "isPreliminary": true
     },
     {
-      "discipline": "Paradigmas de Linguagens de Programação",
+      "discipline": "Probabilidade e Estatística (T3)",
+      "offerCode": "MATV06 - 1288 - T3 - 2027.1",
+      "code": "MATV06",
+      "credits": 4,
+      "semester": "3º semestre",
+      "semesterNumber": 3,
+      "day": "segunda-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Carlos André Pereira de Jesus Silva",
+      "professors": [
+        "Carlos André Pereira de Jesus Silva"
+      ],
+      "professorIdentifier": "carlos",
+      "professorIdentifiers": [
+        "carlos"
+      ],
+      "professorEmail": "carlos.pereira@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Probabilidade e Estatística (T3)",
+      "offerCode": "MATV06 - 1288 - T3 - 2027.1",
+      "code": "MATV06",
+      "credits": 4,
+      "semester": "3º semestre",
+      "semesterNumber": 3,
+      "day": "quinta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Carlos André Pereira de Jesus Silva",
+      "professors": [
+        "Carlos André Pereira de Jesus Silva"
+      ],
+      "professorIdentifier": "carlos",
+      "professorIdentifiers": [
+        "carlos"
+      ],
+      "professorEmail": "carlos.pereira@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Organização, Sistemas e Métodos",
+      "offerCode": "ADMV02 - 1288 - 2027.1",
+      "code": "ADMV02",
+      "credits": 4,
+      "semester": "3º semestre",
+      "semesterNumber": 3,
+      "day": "sexta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Luana Lima Bittencourt Silva",
+      "professors": [
+        "Luana Lima Bittencourt Silva"
+      ],
+      "professorIdentifier": "luana",
+      "professorIdentifiers": [
+        "luana"
+      ],
+      "professorEmail": "luanabittencourt@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Atividades Curriculares de Extensão I",
+      "offerCode": "EXT25 - 1288 - 2027.1",
+      "code": "EXT25",
+      "credits": 4,
       "semester": "4º semestre",
       "semesterNumber": 4,
-      "day": "terça-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H106",
-      "professor": "Stênio Longo Araújo",
-      "professorIdentifier": "stenio",
-      "professorEmail": "stenio@ifba.edu.br"
+      "day": "quarta-feira",
+      "hours": "16h40–18h20",
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
+      "professor": "Andrique Figueirêdo Amorim",
+      "professors": [
+        "Andrique Figueirêdo Amorim"
+      ],
+      "professorIdentifier": "andrique",
+      "professorIdentifiers": [
+        "andrique"
+      ],
+      "professorEmail": "andrique.amorim@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Atividades Curriculares de Extensão I",
+      "offerCode": "EXT25 - 1288 - 2027.1",
+      "code": "EXT25",
+      "credits": 4,
+      "semester": "4º semestre",
+      "semesterNumber": 4,
+      "day": "quinta-feira",
+      "hours": "16h40–18h20",
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
+      "professor": "Andrique Figueirêdo Amorim",
+      "professors": [
+        "Andrique Figueirêdo Amorim"
+      ],
+      "professorIdentifier": "andrique",
+      "professorIdentifiers": [
+        "andrique"
+      ],
+      "professorEmail": "andrique.amorim@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Banco de Dados I",
+      "offerCode": "SISV10 - 1288 - 2027.1",
+      "code": "SISV10",
+      "credits": 4,
       "semester": "4º semestre",
       "semesterNumber": 4,
-      "day": "quarta-feira",
+      "day": "sexta-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H211",
-      "professor": "Pablo Freire Matos",
-      "professorIdentifier": "pablo",
-      "professorEmail": "pablofmatos@ifba.edu.br"
-    },
-    {
-      "discipline": "Atividades Curriculares de Extensão I",
-      "semester": "4º semestre",
-      "semesterNumber": 4,
-      "day": "quinta-feira",
-      "hours": "16h40–18h20",
-      "room": "H205",
-      "professor": "Andrique Figueirêdo Amorim",
-      "professorIdentifier": "andrique",
-      "professorEmail": "andrique.amorim@ifba.edu.br"
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Andrique Figueirêdo Amorim e Pablo Freire Matos",
+      "professors": [
+        "Andrique Figueirêdo Amorim",
+        "Pablo Freire Matos"
+      ],
+      "professorIdentifier": "andrique, pablo",
+      "professorIdentifiers": [
+        "andrique",
+        "pablo"
+      ],
+      "professorEmail": "andrique.amorim@ifba.edu.br; pablofmatos@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Análise e Modelagem de Sistemas",
+      "offerCode": "SISV18 - 1288 - 2027.1",
+      "code": "SISV18",
+      "credits": 4,
       "semester": "4º semestre",
       "semesterNumber": 4,
       "day": "quinta-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H205",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
       "professor": "Crijina Chagas Flores",
+      "professors": [
+        "Crijina Chagas Flores"
+      ],
       "professorIdentifier": "crijina",
-      "professorEmail": "crijinaflores@ifba.edu.br"
-    },
-    {
-      "discipline": "Atividades Curriculares de Extensão I",
-      "semester": "4º semestre",
-      "semesterNumber": 4,
-      "day": "sexta-feira",
-      "hours": "16h40–18h20",
-      "room": "H205",
-      "professor": "Andrique Figueirêdo Amorim",
-      "professorIdentifier": "andrique",
-      "professorEmail": "andrique.amorim@ifba.edu.br"
-    },
-    {
-      "discipline": "Redes de Computadores",
-      "semester": "4º semestre",
-      "semesterNumber": 4,
-      "day": "sexta-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H202",
-      "professor": "Igor Luiz Oliveira de Souza",
-      "professorIdentifier": "igor",
-      "professorEmail": "igorluiz@ifba.edu.br"
+      "professorIdentifiers": [
+        "crijina"
+      ],
+      "professorEmail": "crijinaflores@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Metodologia da Pesquisa Científica",
+      "offerCode": "SISV60 - 1288 - 2027.1",
+      "code": "SISV60",
+      "credits": 4,
       "semester": "4º semestre",
       "semesterNumber": 4,
       "day": "sábado",
       "hours": "13h50–16h20 e 16h40–17h30",
-      "room": "H205",
+      "timeSlots": "2º Horário (13:50-14:40); 3º Horário (14:40-15:30); 4º Horário (15:30-16:20); 5º Horário (16:40-17:30)",
+      "room": "Sala não informada",
       "professor": "Viviane Maria Lélis Carvalho",
+      "professors": [
+        "Viviane Maria Lélis Carvalho"
+      ],
       "professorIdentifier": "viviane",
-      "professorEmail": "vivianelelis@ifba.edu.br"
+      "professorIdentifiers": [
+        "viviane"
+      ],
+      "professorEmail": "vivianelelis@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Redes de Computadores",
+      "offerCode": "SISV78 - 1288 - 2027.1",
+      "code": "SISV78",
+      "credits": 4,
+      "semester": "4º semestre",
+      "semesterNumber": 4,
+      "day": "segunda-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Igor Luiz Oliveira de Souza",
+      "professors": [
+        "Igor Luiz Oliveira de Souza"
+      ],
+      "professorIdentifier": "igor",
+      "professorIdentifiers": [
+        "igor"
+      ],
+      "professorEmail": "igorluiz@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Programação Web I",
+      "offerCode": "TEC23 - 1288 - 2027.1",
+      "code": "TEC23",
+      "credits": 4,
+      "semester": "4º semestre",
+      "semesterNumber": 4,
+      "day": "quarta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Bruno Silvério Costa",
+      "professors": [
+        "Bruno Silvério Costa"
+      ],
+      "professorIdentifier": "bruno",
+      "professorIdentifiers": [
+        "bruno"
+      ],
+      "professorEmail": "brunosilverio@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Empreendedorismo",
+      "offerCode": "ADMV07 - 1288 - 2027.1",
+      "code": "ADMV07",
+      "credits": 4,
+      "semester": "4º semestre",
+      "semesterNumber": 4,
+      "day": "terça-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Valéria Melo Ferraz",
+      "professors": [
+        "Valéria Melo Ferraz"
+      ],
+      "professorIdentifier": "valeria",
+      "professorIdentifiers": [
+        "valeria"
+      ],
+      "professorEmail": "valeriamelo@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Economia (T1)",
+      "offerCode": "ECOV02 - 1288 - T1 - 2027.1",
+      "code": "ECOV02",
+      "credits": 4,
+      "semester": "5º semestre",
+      "semesterNumber": 5,
+      "day": "terça-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Ualace Roberto de Jesus Oliveira",
+      "professors": [
+        "Ualace Roberto de Jesus Oliveira"
+      ],
+      "professorIdentifier": "ualace",
+      "professorIdentifiers": [
+        "ualace"
+      ],
+      "professorEmail": "ualacejesus@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Atividades Curriculares de Extensão II",
+      "offerCode": "EXT32 - 1288 - 2027.1",
+      "code": "EXT32",
+      "credits": 4,
       "semester": "5º semestre",
       "semesterNumber": 5,
-      "day": "segunda-feira",
+      "day": "quarta-feira",
       "hours": "16h40–18h20",
-      "room": "H214",
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
       "professor": "Cláudio Rodolfo Sousa de Oliveira",
+      "professors": [
+        "Cláudio Rodolfo Sousa de Oliveira"
+      ],
       "professorIdentifier": "claudio",
-      "professorEmail": "claudiorodolfo@ifba.edu.br"
+      "professorIdentifiers": [
+        "claudio"
+      ],
+      "professorEmail": "claudiorodolfo@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Atividades Curriculares de Extensão II",
+      "offerCode": "EXT32 - 1288 - 2027.1",
+      "code": "EXT32",
+      "credits": 4,
+      "semester": "5º semestre",
+      "semesterNumber": 5,
+      "day": "quinta-feira",
+      "hours": "16h40–18h20",
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
+      "professor": "Cláudio Rodolfo Sousa de Oliveira",
+      "professors": [
+        "Cláudio Rodolfo Sousa de Oliveira"
+      ],
+      "professorIdentifier": "claudio",
+      "professorIdentifiers": [
+        "claudio"
+      ],
+      "professorEmail": "claudiorodolfo@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Banco de Dados II",
+      "offerCode": "SISV15 - 1288 - 2027.1",
+      "code": "SISV15",
+      "credits": 4,
       "semester": "5º semestre",
       "semesterNumber": 5,
-      "day": "segunda-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H202",
-      "professor": "Pablo Freire Matos",
-      "professorIdentifier": "pablo",
-      "professorEmail": "pablofmatos@ifba.edu.br"
-    },
-    {
-      "discipline": "Programação Web II",
-      "semester": "5º semestre",
-      "semesterNumber": 5,
-      "day": "terça-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H205",
-      "professor": "Alexandro dos Santos Silva",
-      "professorIdentifier": "alexandro",
-      "professorEmail": "alexandrossilva@ifba.edu.br"
-    },
-    {
-      "discipline": "Complexidade de Algoritmos",
-      "semester": "5º semestre",
-      "semesterNumber": 5,
-      "day": "quarta-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H205",
-      "professor": "Luís Paulo da Silva Carvalho",
-      "professorIdentifier": "luis paulo",
-      "professorEmail": "luiscarvalho@ifba.edu.br"
-    },
-    {
-      "discipline": "Atividades Curriculares de Extensão II",
-      "semester": "5º semestre",
-      "semesterNumber": 5,
-      "day": "quinta-feira",
-      "hours": "16h40–18h20",
-      "room": "H214",
-      "professor": "Cláudio Rodolfo Sousa de Oliveira",
-      "professorIdentifier": "claudio",
-      "professorEmail": "claudiorodolfo@ifba.edu.br"
-    },
-    {
-      "discipline": "Projeto e Administração de Redes",
-      "semester": "5º semestre",
-      "semesterNumber": 5,
-      "day": "quinta-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H202",
-      "professor": "Igor Luiz Oliveira de Souza",
-      "professorIdentifier": "igor",
-      "professorEmail": "igorluiz@ifba.edu.br"
+      "day": "sábado",
+      "hours": "13h50–16h20 e 16h40–17h30",
+      "timeSlots": "2º Horário (13:50-14:40); 3º Horário (14:40-15:30); 4º Horário (15:30-16:20); 5º Horário (16:40-17:30)",
+      "room": "Sala não informada",
+      "professor": "Luís Paulo da Silva Carvalho e Pablo Freire Matos",
+      "professors": [
+        "Luís Paulo da Silva Carvalho",
+        "Pablo Freire Matos"
+      ],
+      "professorIdentifier": "luis paulo, pablo",
+      "professorIdentifiers": [
+        "luis paulo",
+        "pablo"
+      ],
+      "professorEmail": "luiscarvalho@ifba.edu.br; pablofmatos@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Processo de Desenvolvimento de Software",
+      "offerCode": "SISV64 - 1288 - 2027.1",
+      "code": "SISV64",
+      "credits": 4,
       "semester": "5º semestre",
       "semesterNumber": 5,
-      "day": "sexta-feira",
+      "day": "quarta-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H214",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
       "professor": "Crijina Chagas Flores",
+      "professors": [
+        "Crijina Chagas Flores"
+      ],
       "professorIdentifier": "crijina",
-      "professorEmail": "crijinaflores@ifba.edu.br"
+      "professorIdentifiers": [
+        "crijina"
+      ],
+      "professorEmail": "crijinaflores@ifba.edu.br",
+      "isPreliminary": true
     },
     {
-      "discipline": "Programação Web",
+      "discipline": "Projeto e Administração de Redes",
+      "offerCode": "SISV65 - 1288 - 2027.1",
+      "code": "SISV65",
+      "credits": 4,
+      "semester": "5º semestre",
+      "semesterNumber": 5,
+      "day": "quinta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Igor Luiz Oliveira de Souza",
+      "professors": [
+        "Igor Luiz Oliveira de Souza"
+      ],
+      "professorIdentifier": "igor",
+      "professorIdentifiers": [
+        "igor"
+      ],
+      "professorEmail": "igorluiz@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Complexidade de Algoritmos",
+      "offerCode": "SISV66 - 1288 - 2027.1",
+      "code": "SISV66",
+      "credits": 4,
       "semester": "5º semestre",
       "semesterNumber": 5,
       "day": "sexta-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H205",
-      "professor": "Andrique Figueirêdo Amorim",
-      "professorIdentifier": "andrique",
-      "professorEmail": "andrique.amorim@ifba.edu.br"
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Stênio Longo Araújo",
+      "professors": [
+        "Stênio Longo Araújo"
+      ],
+      "professorIdentifier": "stenio",
+      "professorIdentifiers": [
+        "stenio"
+      ],
+      "professorEmail": "stenio@ifba.edu.br",
+      "isPreliminary": true
     },
     {
-      "discipline": "Economia",
+      "discipline": "Programação Web II",
+      "offerCode": "TEC30 - 1288 - 2027.1",
+      "code": "TEC30",
+      "credits": 4,
       "semester": "5º semestre",
       "semesterNumber": 5,
-      "day": "sábado",
-      "hours": "13h50–16h20 e 16h40–17h30",
-      "room": "H202",
-      "professor": "Ualace Roberto de Jesus Oliveira",
-      "professorIdentifier": "ualace",
-      "professorEmail": "ualacejesus@ifba.edu.br"
+      "day": "segunda-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Alexandro dos Santos Silva",
+      "professors": [
+        "Alexandro dos Santos Silva"
+      ],
+      "professorIdentifier": "alexandro",
+      "professorIdentifiers": [
+        "alexandro"
+      ],
+      "professorEmail": "alexandrossilva@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Atividades Curriculares de Extensão III",
+      "offerCode": "EXT39 - 1288 - 2027.1",
+      "code": "EXT39",
+      "credits": 4,
       "semester": "6º semestre",
       "semesterNumber": 6,
       "day": "segunda-feira",
       "hours": "16h40–18h20",
-      "room": "H106",
-      "professor": "Camilo Alves Carvalho",
-      "professorIdentifier": "camilo",
-      "professorEmail": "camilocarvalho@ifba.edu.br"
-    },
-    {
-      "discipline": "Sistemas Distribuídos",
-      "semester": "6º semestre",
-      "semesterNumber": 6,
-      "day": "segunda-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H212",
-      "professor": "Leonardo Barreto Campos",
-      "professorIdentifier": "leonardo",
-      "professorEmail": "leonardobcampos@ifba.edu.br"
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
+      "professor": "Amanda Ferraz de Oliveira Passos",
+      "professors": [
+        "Amanda Ferraz de Oliveira Passos"
+      ],
+      "professorIdentifier": "amanda",
+      "professorIdentifiers": [
+        "amanda"
+      ],
+      "professorEmail": "amandaferraz@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Atividades Curriculares de Extensão III",
+      "offerCode": "EXT39 - 1288 - 2027.1",
+      "code": "EXT39",
+      "credits": 4,
       "semester": "6º semestre",
       "semesterNumber": 6,
       "day": "terça-feira",
       "hours": "16h40–18h20",
-      "room": "H106",
-      "professor": "Camilo Alves Carvalho",
-      "professorIdentifier": "camilo",
-      "professorEmail": "camilocarvalho@ifba.edu.br"
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
+      "professor": "Amanda Ferraz de Oliveira Passos",
+      "professors": [
+        "Amanda Ferraz de Oliveira Passos"
+      ],
+      "professorIdentifier": "amanda",
+      "professorIdentifiers": [
+        "amanda"
+      ],
+      "professorEmail": "amandaferraz@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Engenharia de Software",
+      "offerCode": "SISV20 - 1288 - 2027.1",
+      "code": "SISV20",
+      "credits": 4,
+      "semester": "6º semestre",
+      "semesterNumber": 6,
+      "day": "quarta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Crescêncio Rodrigues Lima Neto",
+      "professors": [
+        "Crescêncio Rodrigues Lima Neto"
+      ],
+      "professorIdentifier": "crescencio",
+      "professorIdentifiers": [
+        "crescencio"
+      ],
+      "professorEmail": "crescencio@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Inteligência Artificial",
+      "offerCode": "SISV68 - 1288 - 2027.1",
+      "code": "SISV68",
+      "credits": 4,
+      "semester": "6º semestre",
+      "semesterNumber": 6,
+      "day": "segunda-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Bruno Silvério Costa e Aline Silva Costa",
+      "professors": [
+        "Bruno Silvério Costa",
+        "Aline Silva Costa"
+      ],
+      "professorIdentifier": "bruno, aline",
+      "professorIdentifiers": [
+        "bruno",
+        "aline"
+      ],
+      "professorEmail": "brunosilverio@ifba.edu.br; alinecosta@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Gestão de Projetos",
+      "offerCode": "SISV72 - 1288 - 2027.1",
+      "code": "SISV72",
+      "credits": 4,
       "semester": "6º semestre",
       "semesterNumber": 6,
       "day": "terça-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H213",
-      "professor": "Crescêncio Rodrigues Lima Neto",
-      "professorIdentifier": "crescencio",
-      "professorEmail": "crescencio@ifba.edu.br"
-    },
-    {
-      "discipline": "Gestão de Projetos",
-      "semester": "6º semestre",
-      "semesterNumber": 6,
-      "day": "quarta-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H213",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
       "professor": "Amanda Ferraz de Oliveira Passos",
+      "professors": [
+        "Amanda Ferraz de Oliveira Passos"
+      ],
       "professorIdentifier": "amanda",
-      "professorEmail": "amandaferraz@ifba.edu.br"
-    },
-    {
-      "discipline": "Segurança e Auditoria de Sistemas",
-      "semester": "6º semestre",
-      "semesterNumber": 6,
-      "day": "quarta-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H106",
-      "professor": "Igor Luiz Oliveira de Souza",
-      "professorIdentifier": "igor",
-      "professorEmail": "igorluiz@ifba.edu.br"
-    },
-    {
-      "discipline": "Comércio Eletrônico",
-      "semester": "6º semestre",
-      "semesterNumber": 6,
-      "day": "quinta-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H214",
-      "professor": "Andrique Figueirêdo Amorim",
-      "professorIdentifier": "andrique",
-      "professorEmail": "andrique.amorim@ifba.edu.br"
-    },
-    {
-      "discipline": "Segurança da Informação",
-      "semester": "6º semestre",
-      "semesterNumber": 6,
-      "day": "quinta-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H106",
-      "professor": "Stênio Longo Araújo",
-      "professorIdentifier": "stenio",
-      "professorEmail": "stenio@ifba.edu.br"
-    },
-    {
-      "discipline": "Contabilidade Geral e Custos",
-      "semester": "6º semestre",
-      "semesterNumber": 6,
-      "day": "sexta-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H106",
-      "professor": "Ualace Roberto de Jesus Oliveira",
-      "professorIdentifier": "ualace",
-      "professorEmail": "ualacejesus@ifba.edu.br"
-    },
-    {
-      "discipline": "Inteligência Artificial",
-      "semester": "6º semestre",
-      "semesterNumber": 6,
-      "day": "sexta-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H212",
-      "professor": "Bruno Silvério Costa",
-      "professorIdentifier": "bruno",
-      "professorEmail": "brunosilverio@ifba.edu.br"
+      "professorIdentifiers": [
+        "amanda"
+      ],
+      "professorEmail": "amandaferraz@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Programação para Dispositivos Móveis",
+      "offerCode": "SISV73 - 1288 - 2027.1",
+      "code": "SISV73",
+      "credits": 4,
+      "semester": "6º semestre",
+      "semesterNumber": 6,
+      "day": "sexta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Luís Paulo da Silva Carvalho",
+      "professors": [
+        "Luís Paulo da Silva Carvalho"
+      ],
+      "professorIdentifier": "luis paulo",
+      "professorIdentifiers": [
+        "luis paulo"
+      ],
+      "professorEmail": "luiscarvalho@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Sistemas Distribuídos",
+      "offerCode": "SISV79 - 1288 - 2027.1",
+      "code": "SISV79",
+      "credits": 4,
       "semester": "6º semestre",
       "semesterNumber": 6,
       "day": "sábado",
       "hours": "13h50–16h20 e 16h40–17h30",
-      "room": "H212",
-      "professor": "Luís Paulo da Silva Carvalho",
-      "professorIdentifier": "luis paulo",
-      "professorEmail": "luiscarvalho@ifba.edu.br"
+      "timeSlots": "2º Horário (13:50-14:40); 3º Horário (14:40-15:30); 4º Horário (15:30-16:20); 5º Horário (16:40-17:30)",
+      "room": "Sala não informada",
+      "professor": "Leonardo Barreto Campos",
+      "professors": [
+        "Leonardo Barreto Campos"
+      ],
+      "professorIdentifier": "leonardo",
+      "professorIdentifiers": [
+        "leonardo"
+      ],
+      "professorEmail": "leonardobcampos@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Segurança da Informação",
+      "offerCode": "TEC37 - 1288 - 2027.1",
+      "code": "TEC37",
+      "credits": 4,
+      "semester": "6º semestre",
+      "semesterNumber": 6,
+      "day": "quinta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Stênio Longo Araújo",
+      "professors": [
+        "Stênio Longo Araújo"
+      ],
+      "professorIdentifier": "stenio",
+      "professorIdentifiers": [
+        "stenio"
+      ],
+      "professorEmail": "stenio@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Atividades Curriculares de Extensão IV",
-      "semester": "7º semestre",
-      "semesterNumber": 7,
-      "day": "segunda-feira",
-      "hours": "16h40–18h20",
-      "room": "H101",
-      "professor": "Pablo Freire Matos",
-      "professorIdentifier": "pablo",
-      "professorEmail": "pablofmatos@ifba.edu.br"
-    },
-    {
-      "discipline": "Gestão e Governança de TI",
-      "semester": "7º semestre",
-      "semesterNumber": 7,
-      "day": "segunda-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H105",
-      "professor": "Amanda Ferraz de Oliveira Passos",
-      "professorIdentifier": "amanda",
-      "professorEmail": "amandaferraz@ifba.edu.br"
-    },
-    {
-      "discipline": "Segurança de Redes de Computadores",
+      "offerCode": "EXT45 - 1288 - 2027.1",
+      "code": "EXT45",
+      "credits": 4,
       "semester": "7º semestre",
       "semesterNumber": 7,
       "day": "terça-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H105",
-      "professor": "Leonardo Barreto Campos",
-      "professorIdentifier": "leonardo",
-      "professorEmail": "leonardobcampos@ifba.edu.br"
+      "hours": "16h40–18h20",
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
+      "professor": "Marcela Alves Pereira e Pablo Freire Matos",
+      "professors": [
+        "Marcela Alves Pereira",
+        "Pablo Freire Matos"
+      ],
+      "professorIdentifier": "marcela, pablo",
+      "professorIdentifiers": [
+        "marcela",
+        "pablo"
+      ],
+      "professorEmail": "marcela.pereira@ifba.edu.br; pablofmatos@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Atividades Curriculares de Extensão IV",
+      "offerCode": "EXT45 - 1288 - 2027.1",
+      "code": "EXT45",
+      "credits": 4,
       "semester": "7º semestre",
       "semesterNumber": 7,
-      "day": "quarta-feira",
+      "day": "sexta-feira",
       "hours": "16h40–18h20",
-      "room": "H101",
-      "professor": "Pablo Freire Matos",
-      "professorIdentifier": "pablo",
-      "professorEmail": "pablofmatos@ifba.edu.br"
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
+      "professor": "Marcela Alves Pereira e Pablo Freire Matos",
+      "professors": [
+        "Marcela Alves Pereira",
+        "Pablo Freire Matos"
+      ],
+      "professorIdentifier": "marcela, pablo",
+      "professorIdentifiers": [
+        "marcela",
+        "pablo"
+      ],
+      "professorEmail": "marcela.pereira@ifba.edu.br; pablofmatos@ifba.edu.br",
+      "isPreliminary": true
     },
     {
-      "discipline": "Trabalho de Conclusão de Curso I",
-      "semester": "7º semestre",
-      "semesterNumber": 7,
-      "day": "quarta-feira",
-      "hours": "16h40–18h20",
-      "room": "H106",
-      "professor": "Djan Almeida Santos",
-      "professorIdentifier": "djan",
-      "professorEmail": "djan.santos@ifba.edu.br"
-    },
-    {
-      "discipline": "Gestão de Projetos",
-      "semester": "7º semestre",
-      "semesterNumber": 7,
-      "day": "quarta-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H202",
-      "professor": "Amanda Ferraz de Oliveira Passos",
-      "professorIdentifier": "amanda",
-      "professorEmail": "amandaferraz@ifba.edu.br"
-    },
-    {
-      "discipline": "Estágio Supervisionado",
-      "semester": "7º semestre",
-      "semesterNumber": 7,
-      "day": "quinta-feira",
-      "hours": "16h40–18h20",
-      "room": "H106",
-      "professor": "Stênio Longo Araújo",
-      "professorIdentifier": "stenio",
-      "professorEmail": "stenio@ifba.edu.br"
-    },
-    {
-      "discipline": "Interface Homem Máquina",
-      "semester": "7º semestre",
-      "semesterNumber": 7,
-      "day": "quinta-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H212",
-      "professor": "Bruno Silvério Costa",
-      "professorIdentifier": "bruno",
-      "professorEmail": "brunosilverio@ifba.edu.br"
-    },
-    {
-      "discipline": "Qualidade de Software",
+      "discipline": "Interface Homem-Máquina",
+      "offerCode": "SISV19 - 1288 - 2027.1",
+      "code": "SISV19",
+      "credits": 4,
       "semester": "7º semestre",
       "semesterNumber": 7,
       "day": "sexta-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H105",
-      "professor": "Crescêncio Rodrigues Lima Neto",
-      "professorIdentifier": "crescencio",
-      "professorEmail": "crescencio@ifba.edu.br"
-    },
-    {
-      "discipline": "Linguagem Brasileira de Sinais - Libras",
-      "semester": "7º semestre",
-      "semesterNumber": 7,
-      "day": "sábado",
-      "hours": "14h40–16h20 e 16h40–18h20",
-      "room": "H214",
-      "professor": "Marcelo Meira Alves",
-      "professorIdentifier": "marcelo",
-      "professorEmail": "marcelo.meira@ifba.edu.br"
-    },
-    {
-      "discipline": "Trabalho de Conclusão de Curso II",
-      "semester": "8º semestre",
-      "semesterNumber": 8,
-      "day": "segunda-feira",
-      "hours": "16h40–18h20",
-      "room": "H206",
-      "professor": "Liojes de Oliveira Carneiro",
-      "professorIdentifier": "liojes",
-      "professorEmail": "liojes@ifba.edu.br"
-    },
-    {
-      "discipline": "Arquitetura de Software",
-      "semester": "8º semestre",
-      "semesterNumber": 8,
-      "day": "segunda-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H213",
-      "professor": "Crescêncio Rodrigues Lima Neto",
-      "professorIdentifier": "crescencio",
-      "professorEmail": "crescencio@ifba.edu.br"
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Bruno Silvério Costa",
+      "professors": [
+        "Bruno Silvério Costa"
+      ],
+      "professorIdentifier": "bruno",
+      "professorIdentifiers": [
+        "bruno"
+      ],
+      "professorEmail": "brunosilverio@ifba.edu.br",
+      "isPreliminary": true
     },
     {
       "discipline": "Sistemas de Apoio à Decisão",
+      "offerCode": "SISV25 - 1288 - 2027.1",
+      "code": "SISV25",
+      "credits": 4,
+      "semester": "7º semestre",
+      "semesterNumber": 7,
+      "day": "segunda-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Amanda Ferraz de Oliveira Passos",
+      "professors": [
+        "Amanda Ferraz de Oliveira Passos"
+      ],
+      "professorIdentifier": "amanda",
+      "professorIdentifiers": [
+        "amanda"
+      ],
+      "professorEmail": "amandaferraz@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Qualidade de Software",
+      "offerCode": "SISV71 - 1288 - 2027.1",
+      "code": "SISV71",
+      "credits": 4,
+      "semester": "7º semestre",
+      "semesterNumber": 7,
+      "day": "quinta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Crescêncio Rodrigues Lima Neto",
+      "professors": [
+        "Crescêncio Rodrigues Lima Neto"
+      ],
+      "professorIdentifier": "crescencio",
+      "professorIdentifiers": [
+        "crescencio"
+      ],
+      "professorEmail": "crescencio@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Desenvolvimento Distribuído na Internet",
+      "offerCode": "SISV76 - 1288 - 2027.1",
+      "code": "SISV76",
+      "credits": 4,
+      "semester": "7º semestre",
+      "semesterNumber": 7,
+      "day": "quarta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Luís Paulo da Silva Carvalho",
+      "professors": [
+        "Luís Paulo da Silva Carvalho"
+      ],
+      "professorIdentifier": "luis paulo",
+      "professorIdentifiers": [
+        "luis paulo"
+      ],
+      "professorEmail": "luiscarvalho@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Trabalho de Conclusão de Curso I",
+      "offerCode": "SUP42 - 1288 - 2027.1",
+      "code": "SUP42",
+      "credits": 2,
+      "semester": "7º semestre",
+      "semesterNumber": 7,
+      "day": "quarta-feira",
+      "hours": "16h40–18h20",
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
+      "professor": "Djan Almeida Santos",
+      "professors": [
+        "Djan Almeida Santos"
+      ],
+      "professorIdentifier": "djan",
+      "professorIdentifiers": [
+        "djan"
+      ],
+      "professorEmail": "djan.santos@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Optativa A",
+      "offerCode": "OptativaA - 1288 - 2027.1",
+      "code": "OptativaA",
+      "credits": 4,
+      "semester": "7º semestre",
+      "semesterNumber": 7,
+      "day": "terça-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Igor Luiz Oliveira de Souza",
+      "professors": [
+        "Igor Luiz Oliveira de Souza"
+      ],
+      "professorIdentifier": "igor",
+      "professorIdentifiers": [
+        "igor"
+      ],
+      "professorEmail": "igorluiz@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Trabalho de Conclusão de Curso I",
+      "offerCode": "SISV34 - 246 - 2027.1",
+      "code": "SISV34",
+      "credits": 2,
+      "semester": "7º semestre",
+      "semesterNumber": 7,
+      "day": "quarta-feira",
+      "hours": "16h40–18h20",
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
+      "professor": "Djan Almeida Santos",
+      "professors": [
+        "Djan Almeida Santos"
+      ],
+      "professorIdentifier": "djan",
+      "professorIdentifiers": [
+        "djan"
+      ],
+      "professorEmail": "djan.santos@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Estágio Supervisionado",
+      "offerCode": "SISV80 - 246 - 2027.1",
+      "code": "SISV80",
+      "credits": 2,
+      "semester": "7º semestre",
+      "semesterNumber": 7,
+      "day": "quinta-feira",
+      "hours": "16h40–18h20",
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
+      "professor": "Stênio Longo Araújo",
+      "professors": [
+        "Stênio Longo Araújo"
+      ],
+      "professorIdentifier": "stenio",
+      "professorIdentifiers": [
+        "stenio"
+      ],
+      "professorEmail": "stenio@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Língua Brasileira de Sinais",
+      "offerCode": "EDUV27 - 1288 - 2027.1",
+      "code": "EDUV27",
+      "credits": 4,
+      "semester": "7º semestre",
+      "semesterNumber": 7,
+      "day": "terça-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Marcelo Meira Alves",
+      "professors": [
+        "Marcelo Meira Alves"
+      ],
+      "professorIdentifier": "marcelo",
+      "professorIdentifiers": [
+        "marcelo"
+      ],
+      "professorEmail": "marcelo.meira@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Meio Ambiente",
+      "offerCode": "SISV75 - 246 - 2027.1",
+      "code": "SISV75",
+      "credits": 4,
+      "semester": "8º semestre",
+      "semesterNumber": 8,
+      "day": "quinta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Adeid Rodrigues Santos Silva",
+      "professors": [
+        "Adeid Rodrigues Santos Silva"
+      ],
+      "professorIdentifier": "adeid",
+      "professorIdentifiers": [
+        "adeid"
+      ],
+      "professorEmail": "",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Trabalho de Conclusão de Curso II",
+      "offerCode": "SISV35 - 246 - 2027.1",
+      "code": "SISV35",
+      "credits": 2,
+      "semester": "8º semestre",
+      "semesterNumber": 8,
+      "day": "terça-feira",
+      "hours": "16h40–18h20",
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
+      "professor": "Leonardo Barreto Campos",
+      "professors": [
+        "Leonardo Barreto Campos"
+      ],
+      "professorIdentifier": "leonardo",
+      "professorIdentifiers": [
+        "leonardo"
+      ],
+      "professorEmail": "leonardobcampos@ifba.edu.br",
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Optativa C",
+      "offerCode": "OptativaC - 246 - 2027.1",
+      "code": "OptativaC",
+      "credits": 4,
       "semester": "8º semestre",
       "semesterNumber": 8,
       "day": "terça-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H107",
-      "professor": "Amanda Ferraz de Oliveira Passos",
-      "professorIdentifier": "amanda",
-      "professorEmail": "amandaferraz@ifba.edu.br"
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Crescêncio Rodrigues Lima Neto",
+      "professors": [
+        "Crescêncio Rodrigues Lima Neto"
+      ],
+      "professorIdentifier": "crescencio",
+      "professorIdentifiers": [
+        "crescencio"
+      ],
+      "professorEmail": "crescencio@ifba.edu.br",
+      "isPreliminary": true
     },
     {
-      "discipline": "Inteligência do Negócio",
+      "discipline": "Optativa D",
+      "offerCode": "OptativaD - 246 - 2027.1",
+      "code": "OptativaD",
+      "credits": 4,
       "semester": "8º semestre",
       "semesterNumber": 8,
       "day": "quarta-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H214",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
       "professor": "Viviane Maria Lélis Carvalho",
+      "professors": [
+        "Viviane Maria Lélis Carvalho"
+      ],
       "professorIdentifier": "viviane",
-      "professorEmail": "vivianelelis@ifba.edu.br"
+      "professorIdentifiers": [
+        "viviane"
+      ],
+      "professorEmail": "vivianelelis@ifba.edu.br",
+      "isPreliminary": true
+    }
+  ],
+  "offerings": [
+    {
+      "discipline": "Leitura e Produção de Gêneros Acadêmicos",
+      "offerCode": "EDUV26 - 1288 - 2027.1",
+      "code": "EDUV26",
+      "credits": 4,
+      "semester": "1º semestre",
+      "semesterNumber": 1,
+      "days": [
+        "sexta-feira"
+      ],
+      "day": "sexta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "João Rodrigues Pinto",
+      "professors": [
+        "João Rodrigues Pinto"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Fundamentos de Sistemas de Informação",
+      "offerCode": "SISV52 - 1288 - 2027.1",
+      "code": "SISV52",
+      "credits": 4,
+      "semester": "1º semestre",
+      "semesterNumber": 1,
+      "days": [
+        "terça-feira"
+      ],
+      "day": "terça-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Viviane Maria Lélis Carvalho",
+      "professors": [
+        "Viviane Maria Lélis Carvalho"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Algoritmo e Programação",
+      "offerCode": "SISV53 - 1288 - 2027.1",
+      "code": "SISV53",
+      "credits": 4,
+      "semester": "1º semestre",
+      "semesterNumber": 1,
+      "days": [
+        "quarta-feira"
+      ],
+      "day": "quarta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Liojes de Oliveira Carneiro",
+      "professors": [
+        "Liojes de Oliveira Carneiro"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Introdução à Ciência da Computação",
+      "offerCode": "SISV54 - 1288 - 2027.1",
+      "code": "SISV54",
+      "credits": 4,
+      "semester": "1º semestre",
+      "semesterNumber": 1,
+      "days": [
+        "segunda-feira"
+      ],
+      "day": "segunda-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Camilo Alves Carvalho",
+      "professors": [
+        "Camilo Alves Carvalho"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Matemática Discreta I",
+      "offerCode": "MATV13 - 1288 - 2027.1",
+      "code": "MATV13",
+      "credits": 4,
+      "semester": "1º semestre",
+      "semesterNumber": 1,
+      "days": [
+        "quinta-feira"
+      ],
+      "day": "quinta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Allan de Sousa Soares",
+      "professors": [
+        "Allan de Sousa Soares"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Inglês Aplicado à Computação",
+      "offerCode": "EDUV25 - 1288 - 2027.1",
+      "code": "EDUV25",
+      "credits": 4,
+      "semester": "1º semestre",
+      "semesterNumber": 1,
+      "days": [
+        "sábado"
+      ],
+      "day": "sábado",
+      "hours": "13h50–16h20 e 16h40–17h30",
+      "timeSlots": "2º Horário (13:50-14:40); 3º Horário (14:40-15:30); 4º Horário (15:30-16:20); 5º Horário (16:40-17:30)",
+      "room": "Sala não informada",
+      "professor": "Polliana Freire dos Anjos de Oliveira",
+      "professors": [
+        "Polliana Freire dos Anjos de Oliveira"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Cálculo Diferencial Aplicado à Computação",
+      "offerCode": "MATV15 - 1288 - 2027.1",
+      "code": "MATV15",
+      "credits": 4,
+      "semester": "2º semestre",
+      "semesterNumber": 2,
+      "days": [
+        "terça-feira"
+      ],
+      "day": "terça-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Paulo Espinheira Menezes de Melo",
+      "professors": [
+        "Paulo Espinheira Menezes de Melo"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Linguagem de Programação I",
+      "offerCode": "SISV02 - 1288 - 2027.1",
+      "code": "SISV02",
+      "credits": 4,
+      "semester": "2º semestre",
+      "semesterNumber": 2,
+      "days": [
+        "quarta-feira"
+      ],
+      "day": "quarta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Cláudio Rodolfo Sousa de Oliveira",
+      "professors": [
+        "Cláudio Rodolfo Sousa de Oliveira"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Organização e Arquitetura de Computadores",
+      "offerCode": "SISV03 - 1288 - 2027.1",
+      "code": "SISV03",
+      "credits": 4,
+      "semester": "2º semestre",
+      "semesterNumber": 2,
+      "days": [
+        "segunda-feira"
+      ],
+      "day": "segunda-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Leonardo Barreto Campos",
+      "professors": [
+        "Leonardo Barreto Campos"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Computador, Ética e Sociedade",
+      "offerCode": "SISV56 - 1288 - 2027.1",
+      "code": "SISV56",
+      "credits": 4,
+      "semester": "2º semestre",
+      "semesterNumber": 2,
+      "days": [
+        "sábado"
+      ],
+      "day": "sábado",
+      "hours": "13h50–16h20 e 16h40–17h30",
+      "timeSlots": "2º Horário (13:50-14:40); 3º Horário (14:40-15:30); 4º Horário (15:30-16:20); 5º Horário (16:40-17:30)",
+      "room": "Sala não informada",
+      "professor": "Eliomar Luz Santos",
+      "professors": [
+        "Eliomar Luz Santos"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Matemática Discreta II",
+      "offerCode": "MATV14 - 1288 - 2027.1",
+      "code": "MATV14",
+      "credits": 4,
+      "semester": "2º semestre",
+      "semesterNumber": 2,
+      "days": [
+        "sexta-feira"
+      ],
+      "day": "sexta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Allan de Sousa Soares",
+      "professors": [
+        "Allan de Sousa Soares"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Administração",
+      "offerCode": "ADMV06 - 1288 - 2027.1",
+      "code": "ADMV06",
+      "credits": 4,
+      "semester": "2º semestre",
+      "semesterNumber": 2,
+      "days": [
+        "quinta-feira"
+      ],
+      "day": "quinta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Luana Lima Bittencourt Silva",
+      "professors": [
+        "Luana Lima Bittencourt Silva"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Direito Cibernético",
+      "offerCode": "HUM17 - 1288 - 2027.1",
+      "code": "HUM17",
+      "credits": 4,
+      "semester": "3º semestre",
+      "semesterNumber": 3,
+      "days": [
+        "quinta-feira"
+      ],
+      "day": "quinta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Ney Máximus Correia Silva Freitas",
+      "professors": [
+        "Ney Máximus Correia Silva Freitas"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Linguagem de Programação II",
+      "offerCode": "SISV05 - 1288 - 2027.1",
+      "code": "SISV05",
+      "credits": 4,
+      "semester": "3º semestre",
+      "semesterNumber": 3,
+      "days": [
+        "quarta-feira"
+      ],
+      "day": "quarta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Alexandro dos Santos Silva",
+      "professors": [
+        "Alexandro dos Santos Silva"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Estruturas de Dados",
+      "offerCode": "SISV06 - 1288 - 2027.1",
+      "code": "SISV06",
+      "credits": 4,
+      "semester": "3º semestre",
+      "semesterNumber": 3,
+      "days": [
+        "sábado"
+      ],
+      "day": "sábado",
+      "hours": "13h50–16h20 e 16h40–17h30",
+      "timeSlots": "2º Horário (13:50-14:40); 3º Horário (14:40-15:30); 4º Horário (15:30-16:20); 5º Horário (16:40-17:30)",
+      "room": "Sala não informada",
+      "professor": "Cláudio Rodolfo Sousa de Oliveira",
+      "professors": [
+        "Cláudio Rodolfo Sousa de Oliveira"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Sistemas Operacionais",
+      "offerCode": "SISV07 - 1288 - 2027.1",
+      "code": "SISV07",
+      "credits": 4,
+      "semester": "3º semestre",
+      "semesterNumber": 3,
+      "days": [
+        "terça-feira"
+      ],
+      "day": "terça-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Camilo Alves Carvalho",
+      "professors": [
+        "Camilo Alves Carvalho"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Probabilidade e Estatística (T4)",
+      "offerCode": "MATV06 - 1288 - T4 - 2027.1",
+      "code": "MATV06",
+      "credits": 4,
+      "semester": "3º semestre",
+      "semesterNumber": 3,
+      "days": [
+        "segunda-feira",
+        "quinta-feira"
+      ],
+      "day": "segunda-feira e quinta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Carlos André Pereira de Jesus Silva",
+      "professors": [
+        "Carlos André Pereira de Jesus Silva"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Probabilidade e Estatística (T3)",
+      "offerCode": "MATV06 - 1288 - T3 - 2027.1",
+      "code": "MATV06",
+      "credits": 4,
+      "semester": "3º semestre",
+      "semesterNumber": 3,
+      "days": [
+        "segunda-feira",
+        "quinta-feira"
+      ],
+      "day": "segunda-feira e quinta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Carlos André Pereira de Jesus Silva",
+      "professors": [
+        "Carlos André Pereira de Jesus Silva"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Organização, Sistemas e Métodos",
+      "offerCode": "ADMV02 - 1288 - 2027.1",
+      "code": "ADMV02",
+      "credits": 4,
+      "semester": "3º semestre",
+      "semesterNumber": 3,
+      "days": [
+        "sexta-feira"
+      ],
+      "day": "sexta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Luana Lima Bittencourt Silva",
+      "professors": [
+        "Luana Lima Bittencourt Silva"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Atividades Curriculares de Extensão I",
+      "offerCode": "EXT25 - 1288 - 2027.1",
+      "code": "EXT25",
+      "credits": 4,
+      "semester": "4º semestre",
+      "semesterNumber": 4,
+      "days": [
+        "quarta-feira",
+        "quinta-feira"
+      ],
+      "day": "quarta-feira e quinta-feira",
+      "hours": "16h40–18h20",
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
+      "professor": "Andrique Figueirêdo Amorim",
+      "professors": [
+        "Andrique Figueirêdo Amorim"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Banco de Dados I",
+      "offerCode": "SISV10 - 1288 - 2027.1",
+      "code": "SISV10",
+      "credits": 4,
+      "semester": "4º semestre",
+      "semesterNumber": 4,
+      "days": [
+        "sexta-feira"
+      ],
+      "day": "sexta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Andrique Figueirêdo Amorim e Pablo Freire Matos",
+      "professors": [
+        "Andrique Figueirêdo Amorim",
+        "Pablo Freire Matos"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Análise e Modelagem de Sistemas",
+      "offerCode": "SISV18 - 1288 - 2027.1",
+      "code": "SISV18",
+      "credits": 4,
+      "semester": "4º semestre",
+      "semesterNumber": 4,
+      "days": [
+        "quinta-feira"
+      ],
+      "day": "quinta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Crijina Chagas Flores",
+      "professors": [
+        "Crijina Chagas Flores"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Metodologia da Pesquisa Científica",
+      "offerCode": "SISV60 - 1288 - 2027.1",
+      "code": "SISV60",
+      "credits": 4,
+      "semester": "4º semestre",
+      "semesterNumber": 4,
+      "days": [
+        "sábado"
+      ],
+      "day": "sábado",
+      "hours": "13h50–16h20 e 16h40–17h30",
+      "timeSlots": "2º Horário (13:50-14:40); 3º Horário (14:40-15:30); 4º Horário (15:30-16:20); 5º Horário (16:40-17:30)",
+      "room": "Sala não informada",
+      "professor": "Viviane Maria Lélis Carvalho",
+      "professors": [
+        "Viviane Maria Lélis Carvalho"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Redes de Computadores",
+      "offerCode": "SISV78 - 1288 - 2027.1",
+      "code": "SISV78",
+      "credits": 4,
+      "semester": "4º semestre",
+      "semesterNumber": 4,
+      "days": [
+        "segunda-feira"
+      ],
+      "day": "segunda-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Igor Luiz Oliveira de Souza",
+      "professors": [
+        "Igor Luiz Oliveira de Souza"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Programação Web I",
+      "offerCode": "TEC23 - 1288 - 2027.1",
+      "code": "TEC23",
+      "credits": 4,
+      "semester": "4º semestre",
+      "semesterNumber": 4,
+      "days": [
+        "quarta-feira"
+      ],
+      "day": "quarta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Bruno Silvério Costa",
+      "professors": [
+        "Bruno Silvério Costa"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Empreendedorismo",
+      "offerCode": "ADMV07 - 1288 - 2027.1",
+      "code": "ADMV07",
+      "credits": 4,
+      "semester": "4º semestre",
+      "semesterNumber": 4,
+      "days": [
+        "terça-feira"
+      ],
+      "day": "terça-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Valéria Melo Ferraz",
+      "professors": [
+        "Valéria Melo Ferraz"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Economia (T1)",
+      "offerCode": "ECOV02 - 1288 - T1 - 2027.1",
+      "code": "ECOV02",
+      "credits": 4,
+      "semester": "5º semestre",
+      "semesterNumber": 5,
+      "days": [
+        "terça-feira"
+      ],
+      "day": "terça-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Ualace Roberto de Jesus Oliveira",
+      "professors": [
+        "Ualace Roberto de Jesus Oliveira"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Atividades Curriculares de Extensão II",
+      "offerCode": "EXT32 - 1288 - 2027.1",
+      "code": "EXT32",
+      "credits": 4,
+      "semester": "5º semestre",
+      "semesterNumber": 5,
+      "days": [
+        "quarta-feira",
+        "quinta-feira"
+      ],
+      "day": "quarta-feira e quinta-feira",
+      "hours": "16h40–18h20",
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
+      "professor": "Cláudio Rodolfo Sousa de Oliveira",
+      "professors": [
+        "Cláudio Rodolfo Sousa de Oliveira"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Banco de Dados II",
+      "offerCode": "SISV15 - 1288 - 2027.1",
+      "code": "SISV15",
+      "credits": 4,
+      "semester": "5º semestre",
+      "semesterNumber": 5,
+      "days": [
+        "sábado"
+      ],
+      "day": "sábado",
+      "hours": "13h50–16h20 e 16h40–17h30",
+      "timeSlots": "2º Horário (13:50-14:40); 3º Horário (14:40-15:30); 4º Horário (15:30-16:20); 5º Horário (16:40-17:30)",
+      "room": "Sala não informada",
+      "professor": "Luís Paulo da Silva Carvalho e Pablo Freire Matos",
+      "professors": [
+        "Luís Paulo da Silva Carvalho",
+        "Pablo Freire Matos"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Processo de Desenvolvimento de Software",
+      "offerCode": "SISV64 - 1288 - 2027.1",
+      "code": "SISV64",
+      "credits": 4,
+      "semester": "5º semestre",
+      "semesterNumber": 5,
+      "days": [
+        "quarta-feira"
+      ],
+      "day": "quarta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Crijina Chagas Flores",
+      "professors": [
+        "Crijina Chagas Flores"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Projeto e Administração de Redes",
+      "offerCode": "SISV65 - 1288 - 2027.1",
+      "code": "SISV65",
+      "credits": 4,
+      "semester": "5º semestre",
+      "semesterNumber": 5,
+      "days": [
+        "quinta-feira"
+      ],
+      "day": "quinta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Igor Luiz Oliveira de Souza",
+      "professors": [
+        "Igor Luiz Oliveira de Souza"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Complexidade de Algoritmos",
+      "offerCode": "SISV66 - 1288 - 2027.1",
+      "code": "SISV66",
+      "credits": 4,
+      "semester": "5º semestre",
+      "semesterNumber": 5,
+      "days": [
+        "sexta-feira"
+      ],
+      "day": "sexta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Stênio Longo Araújo",
+      "professors": [
+        "Stênio Longo Araújo"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Programação Web II",
+      "offerCode": "TEC30 - 1288 - 2027.1",
+      "code": "TEC30",
+      "credits": 4,
+      "semester": "5º semestre",
+      "semesterNumber": 5,
+      "days": [
+        "segunda-feira"
+      ],
+      "day": "segunda-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Alexandro dos Santos Silva",
+      "professors": [
+        "Alexandro dos Santos Silva"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Atividades Curriculares de Extensão III",
+      "offerCode": "EXT39 - 1288 - 2027.1",
+      "code": "EXT39",
+      "credits": 4,
+      "semester": "6º semestre",
+      "semesterNumber": 6,
+      "days": [
+        "segunda-feira",
+        "terça-feira"
+      ],
+      "day": "segunda-feira e terça-feira",
+      "hours": "16h40–18h20",
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
+      "professor": "Amanda Ferraz de Oliveira Passos",
+      "professors": [
+        "Amanda Ferraz de Oliveira Passos"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Engenharia de Software",
+      "offerCode": "SISV20 - 1288 - 2027.1",
+      "code": "SISV20",
+      "credits": 4,
+      "semester": "6º semestre",
+      "semesterNumber": 6,
+      "days": [
+        "quarta-feira"
+      ],
+      "day": "quarta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Crescêncio Rodrigues Lima Neto",
+      "professors": [
+        "Crescêncio Rodrigues Lima Neto"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Inteligência Artificial",
+      "offerCode": "SISV68 - 1288 - 2027.1",
+      "code": "SISV68",
+      "credits": 4,
+      "semester": "6º semestre",
+      "semesterNumber": 6,
+      "days": [
+        "segunda-feira"
+      ],
+      "day": "segunda-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Bruno Silvério Costa e Aline Silva Costa",
+      "professors": [
+        "Bruno Silvério Costa",
+        "Aline Silva Costa"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Gestão de Projetos",
+      "offerCode": "SISV72 - 1288 - 2027.1",
+      "code": "SISV72",
+      "credits": 4,
+      "semester": "6º semestre",
+      "semesterNumber": 6,
+      "days": [
+        "terça-feira"
+      ],
+      "day": "terça-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Amanda Ferraz de Oliveira Passos",
+      "professors": [
+        "Amanda Ferraz de Oliveira Passos"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Programação para Dispositivos Móveis",
+      "offerCode": "SISV73 - 1288 - 2027.1",
+      "code": "SISV73",
+      "credits": 4,
+      "semester": "6º semestre",
+      "semesterNumber": 6,
+      "days": [
+        "sexta-feira"
+      ],
+      "day": "sexta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Luís Paulo da Silva Carvalho",
+      "professors": [
+        "Luís Paulo da Silva Carvalho"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Sistemas Distribuídos",
+      "offerCode": "SISV79 - 1288 - 2027.1",
+      "code": "SISV79",
+      "credits": 4,
+      "semester": "6º semestre",
+      "semesterNumber": 6,
+      "days": [
+        "sábado"
+      ],
+      "day": "sábado",
+      "hours": "13h50–16h20 e 16h40–17h30",
+      "timeSlots": "2º Horário (13:50-14:40); 3º Horário (14:40-15:30); 4º Horário (15:30-16:20); 5º Horário (16:40-17:30)",
+      "room": "Sala não informada",
+      "professor": "Leonardo Barreto Campos",
+      "professors": [
+        "Leonardo Barreto Campos"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Segurança da Informação",
+      "offerCode": "TEC37 - 1288 - 2027.1",
+      "code": "TEC37",
+      "credits": 4,
+      "semester": "6º semestre",
+      "semesterNumber": 6,
+      "days": [
+        "quinta-feira"
+      ],
+      "day": "quinta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Stênio Longo Araújo",
+      "professors": [
+        "Stênio Longo Araújo"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Atividades Curriculares de Extensão IV",
+      "offerCode": "EXT45 - 1288 - 2027.1",
+      "code": "EXT45",
+      "credits": 4,
+      "semester": "7º semestre",
+      "semesterNumber": 7,
+      "days": [
+        "terça-feira",
+        "sexta-feira"
+      ],
+      "day": "terça-feira e sexta-feira",
+      "hours": "16h40–18h20",
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
+      "professor": "Marcela Alves Pereira e Pablo Freire Matos",
+      "professors": [
+        "Marcela Alves Pereira",
+        "Pablo Freire Matos"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Interface Homem-Máquina",
+      "offerCode": "SISV19 - 1288 - 2027.1",
+      "code": "SISV19",
+      "credits": 4,
+      "semester": "7º semestre",
+      "semesterNumber": 7,
+      "days": [
+        "sexta-feira"
+      ],
+      "day": "sexta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Bruno Silvério Costa",
+      "professors": [
+        "Bruno Silvério Costa"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Sistemas de Apoio à Decisão",
+      "offerCode": "SISV25 - 1288 - 2027.1",
+      "code": "SISV25",
+      "credits": 4,
+      "semester": "7º semestre",
+      "semesterNumber": 7,
+      "days": [
+        "segunda-feira"
+      ],
+      "day": "segunda-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Amanda Ferraz de Oliveira Passos",
+      "professors": [
+        "Amanda Ferraz de Oliveira Passos"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Qualidade de Software",
+      "offerCode": "SISV71 - 1288 - 2027.1",
+      "code": "SISV71",
+      "credits": 4,
+      "semester": "7º semestre",
+      "semesterNumber": 7,
+      "days": [
+        "quinta-feira"
+      ],
+      "day": "quinta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Crescêncio Rodrigues Lima Neto",
+      "professors": [
+        "Crescêncio Rodrigues Lima Neto"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Desenvolvimento Distribuído na Internet",
+      "offerCode": "SISV76 - 1288 - 2027.1",
+      "code": "SISV76",
+      "credits": 4,
+      "semester": "7º semestre",
+      "semesterNumber": 7,
+      "days": [
+        "quarta-feira"
+      ],
+      "day": "quarta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Luís Paulo da Silva Carvalho",
+      "professors": [
+        "Luís Paulo da Silva Carvalho"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Trabalho de Conclusão de Curso I",
+      "offerCode": "SUP42 - 1288 - 2027.1",
+      "code": "SUP42",
+      "credits": 2,
+      "semester": "7º semestre",
+      "semesterNumber": 7,
+      "days": [
+        "quarta-feira"
+      ],
+      "day": "quarta-feira",
+      "hours": "16h40–18h20",
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
+      "professor": "Djan Almeida Santos",
+      "professors": [
+        "Djan Almeida Santos"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Optativa A",
+      "offerCode": "OptativaA - 1288 - 2027.1",
+      "code": "OptativaA",
+      "credits": 4,
+      "semester": "7º semestre",
+      "semesterNumber": 7,
+      "days": [
+        "terça-feira"
+      ],
+      "day": "terça-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Igor Luiz Oliveira de Souza",
+      "professors": [
+        "Igor Luiz Oliveira de Souza"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Trabalho de Conclusão de Curso I",
+      "offerCode": "SISV34 - 246 - 2027.1",
+      "code": "SISV34",
+      "credits": 2,
+      "semester": "7º semestre",
+      "semesterNumber": 7,
+      "days": [
+        "quarta-feira"
+      ],
+      "day": "quarta-feira",
+      "hours": "16h40–18h20",
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
+      "professor": "Djan Almeida Santos",
+      "professors": [
+        "Djan Almeida Santos"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Estágio Supervisionado",
+      "offerCode": "SISV80 - 246 - 2027.1",
+      "code": "SISV80",
+      "credits": 2,
+      "semester": "7º semestre",
+      "semesterNumber": 7,
+      "days": [
+        "quinta-feira"
+      ],
+      "day": "quinta-feira",
+      "hours": "16h40–18h20",
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
+      "professor": "Stênio Longo Araújo",
+      "professors": [
+        "Stênio Longo Araújo"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Língua Brasileira de Sinais",
+      "offerCode": "EDUV27 - 1288 - 2027.1",
+      "code": "EDUV27",
+      "credits": 4,
+      "semester": "7º semestre",
+      "semesterNumber": 7,
+      "days": [
+        "terça-feira"
+      ],
+      "day": "terça-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Marcelo Meira Alves",
+      "professors": [
+        "Marcelo Meira Alves"
+      ],
+      "isPreliminary": true
     },
     {
       "discipline": "Meio Ambiente",
+      "offerCode": "SISV75 - 246 - 2027.1",
+      "code": "SISV75",
+      "credits": 4,
       "semester": "8º semestre",
       "semesterNumber": 8,
-      "day": "sexta-feira",
+      "days": [
+        "quinta-feira"
+      ],
+      "day": "quinta-feira",
       "hours": "18h30–20h10 e 20h20–22h",
-      "room": "H101",
-      "professor": "Docente de Meio Ambiente — identificação pendente",
-      "professorIdentifier": "meio ambiente",
-      "professorEmail": ""
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Adeid Rodrigues Santos Silva",
+      "professors": [
+        "Adeid Rodrigues Santos Silva"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Trabalho de Conclusão de Curso II",
+      "offerCode": "SISV35 - 246 - 2027.1",
+      "code": "SISV35",
+      "credits": 2,
+      "semester": "8º semestre",
+      "semesterNumber": 8,
+      "days": [
+        "terça-feira"
+      ],
+      "day": "terça-feira",
+      "hours": "16h40–18h20",
+      "timeSlots": "5º Horário (16:40-17:30); 6º Horário (17:30-18:20)",
+      "room": "Sala não informada",
+      "professor": "Leonardo Barreto Campos",
+      "professors": [
+        "Leonardo Barreto Campos"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Optativa C",
+      "offerCode": "OptativaC - 246 - 2027.1",
+      "code": "OptativaC",
+      "credits": 4,
+      "semester": "8º semestre",
+      "semesterNumber": 8,
+      "days": [
+        "terça-feira"
+      ],
+      "day": "terça-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Crescêncio Rodrigues Lima Neto",
+      "professors": [
+        "Crescêncio Rodrigues Lima Neto"
+      ],
+      "isPreliminary": true
+    },
+    {
+      "discipline": "Optativa D",
+      "offerCode": "OptativaD - 246 - 2027.1",
+      "code": "OptativaD",
+      "credits": 4,
+      "semester": "8º semestre",
+      "semesterNumber": 8,
+      "days": [
+        "quarta-feira"
+      ],
+      "day": "quarta-feira",
+      "hours": "18h30–20h10 e 20h20–22h",
+      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
+      "room": "Sala não informada",
+      "professor": "Viviane Maria Lélis Carvalho",
+      "professors": [
+        "Viviane Maria Lélis Carvalho"
+      ],
+      "isPreliminary": true
     }
   ],
   "disciplineAliases": {
     "Administração": [
-      "ADM"
+      "ADM",
+      "ADMV06",
+      "ADMV06 - 1288 - 2027.1"
     ],
     "Algoritmo e Programação": [
       "AP",
-      "algoritmos e programação"
+      "algoritmos e programação",
+      "algoritmos",
+      "SISV53",
+      "SISV53 - 1288 - 2027.1"
     ],
     "Análise e Modelagem de Sistemas": [
-      "AMS"
-    ],
-    "Arquitetura de Software": [
-      "arquitetura software",
-      "arq software"
+      "AMS",
+      "SISV18",
+      "SISV18 - 1288 - 2027.1"
     ],
     "Atividades Curriculares de Extensão I": [
       "ACEX I",
@@ -1461,7 +3314,10 @@
       "ACEX 1",
       "ACE I",
       "ACE1",
-      "ACE 1"
+      "ACE 1",
+      "Extensão I",
+      "EXT25",
+      "EXT25 - 1288 - 2027.1"
     ],
     "Atividades Curriculares de Extensão II": [
       "ACEX II",
@@ -1469,7 +3325,10 @@
       "ACEX 2",
       "ACE II",
       "ACE2",
-      "ACE 2"
+      "ACE 2",
+      "Extensão II",
+      "EXT32",
+      "EXT32 - 1288 - 2027.1"
     ],
     "Atividades Curriculares de Extensão III": [
       "ACEX III",
@@ -1477,7 +3336,10 @@
       "ACEX 3",
       "ACE III",
       "ACE3",
-      "ACE 3"
+      "ACE 3",
+      "Extensão III",
+      "EXT39",
+      "EXT39 - 1288 - 2027.1"
     ],
     "Atividades Curriculares de Extensão IV": [
       "ACEX IV",
@@ -1485,275 +3347,393 @@
       "ACEX 4",
       "ACE IV",
       "ACE4",
-      "ACE 4"
+      "ACE 4",
+      "Extensão IV",
+      "EXT45",
+      "EXT45 - 1288 - 2027.1"
     ],
     "Banco de Dados I": [
       "BD I",
-      "BDI",
       "BD1",
-      "BD 1"
+      "BD 1",
+      "BDI",
+      "SISV10",
+      "SISV10 - 1288 - 2027.1"
     ],
     "Banco de Dados II": [
       "BD II",
-      "BDII",
       "BD2",
-      "BD 2"
-    ],
-    "Complexidade de Algoritmos": [
-      "complexidade",
-      "comp algoritmos"
-    ],
-    "Computador, Ética e Sociedade": [
-      "CES"
-    ],
-    "Comércio Eletrônico": [
-      "e-commerce",
-      "ecommerce"
-    ],
-    "Contabilidade Geral e Custos": [
-      "CGC",
-      "contabilidade e custos"
+      "BD 2",
+      "BDII",
+      "SISV15",
+      "SISV15 - 1288 - 2027.1"
     ],
     "Cálculo Diferencial Aplicado à Computação": [
       "CDAC",
+      "Cálculo",
+      "Calculo",
+      "Cálculo Diferencial",
       "cálculo aplicado",
       "calculo aplicado",
       "cálculo",
-      "calculo"
+      "calculo",
+      "MATV15",
+      "MATV15 - 1288 - 2027.1"
+    ],
+    "Complexidade de Algoritmos": [
+      "CA",
+      "Complexidade",
+      "complexidade",
+      "comp algoritmos",
+      "SISV66",
+      "SISV66 - 1288 - 2027.1"
+    ],
+    "Computador, Ética e Sociedade": [
+      "CES",
+      "Ética",
+      "Etica",
+      "Computador Ética e Sociedade",
+      "SISV56",
+      "SISV56 - 1288 - 2027.1"
+    ],
+    "Desenvolvimento Distribuído na Internet": [
+      "DDI",
+      "SISV76",
+      "SISV76 - 1288 - 2027.1"
     ],
     "Direito Cibernético": [
-      "DC"
+      "DC",
+      "Direito",
+      "HUM17",
+      "HUM17 - 1288 - 2027.1"
     ],
-    "Economia": [
-      "ECO",
-      "econimia"
+    "Economia (T1)": [
+      "Economia",
+      "Economia T1",
+      "ECOV02",
+      "ECOV02 - 1288 - T1 - 2027.1"
     ],
     "Empreendedorismo": [
-      "EMP"
+      "EMP",
+      "ADMV07",
+      "ADMV07 - 1288 - 2027.1"
     ],
     "Engenharia de Software": [
+      "ES",
+      "Eng Software",
       "eng software",
-      "eng de software"
-    ],
-    "Estruturas de Dados": [
-      "ED"
+      "eng de software",
+      "SISV20",
+      "SISV20 - 1288 - 2027.1"
     ],
     "Estágio Supervisionado": [
+      "Estágio",
+      "Estagio",
+      "Estágio Curricular",
       "estágio",
-      "estagio"
+      "estagio",
+      "SISV80",
+      "SISV80 - 246 - 2027.1"
+    ],
+    "Estruturas de Dados": [
+      "ED",
+      "Estrutura de Dados",
+      "SISV06",
+      "SISV06 - 1288 - 2027.1"
     ],
     "Fundamentos de Sistemas de Informação": [
-      "FSI"
+      "FSI",
+      "SISV52",
+      "SISV52 - 1288 - 2027.1"
     ],
     "Gestão de Projetos": [
-      "GP"
-    ],
-    "Gestão e Governança de TI": [
-      "GGTI",
-      "governança de TI",
-      "governanca de TI"
+      "GP",
+      "SISV72",
+      "SISV72 - 1288 - 2027.1"
     ],
     "Inglês Aplicado à Computação": [
+      "Inglês",
+      "Ingles",
       "IAC",
       "inglês aplicado",
-      "ingles aplicado"
+      "ingles aplicado",
+      "EDUV25",
+      "EDUV25 - 1288 - 2027.1"
     ],
     "Inteligência Artificial": [
-      "IA"
+      "IA",
+      "SISV68",
+      "SISV68 - 1288 - 2027.1"
     ],
-    "Inteligência do Negócio": [
-      "BI",
-      "business intelligence"
-    ],
-    "Interface Homem Máquina": [
+    "Interface Homem-Máquina": [
       "IHM",
-      "IHC"
+      "Interface Homem Máquina",
+      "Interface Homem Maquina",
+      "SISV19",
+      "SISV19 - 1288 - 2027.1"
     ],
     "Introdução à Ciência da Computação": [
-      "ICC"
+      "ICC",
+      "SISV54",
+      "SISV54 - 1288 - 2027.1"
     ],
     "Leitura e Produção de Gêneros Acadêmicos": [
       "LPGA",
-      "leitura e produção"
-    ],
-    "Linguagem Brasileira de Sinais - Libras": [
-      "LIBRAS"
+      "Leitura e Produção",
+      "leitura e produção",
+      "EDUV26",
+      "EDUV26 - 1288 - 2027.1"
     ],
     "Linguagem de Programação I": [
       "LP I",
-      "LPI",
       "LP1",
-      "LP 1"
+      "LP 1",
+      "LPI",
+      "SISV02",
+      "SISV02 - 1288 - 2027.1"
     ],
     "Linguagem de Programação II": [
       "LP II",
-      "LPII",
       "LP2",
-      "LP 2"
+      "LP 2",
+      "LPII",
+      "SISV05",
+      "SISV05 - 1288 - 2027.1"
+    ],
+    "Língua Brasileira de Sinais": [
+      "Libras",
+      "LIBRAS",
+      "EDUV27",
+      "EDUV27 - 1288 - 2027.1"
     ],
     "Matemática Discreta I": [
       "MD I",
-      "MDI",
       "MD1",
-      "MD 1"
+      "MD 1",
+      "MDI",
+      "MATV13",
+      "MATV13 - 1288 - 2027.1"
     ],
     "Matemática Discreta II": [
       "MD II",
-      "MDII",
       "MD2",
-      "MD 2"
+      "MD 2",
+      "MDII",
+      "MATV14",
+      "MATV14 - 1288 - 2027.1"
     ],
     "Meio Ambiente": [
-      "meio ambiente"
+      "MA",
+      "meio ambiente",
+      "SISV75",
+      "SISV75 - 246 - 2027.1"
     ],
     "Metodologia da Pesquisa Científica": [
-      "MPC"
+      "MPC",
+      "Metodologia",
+      "SISV60",
+      "SISV60 - 1288 - 2027.1"
+    ],
+    "Optativa A": [
+      "OptativaA",
+      "OptativaA - 1288 - 2027.1"
+    ],
+    "Optativa C": [
+      "OptativaC",
+      "OptativaC - 246 - 2027.1"
+    ],
+    "Optativa D": [
+      "OptativaD",
+      "OptativaD - 246 - 2027.1"
     ],
     "Organização e Arquitetura de Computadores": [
-      "OAC"
+      "OAC",
+      "SISV03",
+      "SISV03 - 1288 - 2027.1"
     ],
     "Organização, Sistemas e Métodos": [
-      "OSM"
+      "OSM",
+      "Organização Sistemas e Métodos",
+      "ADMV02",
+      "ADMV02 - 1288 - 2027.1"
     ],
-    "Paradigmas de Linguagens de Programação": [
-      "PLP"
+    "Probabilidade e Estatística (T3)": [
+      "Probabilidade e Estatística T3",
+      "Estatística T3",
+      "PE T3",
+      "MATV06 T3",
+      "MATV06",
+      "MATV06 - 1288 - T3 - 2027.1"
     ],
-    "Probabilidade e Estatística": [
-      "probabilidade e estatística",
-      "prob e estatística",
-      "estatística"
+    "Probabilidade e Estatística (T4)": [
+      "Probabilidade e Estatística T4",
+      "Estatística T4",
+      "PE T4",
+      "MATV06 T4",
+      "MATV06",
+      "MATV06 - 1288 - T4 - 2027.1"
     ],
     "Processo de Desenvolvimento de Software": [
-      "PDS"
-    ],
-    "Programação Web": [
-      "PW"
-    ],
-    "Programação Web I": [
-      "PW I",
-      "PWI",
-      "PW1",
-      "PW 1"
-    ],
-    "Programação Web II": [
-      "PW II",
-      "PWII",
-      "PW2",
-      "PW 2"
+      "PDS",
+      "SISV64",
+      "SISV64 - 1288 - 2027.1"
     ],
     "Programação para Dispositivos Móveis": [
       "PDM",
+      "Mobile",
+      "Dispositivos Móveis",
       "programação mobile",
-      "programacao mobile"
+      "programacao mobile",
+      "SISV73",
+      "SISV73 - 1288 - 2027.1"
+    ],
+    "Programação Web I": [
+      "PW I",
+      "PW1",
+      "PW 1",
+      "Web I",
+      "Web 1",
+      "PWI",
+      "TEC23",
+      "TEC23 - 1288 - 2027.1"
+    ],
+    "Programação Web II": [
+      "PW II",
+      "PW2",
+      "PW 2",
+      "Web II",
+      "Web 2",
+      "PWII",
+      "TEC30",
+      "TEC30 - 1288 - 2027.1"
     ],
     "Projeto e Administração de Redes": [
-      "PAR"
+      "PAR",
+      "SISV65",
+      "SISV65 - 1288 - 2027.1"
     ],
     "Qualidade de Software": [
-      "QS"
+      "QS",
+      "SISV71",
+      "SISV71 - 1288 - 2027.1"
     ],
     "Redes de Computadores": [
-      "RC"
+      "RC",
+      "Redes",
+      "SISV78",
+      "SISV78 - 1288 - 2027.1"
     ],
     "Segurança da Informação": [
+      "SI",
+      "Segurança",
+      "Seguranca",
       "segurança da info",
       "seguranca da info",
-      "seg info"
-    ],
-    "Segurança de Redes de Computadores": [
-      "SRC",
-      "segurança de redes",
-      "seguranca de redes"
-    ],
-    "Segurança e Auditoria de Sistemas": [
-      "SAS"
-    ],
-    "Sistemas Distribuídos": [
-      "SD"
-    ],
-    "Sistemas Operacionais": [
-      "SO"
+      "seg info",
+      "TEC37",
+      "TEC37 - 1288 - 2027.1"
     ],
     "Sistemas de Apoio à Decisão": [
-      "SAD"
+      "SAD",
+      "SISV25",
+      "SISV25 - 1288 - 2027.1"
+    ],
+    "Sistemas Distribuídos": [
+      "SD",
+      "SISV79",
+      "SISV79 - 1288 - 2027.1"
+    ],
+    "Sistemas Operacionais": [
+      "SO",
+      "SISV07",
+      "SISV07 - 1288 - 2027.1"
     ],
     "Trabalho de Conclusão de Curso I": [
       "TCC I",
-      "TCCI",
+      "TCC 1",
       "TCC1",
-      "TCC 1"
+      "SUP42",
+      "SISV34",
+      "SUP42 - 1288 - 2027.1",
+      "SISV34 - 246 - 2027.1",
+      "TCCI"
     ],
     "Trabalho de Conclusão de Curso II": [
       "TCC II",
-      "TCCII",
+      "TCC 2",
       "TCC2",
-      "TCC 2"
+      "SISV35",
+      "SISV35 - 246 - 2027.1",
+      "TCCII"
     ]
   },
   "disciplineCodes": {
-    "Administração": "ADM",
-    "Algoritmo e Programação": "AP",
-    "Análise e Modelagem de Sistemas": "AMS",
-    "Arquitetura de Software": "AS",
-    "Atividades Curriculares de Extensão I": "ACEX I",
-    "Atividades Curriculares de Extensão II": "ACEX II",
-    "Atividades Curriculares de Extensão III": "ACEX III",
-    "Atividades Curriculares de Extensão IV": "ACEX IV",
-    "Banco de Dados I": "BDI",
-    "Banco de Dados II": "BDII",
-    "Complexidade de Algoritmos": "CA",
-    "Computador, Ética e Sociedade": "CES",
-    "Comércio Eletrônico": "CE",
-    "Contabilidade Geral e Custos": "CGC",
-    "Cálculo Diferencial Aplicado à Computação": "CDAC",
-    "Direito Cibernético": "DC",
-    "Economia": "ECO",
-    "Empreendedorismo": "EMP",
-    "Engenharia de Software": "ES",
-    "Estruturas de Dados": "ED",
-    "Estágio Supervisionado": "EST",
-    "Fundamentos de Sistemas de Informação": "FSI",
-    "Gestão de Projetos": "GP",
-    "Gestão e Governança de TI": "GGTI",
-    "Inglês Aplicado à Computação": "IAC",
-    "Inteligência Artificial": "IA",
-    "Inteligência do Negócio": "BI",
-    "Interface Homem Máquina": "IHM",
-    "Introdução à Ciência da Computação": "ICC",
-    "Leitura e Produção de Gêneros Acadêmicos": "LPGA",
-    "Linguagem Brasileira de Sinais - Libras": "LIBRAS",
-    "Linguagem de Programação I": "LPI",
-    "Linguagem de Programação II": "LPII",
-    "Matemática Discreta I": "MDI",
-    "Matemática Discreta II": "MDII",
-    "Meio Ambiente": "MA",
-    "Metodologia da Pesquisa Científica": "MPC",
-    "Organização e Arquitetura de Computadores": "OAC",
-    "Organização, Sistemas e Métodos": "OSM",
-    "Paradigmas de Linguagens de Programação": "PLP",
-    "Probabilidade e Estatística": "PE",
-    "Processo de Desenvolvimento de Software": "PDS",
-    "Programação Web": "PW",
-    "Programação Web I": "PWI",
-    "Programação Web II": "PWII",
-    "Programação para Dispositivos Móveis": "PDM",
-    "Projeto e Administração de Redes": "PAR",
-    "Qualidade de Software": "QS",
-    "Redes de Computadores": "RC",
-    "Segurança da Informação": "SI",
-    "Segurança de Redes de Computadores": "SRC",
-    "Segurança e Auditoria de Sistemas": "SAS",
-    "Sistemas Distribuídos": "SD",
-    "Sistemas Operacionais": "SO",
-    "Sistemas de Apoio à Decisão": "SAD",
-    "Trabalho de Conclusão de Curso I": "TCCI",
-    "Trabalho de Conclusão de Curso II": "TCCII"
+    "Administração": "ADMV06",
+    "Algoritmo e Programação": "SISV53",
+    "Análise e Modelagem de Sistemas": "SISV18",
+    "Atividades Curriculares de Extensão I": "EXT25",
+    "Atividades Curriculares de Extensão II": "EXT32",
+    "Atividades Curriculares de Extensão III": "EXT39",
+    "Atividades Curriculares de Extensão IV": "EXT45",
+    "Banco de Dados I": "SISV10",
+    "Banco de Dados II": "SISV15",
+    "Cálculo Diferencial Aplicado à Computação": "MATV15",
+    "Complexidade de Algoritmos": "SISV66",
+    "Computador, Ética e Sociedade": "SISV56",
+    "Desenvolvimento Distribuído na Internet": "SISV76",
+    "Direito Cibernético": "HUM17",
+    "Economia (T1)": "ECOV02",
+    "Empreendedorismo": "ADMV07",
+    "Engenharia de Software": "SISV20",
+    "Estágio Supervisionado": "SISV80",
+    "Estruturas de Dados": "SISV06",
+    "Fundamentos de Sistemas de Informação": "SISV52",
+    "Gestão de Projetos": "SISV72",
+    "Inglês Aplicado à Computação": "EDUV25",
+    "Inteligência Artificial": "SISV68",
+    "Interface Homem-Máquina": "SISV19",
+    "Introdução à Ciência da Computação": "SISV54",
+    "Leitura e Produção de Gêneros Acadêmicos": "EDUV26",
+    "Linguagem de Programação I": "SISV02",
+    "Linguagem de Programação II": "SISV05",
+    "Língua Brasileira de Sinais": "EDUV27",
+    "Matemática Discreta I": "MATV13",
+    "Matemática Discreta II": "MATV14",
+    "Meio Ambiente": "SISV75",
+    "Metodologia da Pesquisa Científica": "SISV60",
+    "Optativa A": "OptativaA",
+    "Optativa C": "OptativaC",
+    "Optativa D": "OptativaD",
+    "Organização e Arquitetura de Computadores": "SISV03",
+    "Organização, Sistemas e Métodos": "ADMV02",
+    "Probabilidade e Estatística (T3)": "MATV06",
+    "Probabilidade e Estatística (T4)": "MATV06",
+    "Processo de Desenvolvimento de Software": "SISV64",
+    "Programação para Dispositivos Móveis": "SISV73",
+    "Programação Web I": "TEC23",
+    "Programação Web II": "TEC30",
+    "Projeto e Administração de Redes": "SISV65",
+    "Qualidade de Software": "SISV71",
+    "Redes de Computadores": "SISV78",
+    "Segurança da Informação": "TEC37",
+    "Sistemas de Apoio à Decisão": "SISV25",
+    "Sistemas Distribuídos": "SISV79",
+    "Sistemas Operacionais": "SISV07",
+    "Trabalho de Conclusão de Curso I": "SUP42 / SISV34",
+    "Trabalho de Conclusão de Curso II": "SISV35"
   },
   "professorAliases": {
+    "Adeid Rodrigues Santos Silva": [
+      "adeid"
+    ],
     "Alexandro dos Santos Silva": [
       "alexandro",
       "alexandre",
       "alex"
+    ],
+    "Aline Silva Costa": [
+      "aline",
+      "aline costa"
     ],
     "Allan de Sousa Soares": [
       "allan",
@@ -1832,6 +3812,10 @@
       "luís paulo",
       "luís"
     ],
+    "Marcela Alves Pereira": [
+      "marcela",
+      "marcela pereira"
+    ],
     "Marcelo Meira Alves": [
       "marcelo meira",
       "meira",
@@ -1860,12 +3844,6 @@
       "stênio",
       "sten"
     ],
-    "Thiago Leonardo Bastos da Silva": [
-      "thiago bastos",
-      "bastos",
-      "thiago",
-      "thia"
-    ],
     "Ualace Roberto de Jesus Oliveira": [
       "ualace",
       "uala"
@@ -1877,11 +3855,6 @@
       "viviane",
       "lélis",
       "vivi"
-    ],
-    "Docente de Meio Ambiente — identificação pendente": [
-      "meio ambiente",
-      "substituto ambiental",
-      "engenharia ambiental"
     ]
   },
   "assistance": {
@@ -1893,12 +3866,12 @@
   },
   "shortcuts": {
     "calendar": {
-      "title": "Calendário Acadêmico",
+      "title": "Calendário Acadêmico 2027",
       "url": "apps/calendario/",
       "prompt": "calendário acadêmico",
-      "pdfUrl": "https://portal.ifba.edu.br/conquista/ensino/2026_02_13_CalendarioAcademico_IFBA_VCA_2026.pdf",
-      "sourceTitle": "Calendário Acadêmico IFBA VCA 2026",
-      "verifiedAt": "2026-02-13"
+      "pdfUrl": "apps/calendario/docs/calendario-academico-ifba-vca-2027.pdf",
+      "sourceTitle": "Calendário Acadêmico IFBA VCA 2027 — Graduação (Processo SEI 23281.008223/2026-59)",
+      "verifiedAt": "2026-12-20"
     },
     "barema": {
       "title": "Barema de Atividades Complementares",
@@ -1918,9 +3891,84 @@
       "prompt": "abrir SUAP"
     }
   },
-  "classroomCodes20262": {
-    "Interface Homem Máquina": "lgfnaife",
-    "Contabilidade Geral e Custos": "fbrgcmkr",
-    "Organização, Sistemas e Métodos": "vw5tlf7r"
+  "calendar2027": {
+    "year": 2027,
+    "campus": "IFBA Vitória da Conquista",
+    "level": "Graduação",
+    "approval": "Conselho de Campus — Ata 5299965",
+    "processoSei": "23281.008223/2026-59",
+    "reviewedAt": "2026-12-20",
+    "semesters": {
+      "2027.1": {
+        "renovacaoMatricula": "15/02 a 18/02/2027",
+        "reajustesMatricula": "22/02 e 23/02/2027",
+        "orientacaoCoordenacao": "24/02 e 25/02/2027",
+        "acolhimentoIngressantes": "01/03 e 02/03/2027",
+        "inicio": "01/03/2027",
+        "termino": "14/07/2027",
+        "diasLetivos": 102,
+        "sabadosLetivos": 15,
+        "limiteGuardaReligiosa": "08/03/2027",
+        "limiteTrancamento25": "31/03/2027",
+        "limiteAvaliacaoConhecimentosPrevios": "31/03/2027",
+        "requerimentoColacaoGrau": "16/04/2027",
+        "colacaoGrauOrdinaria": "23/04/2027",
+        "resultadosParciais": "14/07/2027",
+        "provasFinais": "15/07 a 21/07/2027",
+        "resultadosFinais": "22/07/2027",
+        "ultimoDiaNotasSuap": "22/07/2027",
+        "limiteNotasPfcTccAnterior2026_2": "12/02/2027",
+        "limiteNotasPfcTcc": "23/08/2027"
+      },
+      "2027.2": {
+        "renovacaoMatricula": "26/07 a 29/07/2027",
+        "reajustesMatricula": "02/08 e 03/08/2027",
+        "orientacaoCoordenacao": "04/08 e 05/08/2027",
+        "acolhimentoIngressantes": "09/08 e 10/08/2027",
+        "inicio": "09/08/2027",
+        "termino": "15/12/2027",
+        "diasLetivos": 102,
+        "sabadosLetivos": 17,
+        "limiteGuardaReligiosa": "16/08/2027",
+        "limiteTrancamento25": "08/09/2027",
+        "limiteAvaliacaoConhecimentosPrevios": "08/09/2027",
+        "requerimentoColacaoGrau": "24/09/2027",
+        "colacaoGrauOrdinaria": "01/10/2027",
+        "resultadosParciais": "15/12/2027",
+        "provasFinais": "16/12 a 22/12/2027",
+        "resultadosFinais": "23/12/2027",
+        "ultimoDiaNotasSuap": "30/12/2027",
+        "limiteNotasPfcTcc": "04/02/2028"
+      }
+    },
+    "recessosEventos": {
+      "feriasDocentes1": "04/01 a 05/02/2027 (33 dias)",
+      "feriasDocentes2": "26/07 a 06/08/2027 (12 dias)",
+      "carnaval": "06/02 a 10/02/2027",
+      "semanaSanta": "25/03 a 27/03/2027",
+      "saoJoao": "21/06 a 26/06/2027",
+      "sactec": "18/10 a 23/10/2027",
+      "novembroNegro": "24/11/2027",
+      "previsaoInicio2028_1": "06/03/2028"
+    },
+    "feriados": [
+      "01/01 — Confraternização Universal",
+      "09/02 — Carnaval",
+      "26/03 — Paixão de Cristo",
+      "21/04 — Tiradentes",
+      "01/05 — Dia do Trabalho",
+      "27/05 — Corpus Christi",
+      "24/06 — Dia de São João (municipal)",
+      "02/07 — Independência da Bahia (estadual)",
+      "15/08 — Dia da Padroeira de Vitória da Conquista (municipal)",
+      "07/09 — Independência do Brasil",
+      "11/10 — Dia do Servidor Público (28/10 usufruído em 11/10)",
+      "12/10 — Padroeira do Brasil",
+      "02/11 — Finados",
+      "09/11 — Aniversário de Vitória da Conquista (municipal)",
+      "15/11 — Proclamação da República",
+      "20/11 — Dia da Consciência Negra",
+      "25/12 — Natal"
+    ]
   }
 }

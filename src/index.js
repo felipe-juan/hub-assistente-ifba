@@ -2,7 +2,7 @@ import academicData from './data/offline-academic.json';
 import offlineCatalog from './data/offline-data.json';
 import manifestSummary from './data/manifest-summary.json';
 
-const VERSION = '2.0.50';
+const VERSION = '2.0.51';
 const RI_BASE = 'https://repositorio.ifba.edu.br/jspui';
 const RI_COLLECTION = `${RI_BASE}/simple-search`;
 
@@ -45,54 +45,322 @@ function scoreText(queryTokens, haystack) {
   return score;
 }
 
+function schedulePeriodLabel() {
+  const period = academicData?.period || '2027.1';
+  if (academicData?.isPreliminary || academicData?.scheduleStatus === 'preliminar') {
+    const label = academicData?.source?.version || 'Prévia (16/12/2026)';
+    return `${period} — ${label}`;
+  }
+  return period;
+}
+
+function schedulePrelimNote() {
+  if (!academicData?.isPreliminary && academicData?.scheduleStatus !== 'preliminar') return '';
+  return `\n\n⚠️ _${academicData.scheduleNotice || `Prévia (16/12/2026) do quadro de horários BSI ${academicData?.period || '2027.1'} — salas ainda não informadas; horários e salas podem sofrer ajustes antes do início das aulas.`}_`;
+}
+
+function groupOfferRows(rows) {
+  const grouped = [];
+  const byKey = new Map();
+  for (const s of rows) {
+    const key = s.offerCode ? `${s.offerCode}|${s.hours || ''}` : `${s.discipline}|${s.semester}|${s.professor}|${s.hours || ''}|${s.day || ''}`;
+    const existing = byKey.get(key);
+    if (existing) {
+      if (s.day && !existing._days.includes(s.day)) existing._days.push(s.day);
+    } else {
+      const clone = { ...s, _days: s.day ? [s.day] : [] };
+      byKey.set(key, clone);
+      grouped.push(clone);
+    }
+  }
+  return grouped.map((item) => ({ ...item, day: item._days.join(' e ') || item.day || '' }));
+}
+
+function formatScheduleItem(s, { includeProfessor = true } = {}) {
+  const roomText = String(s.room || '').trim() || 'Sala não informada';
+  const roomDisplay = /^sala\b/i.test(roomText) ? roomText : `Sala ${roomText}`;
+  const offerMeta = [s.offerCode, s.credits ? `${s.credits} créd.` : ''].filter(Boolean).join(' · ');
+  const classroomCode = String(s.classroomCode || academicData?.classroomCodes?.[s.discipline] || '').trim();
+  const parts = [
+    `**${s.discipline || s.subject || s.name}**${s.semester ? ` (${s.semester})` : ''}`,
+    offerMeta ? `\`${offerMeta}\`` : '',
+    includeProfessor ? (s.professor || s.teacher || '') : '',
+    s.day || s.weekday || '',
+    s.hours || s.time || s.slot || '',
+    roomDisplay,
+    classroomCode ? `Classroom: \`${classroomCode}\`` : ''
+  ].filter(Boolean);
+  return `- ${parts.join(' · ')}`;
+}
+
+function extractSemesterNumber(qNorm) {
+  const direct = qNorm.match(/(?:^|\s)(?:semestre|periodo)\s*([1-8])(?:\s|$)|(?:^|\s)([1-8])\s*(?:semestre|periodo)(?:\s|$)/);
+  const directNum = Number(direct?.[1] || direct?.[2] || 0);
+  if (directNum >= 1 && directNum <= 8) return directNum;
+  const words = { primeiro: 1, segundo: 2, terceiro: 3, quarto: 4, quinto: 5, sexto: 6, setimo: 7, oitavo: 8 };
+  for (const [word, num] of Object.entries(words)) {
+    if (` ${qNorm} `.includes(` ${word} semestre `) || ` ${qNorm} `.includes(` semestre ${word} `)) return num;
+  }
+  return 0;
+}
+
+function extractDayFilter(qNorm) {
+  const days = [
+    ['segunda', 'segunda-feira'],
+    ['terca', 'terça-feira'],
+    ['quarta', 'quarta-feira'],
+    ['quinta', 'quinta-feira'],
+    ['sexta', 'sexta-feira'],
+    ['sabado', 'sábado']
+  ];
+  for (const [key, label] of days) {
+    if (` ${qNorm} `.includes(` ${key} `) || ` ${qNorm} `.includes(` ${key} feira `)) return label;
+  }
+  return '';
+}
+
+function matchProfessorFromQuery(qNorm, qTokens, professors) {
+  const aliasesMap = academicData?.professorAliases || {};
+  const professorCue = /\b(?:prof|professor|professora|docente|email|e mail|contato|sala|salas|horario|horarios|aula|aulas)\b/.test(qNorm);
+  let exact = null;
+  for (const p of professors) {
+    const aliases = [p.name, p.identifier, ...(aliasesMap[p.name] || [])]
+      .map(norm)
+      .filter(Boolean)
+      .sort((a, b) => b.length - a.length);
+    const matched = aliases.find((a) => {
+      if (!` ${qNorm} `.includes(` ${a} `)) return false;
+      if (a.length <= 4 && qTokens.length > 3 && !professorCue) return false;
+      return true;
+    });
+    if (matched && (!exact || matched.length > exact.alias.length)) exact = { item: p, alias: matched };
+  }
+  if (exact) return exact.item;
+
+  const profHits = professors
+    .map((p) => {
+      const text = [p.name, p.fullName, p.email, p.identifier, ...(aliasesMap[p.name] || [])].filter(Boolean).join(' ');
+      return { item: p, score: scoreText(qTokens, text) };
+    })
+    .filter((x) => x.score >= 3)
+    .sort((a, b) => b.score - a.score);
+  if (profHits.length && (professorCue || profHits[0].score >= 6)) return profHits[0].item;
+  return null;
+}
+
+function matchDisciplineFromQuery(qNorm) {
+  const aliasesMap = academicData?.disciplineAliases || {};
+  const codesMap = academicData?.disciplineCodes || {};
+  let best = null;
+  for (const disc of Object.keys(aliasesMap)) {
+    const candidates = [disc, codesMap[disc], ...(aliasesMap[disc] || [])]
+      .map(norm)
+      .filter(Boolean)
+      .sort((a, b) => b.length - a.length);
+    const matched = candidates.find((a) => ` ${qNorm} `.includes(` ${a} `));
+    if (matched && (!best || matched.length > best.alias.length)) best = { discipline: disc, alias: matched };
+  }
+  if (best) return best.discipline;
+  if (` ${qNorm} `.includes(' probabilidade e estatistica ') || ` ${qNorm} `.includes(' estatistica ')) {
+    return 'Probabilidade e Estatística';
+  }
+  return null;
+}
+
 function searchAcademic(query) {
   const qTokens = tokens(query);
   const qNorm = norm(query);
   const professors = listFrom(academicData?.professors);
   const schedules = listFrom(academicData?.scheduleEntries);
+  const periodLabel = schedulePeriodLabel();
+  const prelimNote = schedulePrelimNote();
+  const dayFilter = extractDayFilter(qNorm);
 
-  // Match professor
-  const profHits = professors
-    .map((p) => {
-      const text = [p.name, p.fullName, p.email, ...(p.aliases || []), ...(p.disciplines || [])].filter(Boolean).join(' ');
-      return { item: p, score: scoreText(qTokens, text) };
-    })
-    .filter((x) => x.score >= 3)
-    .sort((a, b) => b.score - a.score);
-
-  if (profHits.length && (qNorm.includes('prof') || qNorm.includes('email') || qNorm.includes('e-mail') || profHits[0].score >= 6)) {
-    const p = profHits[0].item;
-    const pName = p.name || p.fullName || 'Docente';
-    const pSchedules = schedules.filter((s) => norm(JSON.stringify(s)).includes(norm(pName)));
+  // 1. Match professor
+  const prof = matchProfessorFromQuery(qNorm, qTokens, professors);
+  if (prof) {
+    const pName = prof.name || prof.fullName || 'Docente';
+    const pSchedules = schedules.filter((s) => {
+      const teaches = (Array.isArray(s.professors) && s.professors.includes(pName)) || norm(s.professor || '') === norm(pName);
+      return teaches && (!dayFilter || s.day === dayFilter);
+    });
+    const rowsToShow = dayFilter ? pSchedules : groupOfferRows(pSchedules);
     const lines = [`**${pName}**`];
-    if (p.email) lines.push(`E-mail: ${p.email}`);
-    if (p.area || p.department) lines.push(`Área: ${p.area || p.department}`);
-    if (pSchedules.length) {
-      lines.push('\nHorários registrados (2026.2):');
-      for (const s of pSchedules.slice(0, 6)) {
-        const label = [s.discipline || s.subject || s.name, s.day || s.weekday, s.time || s.slot, s.room ? `Sala ${s.room}` : ''].filter(Boolean).join(' · ');
-        if (label) lines.push(`- ${label}`);
-      }
+    if (prof.email) lines.push(`E-mail: ${prof.email}`);
+    if (prof.area || prof.department) lines.push(`Área: ${prof.area || prof.department}`);
+    if (rowsToShow.length) {
+      lines.push(`\nHorários (${periodLabel}):`);
+      for (const s of rowsToShow.slice(0, 16)) lines.push(formatScheduleItem(s, { includeProfessor: false }));
+    } else if (dayFilter) {
+      lines.push(`\nNão encontrei aulas de ${pName} em ${dayFilter} (${periodLabel}).`);
     }
-    return { intent: 'professor', subject: pName, text: lines.join('\n'), sources: [] };
+    return { intent: 'professor', subject: pName, text: `${lines.join('\n')}${rowsToShow.length ? prelimNote : ''}`, sources: [] };
   }
 
-  // Match schedule / discipline
+  // 2. Match exact discipline / offer code
+  const matchedDisc = matchDisciplineFromQuery(qNorm);
+  if (matchedDisc) {
+    let discRows = schedules.filter((s) => {
+      const sameDisc = s.discipline === matchedDisc
+        || (matchedDisc === 'Probabilidade e Estatística' && String(s.discipline || '').startsWith('Probabilidade e Estatística'));
+      return sameDisc && (!dayFilter || s.day === dayFilter);
+    });
+    if (discRows.length > 1) {
+      const byCode = discRows.filter((s) => s.code && ` ${qNorm} `.includes(` ${norm(s.code)} `));
+      if (byCode.length && byCode.length < discRows.length) discRows = byCode;
+    }
+    if (discRows.length) {
+      const rowsToShow = dayFilter ? discRows : groupOfferRows(discRows);
+      const lines = [`**${matchedDisc}** — Horários (${periodLabel}):`];
+      for (const s of rowsToShow.slice(0, 16)) lines.push(formatScheduleItem(s));
+      return { intent: 'schedule', subject: matchedDisc, text: `${lines.join('\n')}${prelimNote}`, sources: [] };
+    }
+  }
+
+  // 3. Match semester schedule (1º to 8º semestre)
+  const semesterNum = extractSemesterNumber(qNorm);
+  if (semesterNum && /\b(?:horario|horarios|aula|aulas|disciplina|disciplinas|sala|salas|grade|semestre|periodo|quadro)\b/.test(qNorm)) {
+    const semRows = schedules.filter((s) => Number(s.semesterNumber) === semesterNum && (!dayFilter || s.day === dayFilter));
+    if (semRows.length) {
+      const rowsToShow = dayFilter ? semRows : groupOfferRows(semRows);
+      const heading = dayFilter
+        ? `**Aulas de ${dayFilter} — ${semesterNum}º semestre (${periodLabel})**`
+        : `**Quadro de horários — ${semesterNum}º semestre (${periodLabel})**`;
+      const lines = [heading];
+      for (const s of rowsToShow.slice(0, 20)) lines.push(formatScheduleItem(s));
+      return { intent: 'schedule', subject: `Horários ${semesterNum}º semestre`, text: `${lines.join('\n')}${prelimNote}`, sources: [] };
+    }
+  }
+
+  // 4. General schedule overview query (e.g. "quadro de horários 2027.1")
+  if (/\b(?:quadro de horarios?|grade de horarios?|horarios? 2027|horarios? bsi)\b/.test(qNorm)) {
+    const offerCount = listFrom(academicData?.offerings).length || 54;
+    const lines = [
+      `**Quadro de horários BSI — ${periodLabel}**`,
+      `Estão carregadas **${offerCount} ofertas** (${schedules.length} registros de aula) do **1º ao 8º semestre**.`,
+      'Todas as salas constam como **Sala não informada** nesta prévia.',
+      'Você pode consultar por semestre (ex.: *"horários do 3º semestre"*), disciplina (ex.: *"horário de IHM"* ou *"TCC I"*), código de oferta (ex.: *"SUP42"* / *"SISV34"*) ou professor.'
+    ];
+    return { intent: 'schedule', subject: `Quadro de horários ${academicData?.period || '2027.1'}`, text: `${lines.join('\n')}${prelimNote}`, sources: [] };
+  }
+
+  // 5. Fallback fuzzy match on schedule entries
   const schedHits = schedules
-    .map((s) => ({ item: s, score: scoreText(qTokens, JSON.stringify(s)) }))
+    .map((s) => ({
+      item: s,
+      score: scoreText(qTokens, [s.discipline, s.offerCode, s.code, s.professor, s.semester, s.day].filter(Boolean).join(' '))
+    }))
     .filter((x) => x.score >= 3)
     .sort((a, b) => b.score - a.score);
 
   if (schedHits.length && (qNorm.includes('horario') || qNorm.includes('sala') || qNorm.includes('semestre') || qNorm.includes('aula') || schedHits[0].score >= 6)) {
-    const lines = ['Encontrei estes horários/disciplinas (2026.2):'];
-    for (const { item: s } of schedHits.slice(0, 6)) {
-      const label = [s.discipline || s.subject || s.name, s.professor || s.teacher, s.day || s.weekday, s.time || s.slot, s.room ? `Sala ${s.room}` : ''].filter(Boolean).join(' · ');
-      if (label) lines.push(`- ${label}`);
+    const rowsToShow = dayFilter
+      ? schedHits.map((x) => x.item).filter((s) => s.day === dayFilter)
+      : groupOfferRows(schedHits.map((x) => x.item));
+    if (rowsToShow.length) {
+      const lines = [`Encontrei estes horários/disciplinas (${periodLabel}):`];
+      for (const s of rowsToShow.slice(0, 12)) lines.push(formatScheduleItem(s));
+      return { intent: 'schedule', subject: query.slice(0, 60), text: `${lines.join('\n')}${prelimNote}`, sources: [] };
     }
-    return { intent: 'schedule', subject: query.slice(0, 60), text: lines.join('\n'), sources: [] };
   }
 
   return null;
+}
+
+function searchCalendar(query) {
+  const cal = academicData?.calendar2027;
+  if (!cal) return null;
+  const qNorm = norm(query);
+  const s1 = cal.semesters?.['2027.1'];
+  const s2 = cal.semesters?.['2027.2'];
+  const rec = cal.recessosEventos || {};
+  if (!s1 || !s2) return null;
+
+  const hasExplicitCalendarKeyword = /\b(?:calendario|feriado|feriados|ferias|recesso|carnaval|semana santa|sao joao|sactec|novembro negro|colacao|formatura|trancamento|trancar|guarda religiosa|conhecimentos previos|prova final|provas finais|renovacao|rematricula|reajuste|acolhimento|2028)\b/.test(qNorm)
+    || /\b(?:inicio|comeca|comecam|termino|termina|fim)\b.*\b(?:semestre|aulas|ano letivo)\b/.test(qNorm)
+    || /\b(?:notas?|pfc|tcc)\b.*\b(?:suap|prazo|limite|2026 2)\b/.test(qNorm);
+  const isScheduleQuery = /\b(?:horario|horarios|quadro|grade|sala|salas|prof|professor|professora|docente|disciplina|disciplinas|oferta|creditos|sup42|sisv34)\b/.test(qNorm)
+    || extractSemesterNumber(qNorm) > 0;
+  if (isScheduleQuery && !hasExplicitCalendarKeyword) return null;
+
+  const isCalendarTopic = hasExplicitCalendarKeyword || /\b2027\b/.test(qNorm);
+  if (!isCalendarTopic) return null;
+
+  const source = {
+    title: academicData?.shortcuts?.calendar?.sourceTitle || `Calendário Acadêmico IFBA VCA 2027 — Graduação (Processo SEI ${cal.processoSei})`,
+    url: academicData?.shortcuts?.calendar?.url || 'apps/calendario/',
+    pdfUrl: academicData?.shortcuts?.calendar?.pdfUrl || 'apps/calendario/docs/calendario-academico-ifba-vca-2027.pdf',
+    kind: 'app'
+  };
+
+  if (/\b(?:feriado|feriados)\b/.test(qNorm)) {
+    const lines = [
+      `**Feriados no Calendário Acadêmico 2027 (IFBA VCA)**`,
+      ...(cal.feriados || []).map((f) => `- ${f}`)
+    ];
+    return { intent: 'calendar', subject: 'Feriados 2027', text: lines.join('\n'), sources: [source] };
+  }
+
+  if (/\b(?:ferias|recesso|carnaval|semana santa|sao joao|sactec|novembro negro)\b/.test(qNorm)) {
+    const lines = [
+      `**Recessos, férias docentes e eventos — Calendário 2027 (IFBA VCA)**`,
+      `- Férias docentes (1ª parcela): ${rec.feriasDocentes1}`,
+      `- Férias docentes (2ª parcela): ${rec.feriasDocentes2}`,
+      `- Carnaval: ${rec.carnaval}`,
+      `- Semana Santa: ${rec.semanaSanta}`,
+      `- São João: ${rec.saoJoao}`,
+      `- SACTEC: ${rec.sactec}`,
+      `- Novembro Negro: ${rec.novembroNegro}`,
+      `- Previsão de início de 2028.1: ${rec.previsaoInicio2028_1}`
+    ];
+    return { intent: 'calendar', subject: 'Recessos e eventos 2027', text: lines.join('\n'), sources: [source] };
+  }
+
+  if (/\b(?:trancamento|trancar|conhecimentos previos|guarda religiosa)\b/.test(qNorm)) {
+    const lines = [
+      `**Prazos acadêmicos — Graduação 2027 (Processo SEI ${cal.processoSei})**`,
+      `- **2027.1:** Trancamento (25%) e Avaliação de Conhecimentos Prévios até **${s1.limiteTrancamento25}**; guarda religiosa até **${s1.limiteGuardaReligiosa}**.`,
+      `- **2027.2:** Trancamento (25%) e Avaliação de Conhecimentos Prévios até **${s2.limiteTrancamento25}**; guarda religiosa até **${s2.limiteGuardaReligiosa}**.`
+    ];
+    return { intent: 'calendar', subject: 'Prazos de trancamento 2027', text: lines.join('\n'), sources: [source] };
+  }
+
+  if (/\b(?:colacao|formatura)\b/.test(qNorm)) {
+    const lines = [
+      `**Colação de Grau Ordinária — Graduação 2027 (IFBA VCA)**`,
+      `- **1ª Colação de Grau Ordinária:** ${s1.colacaoGrauOrdinaria} (requerimento até ${s1.requerimentoColacaoGrau}).`,
+      `- **2ª Colação de Grau Ordinária:** ${s2.colacaoGrauOrdinaria} (requerimento até ${s2.requerimentoColacaoGrau}).`
+    ];
+    return { intent: 'calendar', subject: 'Colação de Grau 2027', text: lines.join('\n'), sources: [source] };
+  }
+
+  if (/\b(?:prova final|provas finais|notas suap|resultado|resultados|pfc)\b/.test(qNorm)) {
+    const lines = [
+      `**Provas Finais, Resultados e Notas — Graduação 2027 (IFBA VCA)**`,
+      `- **2027.1:** Resultados parciais em ${s1.resultadosParciais} · Provas Finais de **${s1.provasFinais}** · Resultados finais / SUAP em **${s1.resultadosFinais}**.`,
+      `- **2027.2:** Resultados parciais em ${s2.resultadosParciais} · Provas Finais de **${s2.provasFinais}** · Resultados finais em **${s2.resultadosFinais}** · SUAP até **${s2.ultimoDiaNotasSuap}**.`,
+      `- **Limite notas PFC/TCC:** 2026.2 até ${s1.limiteNotasPfcTccAnterior2026_2} · 2027.1 até ${s1.limiteNotasPfcTcc} · 2027.2 até ${s2.limiteNotasPfcTcc}.`
+    ];
+    return { intent: 'calendar', subject: 'Provas finais e notas 2027', text: lines.join('\n'), sources: [source] };
+  }
+
+  if (/\b(?:renovacao|rematricula|reajuste|acolhimento)\b/.test(qNorm)) {
+    const lines = [
+      `**Matrículas e Acolhimento — Graduação 2027 (IFBA VCA)**`,
+      `- **2027.1:** Renovação ${s1.renovacaoMatricula} · Reajustes ${s1.reajustesMatricula} · Orientação coordenação ${s1.orientacaoCoordenacao} · Acolhimento ${s1.acolhimentoIngressantes}.`,
+      `- **2027.2:** Renovação ${s2.renovacaoMatricula} · Reajustes ${s2.reajustesMatricula} · Orientação coordenação ${s2.orientacaoCoordenacao} · Acolhimento ${s2.acolhimentoIngressantes}.`
+    ];
+    return { intent: 'calendar', subject: 'Matrículas 2027', text: lines.join('\n'), sources: [source] };
+  }
+
+  const lines = [
+    `**Calendário Acadêmico 2027 — Graduação (IFBA VCA · Processo SEI ${cal.processoSei})**`,
+    `- **2027.1 (${s1.diasLetivos} dias letivos):** Renovação ${s1.renovacaoMatricula} · Reajustes ${s1.reajustesMatricula} · Aulas de **${s1.inicio}** a **${s1.termino}** · Trancamento (25%)/ACP até ${s1.limiteTrancamento25} · Provas Finais ${s1.provasFinais} · Resultados/SUAP ${s1.resultadosFinais} · 1ª Colação ${s1.colacaoGrauOrdinaria}.`,
+    `- **2027.2 (${s2.diasLetivos} dias letivos):** Renovação ${s2.renovacaoMatricula} · Reajustes ${s2.reajustesMatricula} · Aulas de **${s2.inicio}** a **${s2.termino}** · Trancamento (25%)/ACP até ${s2.limiteTrancamento25} · Provas Finais ${s2.provasFinais} · Resultados ${s2.resultadosFinais} (SUAP ${s2.ultimoDiaNotasSuap}) · 2ª Colação ${s2.colacaoGrauOrdinaria}.`,
+    `- **Recessos e eventos:** Férias docentes ${rec.feriasDocentes1} e ${rec.feriasDocentes2} · Carnaval ${rec.carnaval} · Semana Santa ${rec.semanaSanta} · São João ${rec.saoJoao} · SACTEC ${rec.sactec} · Novembro Negro ${rec.novembroNegro}.`,
+    `- **Previsão 2028.1:** ${rec.previsaoInicio2028_1}.`
+  ];
+  return { intent: 'calendar', subject: 'Calendário Acadêmico 2027', text: lines.join('\n'), sources: [source] };
 }
 
 function searchCatalogAndDocs(query) {
@@ -177,11 +445,143 @@ const RI_API = `${RI_UI}/server/api`;
 const VCA_TCCS_SCOPE = '35c1353f-77ce-484f-8d19-9957f860ba49';
 const VCA_COLLECTION_URL = `${RI_UI}/collections/${VCA_TCCS_SCOPE}`;
 
+const ACCENT_MAPS = {
+  acute: { a: 'á', e: 'é', i: 'í', o: 'ó', u: 'ú', A: 'Á', E: 'É', I: 'Í', O: 'Ó', U: 'Ú' },
+  grave: { a: 'à', e: 'è', i: 'ì', o: 'ò', u: 'ù', A: 'À', E: 'È', I: 'Ì', O: 'Ò', U: 'Ù' },
+  circ: { a: 'â', e: 'ê', i: 'î', o: 'ô', u: 'û', A: 'Â', E: 'Ê', I: 'Î', O: 'Ô', U: 'Û' },
+  tilde: { a: 'ã', o: 'õ', n: 'ñ', A: 'Ã', O: 'Õ', N: 'Ñ' },
+  umlaut: { a: 'ä', e: 'ë', i: 'ï', o: 'ö', u: 'ü', A: 'Ä', E: 'Ë', I: 'Ï', O: 'Ö', U: 'Ü' }
+};
+
+function cleanPdfDiacritics(raw = '') {
+  let s = String(raw || '');
+  if (!s) return '';
+  s = s
+    .replace(/\u00ad/g, '')
+    .replace(/\u00a0/g, ' ')
+    .replace(/ﬁ/g, 'fi')
+    .replace(/ﬂ/g, 'fl')
+    .replace(/ﬀ/g, 'ff')
+    .replace(/ﬃ/g, 'ffi')
+    .replace(/ﬄ/g, 'ffl');
+
+  // Fix spaced Unicode combining marks (e.g. "a \u0301" or "c \u0327")
+  s = s
+    .replace(/([A-Za-z])\s+([\u0300-\u0308\u0327])/g, '$1$2')
+    .normalize('NFC');
+
+  // Fix broken cedilla artifacts (e.g. "servic¸os", "informac¸ ˜ ao", "c ¸")
+  s = s
+    .replace(/([cC])\s*[¸\u0327]\s*/g, (_, ch) => (ch === 'C' ? 'Ç' : 'ç'))
+    .replace(/[¸\u0327]\s*([cC])/g, (_, ch) => (ch === 'C' ? 'Ç' : 'ç'));
+
+  // Fix tilde placed between vowels or before vowel (e.g. "informac¸ ˜ ao" -> "informaç ˜ ao" -> "informação")
+  s = s
+    .replace(/([A-Za-zÀ-ÿ])\s*[˜\u02dc]\s*([aonAON])/g, (_, prev, v) => `${prev}${ACCENT_MAPS.tilde[v] || v}`)
+    .replace(/(^|[\s([{"'–-])\s*[˜\u02dc]\s*([aonAON])/g, (_, lead, v) => `${lead}${ACCENT_MAPS.tilde[v] || v}`)
+    .replace(/([aonAON])\s*[˜\u02dc](?=\s|$|[^aonAON])/g, (_, v) => ACCENT_MAPS.tilde[v] || v);
+
+  // Fix acute accent artifacts (e.g. "efici ´ encia", "an ´ alise", "sa ´ ude")
+  s = s
+    .replace(/([A-Za-zÀ-ÿ])\s*[´\u00b4]\s*([aeiouAEIOU])/g, (_, prev, v) => `${prev}${ACCENT_MAPS.acute[v] || v}`)
+    .replace(/(^|[\s([{"'–-])\s*[´\u00b4]\s*([aeiouAEIOU])/g, (_, lead, v) => `${lead}${ACCENT_MAPS.acute[v] || v}`)
+    .replace(/([aeiouAEIOU])\s*[´\u00b4](?=\s|$|[^aeiouAEIOU])/g, (_, v) => ACCENT_MAPS.acute[v] || v);
+
+  // Fix circumflex accent artifacts (e.g. "efici ˆ encia", "ci ˆ encia", "m ˆ es")
+  s = s
+    .replace(/([A-Za-zÀ-ÿ])\s*[ˆ\u02c6]\s*([aeiouAEIOU])/g, (_, prev, v) => `${prev}${ACCENT_MAPS.circ[v] || v}`)
+    .replace(/(^|[\s([{"'–-])\s*[ˆ\u02c6]\s*([aeiouAEIOU])/g, (_, lead, v) => `${lead}${ACCENT_MAPS.circ[v] || v}`)
+    .replace(/([aeiouAEIOU])\s*[ˆ\u02c6](?=\s|$|[^aeiouAEIOU])/g, (_, v) => ACCENT_MAPS.circ[v] || v);
+
+  // Fix grave accent artifacts (e.g. " ` a " -> " à ")
+  s = s
+    .replace(/([A-Za-zÀ-ÿ])\s*`\s*([aeiouAEIOU])/g, (_, prev, v) => `${prev}${ACCENT_MAPS.grave[v] || v}`)
+    .replace(/(^|[\s([{"'–-])\s*`\s*([aeiouAEIOU])/g, (_, lead, v) => `${lead}${ACCENT_MAPS.grave[v] || v}`);
+
+  // Fix diaeresis artifacts
+  s = s
+    .replace(/([A-Za-zÀ-ÿ])\s*[¨\u00a8]\s*([aeiouAEIOU])/g, (_, prev, v) => `${prev}${ACCENT_MAPS.umlaut[v] || v}`)
+    .replace(/([aeiouAEIOU])\s*[¨\u00a8]/g, (_, v) => ACCENT_MAPS.umlaut[v] || v);
+
+  // Common LaTeX accent-type misextraction on -ência/-ância/-ência words ("eficiéncia" -> "eficiência")
+  s = s
+    .replace(/([A-Za-zÀ-ÿ])iéncia\b/g, '$1iência')
+    .replace(/([A-Za-zÀ-ÿ])IÉNCIA\b/g, '$1IÊNCIA')
+    .replace(/([A-Za-zÀ-ÿ])éncia\b/g, '$1ência')
+    .replace(/([A-Za-zÀ-ÿ])áncia\b/g, '$1ância');
+
+  return s
+    .replace(/\s+([,.;:!?])/g, '$1')
+    .replace(/\(\s+/g, '(')
+    .replace(/\s+\)/g, ')')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
+
+const BSI_ADVISOR_NAMES = [
+  ...listFrom(academicData?.professors).map((p) => p.name).filter(Boolean),
+  'Vivyane Coelho Caires',
+  'Mailson Sousa Couto',
+  'Lauro Ferraz de Oliveira Flores',
+  'Fernando de Azevedo Alves Brito',
+  'Claunita Alves',
+  'Barbara Silveria Marques dos Santos',
+  'Thiago Leonardo Bastos da Silva'
+];
+
+const BSI_ADVISOR_TOKEN_SETS = BSI_ADVISOR_NAMES.map((full) =>
+  norm(full)
+    .split(' ')
+    .filter((t) => t.length >= 3 && !['dos', 'das', 'silva', 'santos', 'oliveira', 'souza', 'costa', 'pereira', 'alves', 'jesus'].includes(t))
+).filter((set) => set.length >= 1);
+
+function matchesBsiAdvisor(advisorText = '') {
+  const advNorm = norm(advisorText);
+  if (!advNorm) return false;
+  const advWords = new Set(advNorm.split(' ').filter((t) => t.length >= 3));
+  for (const full of BSI_ADVISOR_NAMES) {
+    const fullTokens = norm(full).split(' ').filter((t) => t.length >= 3 && !['dos', 'das'].includes(t));
+    if (fullTokens.length >= 2) {
+      const overlap = fullTokens.filter((t) => advWords.has(t));
+      if (overlap.length >= 2) return true;
+    }
+  }
+  for (const distinctTokens of BSI_ADVISOR_TOKEN_SETS) {
+    if (distinctTokens.length >= 2 && distinctTokens.filter((t) => advWords.has(t)).length >= 2) return true;
+    if (distinctTokens.some((t) => ['liojes', 'crijina', 'andrique', 'crescencio', 'stenio', 'vivyane', 'mailson', 'claunita', 'djan', 'ualace'].includes(t) && advWords.has(t))) {
+      return true;
+    }
+  }
+  return false;
+}
+
+const OTHER_PROGRAM_RE = /\b(?:engenharia\s+(?:civil|eletrica|mecanica|ambiental|de\s+producao)|licenciatura\s+em\s+quimica|bacharelado\s+em\s+(?:quimica|agronomia|administracao|direito)|tecnico\s+em\s+(?:edificacoes|eletromecanica|eletronica|meio\s+ambiente))\b/;
+const BSI_EXPLICIT_RE = /\b(?:sistemas?\s+de\s+informacao|bsi|bacharelado\s+em\s+sistemas|coinf|ciencia\s+da\s+computacao)\b/;
+const BSI_DEPT_RE = /\b(?:sistemas?\s+de\s+informacao|computacao|informatica|coinf|desup|ensino\s+superior|tecnologia\s+da\s+informacao)\b/;
+const BSI_TOPIC_RE = /\b(?:software|sistema\s+web|aplicacao\s+web|aplicativo|mobile|dispositivos\s+moveis|banco\s+de\s+dados|inteligencia\s+artificial|aprendizado\s+de\s+maquina|machine\s+learning|deep\s+learning|engenharia\s+de\s+software|arquitetura\s+de\s+software|qualidade\s+de\s+software|sistemas?\s+distribuidos?|seguranca\s+da\s+informacao|ciberseguranca|redes?\s+de\s+computadores|algoritmos?|desenvolvimento\s+web|interface\s+homem|usabilidade|experiencia\s+do\s+usuario|internet\s+das\s+coisas|mineracao\s+de\s+dados|ciencia\s+de\s+dados|big\s+data|computacao\s+em\s+nuvem|microsservicos|chatbot|blockchain|devops|api\s+rest|sistemas?\s+de\s+apoio\s+a\s+decisao|gestao\s+de\s+ti|governanca\s+de\s+ti|suap|moodle|sigaa)\b/;
+
+function detectBsiConfirmed({ title, program, department, citation, advisor, subjects, abstract }) {
+  const progCitationNorm = norm(`${program} ${citation}`);
+  const explicitBsi = BSI_EXPLICIT_RE.test(norm(`${title} ${program} ${department} ${citation} ${(subjects || []).join(' ')}`));
+  if (explicitBsi) return true;
+  if (OTHER_PROGRAM_RE.test(progCitationNorm)) return false;
+
+  const advisorIsBsi = matchesBsiAdvisor(advisor);
+  const contentNorm = norm(`${title} ${(subjects || []).join(' ')} ${abstract}`);
+  const hasBsiTopic = BSI_TOPIC_RE.test(contentNorm);
+  const deptNorm = norm(department);
+  const deptCompatible = !deptNorm || BSI_DEPT_RE.test(deptNorm);
+
+  if (advisorIsBsi && (deptCompatible || hasBsiTopic)) return true;
+  if (deptCompatible && hasBsiTopic && !OTHER_PROGRAM_RE.test(contentNorm)) return true;
+  return false;
+}
+
 const metaVals = (meta, ...keys) => {
   const out = [];
   for (const k of keys) {
     for (const entry of meta?.[k] || []) {
-      const v = String(entry?.value || '').trim();
+      const v = cleanPdfDiacritics(entry?.value || '');
       if (v) out.push(v);
     }
   }
@@ -253,8 +653,15 @@ async function handleTccs(url) {
         const program = metaVals(meta, 'dc.publisher.program')[0] || (progMatch ? progMatch[1].trim() : '');
         const recordUrl = item.uuid ? `${RI_UI}/items/${item.uuid}` : (metaVals(meta, 'dc.identifier.uri')[0] || VCA_COLLECTION_URL);
         const pdfUrl = item.uuid ? await fetchPdfUrl(item.uuid) : '';
-        const evidence = `${title} ${program} ${department} ${citation} ${subjects.join(' ')}`;
-        const bsiConfirmed = /sistemas de informa|\bbsi\b/i.test(evidence);
+        const bsiConfirmed = detectBsiConfirmed({
+          title,
+          program,
+          department,
+          citation,
+          advisor: itemAdvisor,
+          subjects,
+          abstract
+        });
 
         return {
           title,
@@ -329,7 +736,7 @@ export default {
       const sessionId = String(body.sessionId || crypto.randomUUID());
       if (!message) return json({ error: 'Mensagem vazia.' }, 400);
 
-      const match = searchAcademic(message) || searchCatalogAndDocs(message);
+      const match = searchCalendar(message) || searchAcademic(message) || searchCatalogAndDocs(message);
       const replyText = match
         ? match.text
         : 'Não encontrei um item exato para essa busca no catálogo atual. Tente mencionar o nome de um professor, disciplina, sala ou regulamento (ex.: TCC, estágio, atividades complementares, calendário).';

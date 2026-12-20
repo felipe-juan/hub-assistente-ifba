@@ -457,6 +457,7 @@ function cleanPdfDiacritics(raw = '') {
   let s = String(raw || '');
   if (!s) return '';
   s = s
+    .replace(/\r\n?/g, '\n')
     .replace(/\u00ad/g, '')
     .replace(/\u00a0/g, ' ')
     .replace(/ﬁ/g, 'fi')
@@ -465,45 +466,50 @@ function cleanPdfDiacritics(raw = '') {
     .replace(/ﬃ/g, 'ffi')
     .replace(/ﬄ/g, 'ffl');
 
+  // Remove orphaned floating spacing diacritics stranded at line ends by PDF copy-paste
+  s = s.replace(/[ \t]+[´ˆ˜¨\u00b4\u02c6\u02dc\u00a8]+(?=[ \t]*(?:\n|$))/g, '');
+  // Rejoin hyphenated line breaks (e.g. "to-\nmada", "Bu-\nsiness", "facili-\ntar")
+  s = s.replace(/([A-Za-zÀ-ÿ])-[ \t]*\n[ \t]*([a-zà-ÿ])/g, '$1$2');
+  // Replace remaining newlines with spaces
+  s = s.replace(/\n+/g, ' ');
+
   // Fix spaced Unicode combining marks (e.g. "a \u0301" or "c \u0327")
   s = s
-    .replace(/([A-Za-z])\s+([\u0300-\u0308\u0327])/g, '$1$2')
+    .replace(/([A-Za-z])[ \t]+([\u0300-\u0308\u0327])/g, '$1$2')
     .normalize('NFC');
+
+  // Fix dotless-i accent artifacts from LaTeX PDFs (e.g. "acess ´ıvel" -> "acessível")
+  s = s
+    .replace(/([A-Za-zÀ-ÿ])[ \t]*(?:[´ˆ˜¨\u00b4\u02c6\u02dc\u00a8][ \t]*)*[´\u00b4][ \t]*ı/g, '$1í')
+    .replace(/[´\u00b4][ \t]*ı/g, 'í')
+    .replace(/ı/g, 'i');
 
   // Fix broken cedilla artifacts (e.g. "servic¸os", "informac¸ ˜ ao", "c ¸")
   s = s
-    .replace(/([cC])\s*[¸\u0327]\s*/g, (_, ch) => (ch === 'C' ? 'Ç' : 'ç'))
-    .replace(/[¸\u0327]\s*([cC])/g, (_, ch) => (ch === 'C' ? 'Ç' : 'ç'));
+    .replace(/([cC])[ \t]*[¸\u0327]/g, (_, ch) => (ch === 'C' ? 'Ç' : 'ç'))
+    .replace(/[¸\u0327][ \t]*([cC])/g, (_, ch) => (ch === 'C' ? 'Ç' : 'ç'));
 
-  // Fix tilde placed between vowels or before vowel (e.g. "informac¸ ˜ ao" -> "informaç ˜ ao" -> "informação")
+  // Fix common Portuguese -ção/-ções where PDF shifted the accent symbol
   s = s
-    .replace(/([A-Za-zÀ-ÿ])\s*[˜\u02dc]\s*([aonAON])/g, (_, prev, v) => `${prev}${ACCENT_MAPS.tilde[v] || v}`)
-    .replace(/(^|[\s([{"'–-])\s*[˜\u02dc]\s*([aonAON])/g, (_, lead, v) => `${lead}${ACCENT_MAPS.tilde[v] || v}`)
-    .replace(/([aonAON])\s*[˜\u02dc](?=\s|$|[^aonAON])/g, (_, v) => ACCENT_MAPS.tilde[v] || v);
+    .replace(/ç[ \t]*[´ˆ˜\u00b4\u02c6\u02dc]?[ \t]*ao\b/g, 'ção')
+    .replace(/Ç[ \t]*[´ˆ˜\u00b4\u02c6\u02dc]?[ \t]*AO\b/g, 'ÇÃO')
+    .replace(/ç[ \t]*[´ˆ˜\u00b4\u02c6\u02dc]?[ \t]*oes\b/g, 'ções')
+    .replace(/Ç[ \t]*[´ˆ˜\u00b4\u02c6\u02dc]?[ \t]*OES\b/g, 'ÇÕES');
 
-  // Fix acute accent artifacts (e.g. "efici ´ encia", "an ´ alise", "sa ´ ude")
+  // Fix inline spacing diacritics inside a word (e.g. "efici ´ encia", "padr ˜ oes", "ci ˆ encia")
   s = s
-    .replace(/([A-Za-zÀ-ÿ])\s*[´\u00b4]\s*([aeiouAEIOU])/g, (_, prev, v) => `${prev}${ACCENT_MAPS.acute[v] || v}`)
-    .replace(/(^|[\s([{"'–-])\s*[´\u00b4]\s*([aeiouAEIOU])/g, (_, lead, v) => `${lead}${ACCENT_MAPS.acute[v] || v}`)
-    .replace(/([aeiouAEIOU])\s*[´\u00b4](?=\s|$|[^aeiouAEIOU])/g, (_, v) => ACCENT_MAPS.acute[v] || v);
+    .replace(/([A-Za-zÀ-ÿ])[ \t]*[˜\u02dc][ \t]*([aA](?=[oeOE])|[oO](?=[eE]))/g, (_, prev, v) => `${prev}${ACCENT_MAPS.tilde[v] || v}`)
+    .replace(/([A-Za-zÀ-ÿ])[ \t]*[´\u00b4][ \t]*([aeiouAEIOU])/g, (_, prev, v) => `${prev}${ACCENT_MAPS.acute[v] || v}`)
+    .replace(/([A-Za-zÀ-ÿ])[ \t]*[ˆ\u02c6][ \t]*([aeiouAEIOU])/g, (_, prev, v) => `${prev}${ACCENT_MAPS.circ[v] || v}`)
+    .replace(/([A-Za-zÀ-ÿ])[ \t]*`[ \t]*([aeiouAEIOU])/g, (_, prev, v) => `${prev}${ACCENT_MAPS.grave[v] || v}`)
+    .replace(/([A-Za-zÀ-ÿ])[ \t]*[¨\u00a8][ \t]*([aeiouAEIOU])/g, (_, prev, v) => `${prev}${ACCENT_MAPS.umlaut[v] || v}`);
 
-  // Fix circumflex accent artifacts (e.g. "efici ˆ encia", "ci ˆ encia", "m ˆ es")
+  // Remove any remaining standalone/stray spacing diacritics (e.g. "tend ˜ encias" -> "tendências" / leftover markers)
   s = s
-    .replace(/([A-Za-zÀ-ÿ])\s*[ˆ\u02c6]\s*([aeiouAEIOU])/g, (_, prev, v) => `${prev}${ACCENT_MAPS.circ[v] || v}`)
-    .replace(/(^|[\s([{"'–-])\s*[ˆ\u02c6]\s*([aeiouAEIOU])/g, (_, lead, v) => `${lead}${ACCENT_MAPS.circ[v] || v}`)
-    .replace(/([aeiouAEIOU])\s*[ˆ\u02c6](?=\s|$|[^aeiouAEIOU])/g, (_, v) => ACCENT_MAPS.circ[v] || v);
+    .replace(/([A-Za-zÀ-ÿ])[ \t]+[´ˆ˜¨\u00b4\u02c6\u02dc\u00a8][ \t]+([a-zà-ÿ])/g, '$1$2')
+    .replace(/(?:^|[ \t])[´ˆ˜¨\u00b4\u02c6\u02dc\u00a8]+(?=[ \t]|$)/g, ' ');
 
-  // Fix grave accent artifacts (e.g. " ` a " -> " à ")
-  s = s
-    .replace(/([A-Za-zÀ-ÿ])\s*`\s*([aeiouAEIOU])/g, (_, prev, v) => `${prev}${ACCENT_MAPS.grave[v] || v}`)
-    .replace(/(^|[\s([{"'–-])\s*`\s*([aeiouAEIOU])/g, (_, lead, v) => `${lead}${ACCENT_MAPS.grave[v] || v}`);
-
-  // Fix diaeresis artifacts
-  s = s
-    .replace(/([A-Za-zÀ-ÿ])\s*[¨\u00a8]\s*([aeiouAEIOU])/g, (_, prev, v) => `${prev}${ACCENT_MAPS.umlaut[v] || v}`)
-    .replace(/([aeiouAEIOU])\s*[¨\u00a8]/g, (_, v) => ACCENT_MAPS.umlaut[v] || v);
-
-  // Common LaTeX accent-type misextraction on -ência/-ância/-ência words ("eficiéncia" -> "eficiência")
+  // Fix common LaTeX accent-type misextraction on -ência/-ância words
   s = s
     .replace(/([A-Za-zÀ-ÿ])iéncia\b/g, '$1iência')
     .replace(/([A-Za-zÀ-ÿ])IÉNCIA\b/g, '$1IÊNCIA')

@@ -172,6 +172,42 @@ async function handlePopular(env, period) {
   return json({ ok: true, period: clean, startIso, series: 'human_question_v2', items });
 }
 
+const RI_UI = 'https://repositorio.ifba.edu.br';
+const RI_API = `${RI_UI}/server/api`;
+const VCA_TCCS_SCOPE = '35c1353f-77ce-484f-8d19-9957f860ba49';
+const VCA_COLLECTION_URL = `${RI_UI}/collections/${VCA_TCCS_SCOPE}`;
+
+const metaVals = (meta, ...keys) => {
+  const out = [];
+  for (const k of keys) {
+    for (const entry of meta?.[k] || []) {
+      const v = String(entry?.value || '').trim();
+      if (v) out.push(v);
+    }
+  }
+  return out;
+};
+
+async function fetchPdfUrl(uuid) {
+  try {
+    const res = await fetch(`${RI_API}/core/items/${uuid}/bundles?embed=bitstreams`, {
+      headers: { accept: 'application/json', 'user-agent': 'HUB-Arquivos-IFBA/2.1' },
+      cf: { cacheTtl: 3600 }
+    });
+    if (!res.ok) return '';
+    const data = await res.json();
+    const bundles = data?._embedded?.bundles || [];
+    const orig = bundles.find((b) => String(b?.name || '').toUpperCase() === 'ORIGINAL') || bundles[0];
+    const bitstreams = orig?._embedded?.bitstreams?._embedded?.bitstreams || orig?._embedded?.bitstreams || [];
+    const pdfs = bitstreams.filter((b) => /\.pdf$/i.test(String(b?.name || '')));
+    const preferred = pdfs.find((b) => !/termo|autoriz/i.test(String(b?.name || ''))) || pdfs[0] || bitstreams[0];
+    if (!preferred) return '';
+    return preferred?._links?.content?.href || (preferred.uuid ? `${RI_UI}/bitstreams/${preferred.uuid}/download` : '');
+  } catch {
+    return '';
+  }
+}
+
 async function handleTccs(url) {
   const q = (url.searchParams.get('q') || '').trim();
   const advisor = (url.searchParams.get('advisor') || '').trim();
@@ -179,39 +215,67 @@ async function handleTccs(url) {
   const year = (url.searchParams.get('year') || '').trim();
   const limit = Math.min(20, Math.max(1, Number(url.searchParams.get('limit') || 10)));
 
-  const terms = [q, advisor, author, year, 'Sistemas de Informação', 'Vitória da Conquista'].filter(Boolean).join(' ');
-  const searchUrl = `${RI_COLLECTION}?query=${encodeURIComponent(terms || 'Sistemas de Informação Vitória da Conquista')}`;
+  const userTerms = [q, advisor, author, year].filter(Boolean).join(' ');
+  const apiQuery = userTerms || 'Sistemas de Informação';
+  const searchUrl = `${RI_UI}/search?scope=${VCA_TCCS_SCOPE}&query=${encodeURIComponent(apiQuery)}`;
+
+  const apiUrl = new URL(`${RI_API}/discover/search/objects`);
+  apiUrl.searchParams.set('dsoType', 'ITEM');
+  apiUrl.searchParams.set('scope', VCA_TCCS_SCOPE);
+  apiUrl.searchParams.set('query', apiQuery);
+  apiUrl.searchParams.set('size', String(limit));
+  if (!userTerms) apiUrl.searchParams.set('sort', 'dc.date.issued,DESC');
 
   try {
-    const res = await fetch(searchUrl, {
-      headers: { 'user-agent': 'HUB-Arquivos-IFBA/2.1' },
+    const res = await fetch(apiUrl.toString(), {
+      headers: { accept: 'application/json', 'user-agent': 'HUB-Arquivos-IFBA/2.1' },
       cf: { cacheTtl: 1800 }
     });
-    const html = await res.text();
-    const results = [];
-    const linkRe = /<a[^>]+href="(\/jspui\/handle\/[^"]+)"[^>]*>([^<]{5,260})<\/a>/gi;
-    const seen = new Set();
-    let m;
-    while ((m = linkRe.exec(html)) && results.length < limit) {
-      const recordUrl = `https://repositorio.ifba.edu.br${m[1]}`;
-      const title = m[2].replace(/\s+/g, ' ').trim();
-      if (seen.has(recordUrl) || /^(ver|abrir|visualizar)/i.test(title)) continue;
-      seen.add(recordUrl);
-      const bsiConfirmed = /sistemas de informa|bsi/i.test(title);
-      results.push({
-        title,
-        author: author || 'Consultar no RI-IFBA',
-        advisor: advisor || '',
-        year: year || '',
-        department: 'IFBA — Vitória da Conquista',
-        bsiConfirmed,
-        recordUrl,
-        citation: `${title}. Repositório Institucional do IFBA. Disponível em: ${recordUrl}`
-      });
-    }
-    return json({ ok: true, results, searchUrl, collectionUrl: RI_COLLECTION, cached: false, stale: false });
+    if (!res.ok) throw new Error(`RI-IFBA HTTP ${res.status}`);
+    const payload = await res.json();
+    const objects = payload?._embedded?.searchResult?._embedded?.objects || [];
+
+    const results = await Promise.all(
+      objects.slice(0, limit).map(async (obj) => {
+        const item = obj?._embedded?.indexableObject || {};
+        const meta = item.metadata || {};
+        const title = metaVals(meta, 'dc.title')[0] || '';
+        const itemAuthor = metaVals(meta, 'dc.creator', 'dc.contributor.author').join('; ');
+        const itemAdvisor = metaVals(meta, 'dc.contributor.advisor1', 'dc.contributor.advisor', 'dc.contributor.advisor-co1').join('; ');
+        const issued = metaVals(meta, 'dc.date.issued', 'dc.date.available')[0] || '';
+        const yearMatch = issued.match(/\b(19|20)\d{2}\b/);
+        const itemYear = yearMatch ? yearMatch[0] : '';
+        const abstract = metaVals(meta, 'dc.description.resumo', 'dc.description.abstract')[0] || '';
+        const citation = metaVals(meta, 'dc.identifier.citation')[0] || '';
+        const subjects = metaVals(meta, 'dc.subject').slice(0, 6);
+        const department = metaVals(meta, 'dc.publisher.department')[0] || '';
+        const progMatch = citation.match(/Trabalho de Conclus[aã]o de Curso\s*\(([^)]+)\)/i);
+        const program = metaVals(meta, 'dc.publisher.program')[0] || (progMatch ? progMatch[1].trim() : '');
+        const recordUrl = item.uuid ? `${RI_UI}/items/${item.uuid}` : (metaVals(meta, 'dc.identifier.uri')[0] || VCA_COLLECTION_URL);
+        const pdfUrl = item.uuid ? await fetchPdfUrl(item.uuid) : '';
+        const evidence = `${title} ${program} ${department} ${citation} ${subjects.join(' ')}`;
+        const bsiConfirmed = /sistemas de informa|\bbsi\b/i.test(evidence);
+
+        return {
+          title,
+          author: itemAuthor,
+          advisor: itemAdvisor,
+          year: itemYear,
+          department,
+          program,
+          subjects,
+          abstract,
+          bsiConfirmed,
+          recordUrl,
+          pdfUrl,
+          citation: citation || `${itemAuthor ? `${itemAuthor}. ` : ''}${title}. IFBA — Vitória da Conquista${itemYear ? `, ${itemYear}` : ''}. Disponível em: ${recordUrl}`
+        };
+      })
+    );
+
+    return json({ ok: true, results, searchUrl, collectionUrl: VCA_COLLECTION_URL, cached: false, stale: false });
   } catch (err) {
-    return json({ ok: true, results: [], searchUrl, collectionUrl: RI_COLLECTION, cached: false, stale: true, error: String(err) });
+    return json({ ok: true, results: [], searchUrl, collectionUrl: VCA_COLLECTION_URL, cached: false, stale: true, error: String(err) });
   }
 }
 

@@ -4008,17 +4008,18 @@
     {
       "id": "segunda-chamada-atestado",
       "priority": 95,
-      "title": "Segunda chamada, revisão de prova e atestado médico",
+      "title": "Segunda chamada, revisão de prova, atestado e exercício domiciliar",
       "subject": "Segunda chamada, revisão e atestado",
       "patterns": [
         "\\b(?:segunda\\s+chamada|2a\\s+chamada|2\\s+chamada|perdi\\s+(?:a|uma)\\s+prova|faltei\\s+(?:a|na)\\s+prova)\\b",
-        "\\b(?:revisao\\s+de\\s+(?:prova|exame|nota)|pedir\\s+revisao\\s+(?:da|de)\\s+(?:prova|nota))\\b",
-        "\\b(?:atestado\\s+medico|atestado\\s+abona|abono\\s+de\\s+faltas?|justificar\\s+faltas?|exercicios?\\s+domiciliares?)\\b"
+        "\\b(?:revisao\\s+de\\s+(?:prova|exame|nota)|pedir\\s+revisao\\s+(?:da|de)\\s+(?:prova|nota|exame))\\b",
+        "\\b(?:atestado\\s+medico|atestado\\s+abona|abono\\s+de\\s+faltas?|justificar\\s+faltas?|exercicios?\\s+domiciliares?|atendimento\\s+domiciliar|regime\\s+domiciliar)\\b",
+        "\\batestado\\b.*\\b(?:prova\\s+final|final|falta|faltas|protocolo|enviar|mandar)\\b"
       ],
       "exclude": [
         "\\b(?:guarda\\s+religiosa|crenca|religiao|adventista|sabatista)\\b"
       ],
-      "text": "📋 *Segunda Chamada, Revisão de Prova e Atestado — IFBA (CONSEPE Res. 23/2019)*\n\n• *Segunda chamada (Art. 114):* deve ser requerida via **Protocolo** em até **2 dias úteis** após o término do afastamento, com comprovação documental (atestado de saúde, serviço militar, exercício do voto, etc.). A Coordenação emite parecer e comunica o docente.\n• *Revisão de exame final (Art. 122):* solicitação dirigida à Coordenação do Curso via Protocolo/CORES em até **48 horas** após a publicação do resultado.\n• *Atestado e faltas:* atestados médicos fundamentam segunda chamada e exercícios domiciliares quando aplicáveis conforme as Normas Acadêmicas (lembrando que o mínimo de frequência na disciplina é **75%**).",
+      "text": "📋 *Segunda Chamada, Revisão, Atestado e Exercício Domiciliar — IFBA (CONSEPE Res. 23/2019)*\n\n• *Segunda chamada (Art. 114):* vale para qualquer atividade avaliativa mediante requerimento via **Protocolo** em até **2 dias úteis** após o término do afastamento, com comprovação documental (saúde, serviço militar, voto, convocação judicial/eleitoral etc.). A Coordenação emite parecer e comunica o docente. Faltas por participação em reuniões do Colegiado também garantem justificativa e segunda chamada (Art. 8º).\n• *Revisão de exame final (Art. 122):* solicitação via Protocolo/CORES dirigida à Coordenação em até **48 horas** após a publicação do resultado (1ª instância com o docente; persistindo divergência, recurso em 2ª instância para banca de **3 docentes** nomeada pelo Colegiado).\n• *Atestado e Atendimento/Exercício Domiciliar (Art. 105–110):* atestados isolados fundamentam segunda chamada, mas não eliminam a exigência mínima de **75% de frequência**. Para afastamentos **superiores a 15 dias** (doença infectocontagiosa, tratamento de saúde, cuidado de familiar de 1º grau com parecer do Serviço Social ou licença-gestante de até 6 meses), é possível requerer **Atendimento Domiciliar** via Protocolo (até 60 dias, prorrogável por igual período, com frequência computada; não se aplica a estágios nem atividades práticas que exijam presença física).",
       "actions": [
         {
           "label": "Abrir Protocolo",
@@ -4064,22 +4065,66 @@
       }
     },
     {
-      "id": "barema-atividades-complementares",
-      "priority": 90,
-      "title": "Barema e Atividades Complementares",
-      "subject": "Barema e atividades complementares",
+      "id": "aproveitamento-conhecimentos-previos",
+      "priority": 91,
+      "title": "Aproveitamento de Estudos, Conhecimentos Prévios (ACP) e Transferência",
+      "subject": "Aproveitamento de estudos e conhecimentos prévios",
       "patterns": [
-        "\\b(?:barema|atividades?\\s+complementar(?:es)?|horas?\\s+complementar(?:es)?|pontuacao\\s+complementar|validar\\s+certificados?|enviar\\s+certificados?|quantas?\\s+horas?\\s+complementar(?:es)?)\\b",
-        "\\bestagio\\b.*\\b(?:hora\\s+complementar|horas\\s+complementares|atividade\\s+complementar|barema|conta\\s+como\\s+hora)\\b"
+        "\\b(?:conhecimentos?\\s+previos?|prova\\s+de\\s+conhecimento(?:\\s+previo)?|avaliacao\\s+de\\s+conhecimentos?\\s+previos?|aproveitamento\\s+de\\s+conhecimentos?|\\bacp\\b)\\b",
+        "\\b(?:aproveitamento\\s+de\\s+(?:estudos?|disciplinas?|materias?|componentes?)|reaproveitamento(?:\\s+de\\s+(?:estudos?|disciplinas?|materias?))?|aproveitar\\s+(?:disciplinas?|materias?|creditos?)|dispensa\\s+de\\s+(?:disciplinas?|materias?|componentes?)|dispensar\\s+(?:disciplinas?|materias?))\\b",
+        "\\b(?:transferencia\\s+(?:interna|externa)|portador\\s+de\\s+diploma)\\b"
       ],
       "exclude": [
-        "\\b(?:barema\\s+antigo|2010|2017)\\b"
+        "\\b(?:optativa\\s+alem|atividades?\\s+complementares?|horas?\\s+complementares?|barema|caracterizacao\\s+de\\s+experiencia|aproveitamento\\s+profissional|convalidar\\s+estagio|coeficiente\\s+de\\s+aproveitamento)\\b"
       ],
-      "text": "🎓 *Barema e Atividades Complementares — BSI*\n\n• *PPC 2024:* exige **110 horas** de Atividades Complementares, com pontuação obrigatória em no mínimo **3 das 7 categorias** previstas no Art. 13 do regulamento.\n• *Estágio e outras atividades:* para conferir se um estágio não obrigatório, curso, evento, monitoria ou certificado pontua (e qual o teto de horas da categoria), use o **Barema de Atividades Complementares** no HUB conforme sua matriz (PPC 2024 ou 2010–2017).",
+      "text": "⚡ *Aproveitamento de Estudos, Conhecimentos Prévios (ACP) e Transferência — IFBA VCA*\n\n• *Avaliação de Conhecimentos Prévios — ACP (CONCAM Res. 004/2025):*\n  – Permite dispensar disciplinas por experiência profissional ou formação anterior mediante **comprovação documental** (contrato de trabalho na área, disciplina cursada em nível técnico/superior/pós etc.) e avaliação de até **4 horas** por banca (parecer em até **15 dias úteis**).\n  – Limite de até **10 componentes** no curso, sendo **1 pedido por semestre**, protocolado até 25% do período letivo (**31/03/2027** em 2027.1 · **08/09/2027** em 2027.2).\n  – **Não se aplica** a Estágio, TCC/PFC nem ACEX — confira na lista oficial homologada pelo Colegiado quais matérias estão **aptas** e **inaptas** no BSI (na matriz 2024, p.ex., BD I/II, ED, IA, PDS, Sistemas Distribuídos e Direito Cibernético são inaptas).\n  – Peça o número do processo ao Setor de Protocolo e acompanhe pela **Pesquisa Pública do SEI**.\n• *Aproveitamento de Estudos de outra IES ou curso (CONSEPE Res. 23/2019, Art. 123–126):*\n  – Pode ser solicitado em qualquer época via Protocolo/CORES com **histórico autenticado** e **programas/ementas assinados** (programas dispensados se cursada no próprio IFBA). Exige compatibilidade mínima de **75% da carga horária e do conteúdo**; a dispensa só vale após deferimento.\n• *Transferência interna/externa e Portador de Diploma (Art. 39–47):* ingresso por edital específico (transferência exige curso similar e mínimo de **3 semestres** ou **35% da carga horária** cursados com aprovação, conforme vagas).",
+      "actions": [
+        {
+          "label": "Lista de disciplinas aptas ACP (PDF)",
+          "url": "documents/07_atos_institucionais_do_curso/ifba-vca_bsi_lista-componentes-avaliacao-conhecimentos-previos_2025.pdf"
+        },
+        {
+          "label": "Resolução CONCAM 004/2025 — ACP (PDF)",
+          "url": "documents/05_normas_ifba/ifba-vca_concam_resolucao-004-2025_avaliacao-conhecimentos-previos.pdf"
+        },
+        {
+          "label": "Abrir Protocolo",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfLEx2SPGF76TRT7I31dQ8ZR3N8k038rKTqti36rOpWCVjynQ/viewform?pli=1"
+        },
+        {
+          "label": "Pesquisa Pública SEI",
+          "url": "https://portal.ifba.edu.br/acesso-informacao/pesquisa-publica-sei/processos-de-aquisicao/"
+        }
+      ],
+      "source": {
+        "title": "CONCAM Res. 004/2025 (ACP) + Despacho SEI 4432283 + CONSEPE Res. 23/2019",
+        "url": "documents/05_normas_ifba/ifba-vca_concam_resolucao-004-2025_avaliacao-conhecimentos-previos.pdf"
+      }
+    },
+    {
+      "id": "barema-atividades-complementares",
+      "priority": 90,
+      "title": "Barema, CAAC e Atividades Complementares",
+      "subject": "Barema e atividades complementares",
+      "patterns": [
+        "\\b(?:barema|atividades?\\s+complementar(?:es)?|horas?\\s+complementar(?:es)?|pontuacao\\s+complementar|validar\\s+certificados?|enviar\\s+certificados?|quantas?\\s+horas?\\s+complementar(?:es)?|caac|\\bacc\\b|comissao\\s+de\\s+avaliacao\\s+de\\s+atividades?\\s+complementares?)\\b",
+        "\\bestagio\\b.*\\b(?:hora\\s+complementar|horas\\s+complementares|atividade\\s+complementar|barema|conta\\s+como\\s+hora)\\b",
+        "\\b(?:doacao\\s+de\\s+sangue|alura|udemy|dio|curso\\s+online|optativa\\s+extra)\\b.*\\b(?:horas?\\s+complementares?|atividades?\\s+complementares?|barema|conta\\s+como\\s+hora)\\b"
+      ],
+      "exclude": [],
+      "text": "🎓 *Barema e Atividades Complementares — BSI (Regulamentos 2024)*\n\n• *Carga horária obrigatória:*\n  – **PPC 2024:** **110 horas**, pontuando em no mínimo **3 das 7 categorias** (atividades feitas nas disciplinas de **ACEX I–IV não contam**, Art. 11 §2º).\n  – **Matrizes 2010–2017:** **200 horas**, também em no mínimo **3 das 7 categorias**.\n• *Quando e para onde enviar:* a validação só pode ser solicitada após cumprir com aprovação ao menos **60% da carga horária total do curso** (Art. 3º §2º). Encaminhe a **planilha do Barema preenchida** junto com os documentos comprobatórios à **CAAC** (Comissão de Avaliação de Atividades Complementares) pelo e-mail **`caac.bsi.vdc@ifba.edu.br`** (também usado para dúvidas; recurso em até **15 dias letivos**, Art. 18–19).\n• *Exemplos que pontuam (PPC 2024):* estágio não obrigatório, cursos de capacitação (inclusive plataformas digitais como Alura, DIO, Udemy — até 30h), monitoria, pesquisa, empresa júnior (BTECH), DASI, Colegiado, Atlética, doação de sangue e optativas extras (com histórico do SUAP). Use o simulador **Barema** no HUB para conferir tetos e documentos de cada item.",
       "actions": [
         {
           "label": "Abrir Barema (Simulador)",
           "url": "apps/barema/"
+        },
+        {
+          "label": "E-mail da CAAC",
+          "url": "mailto:caac.bsi.vdc@ifba.edu.br"
+        },
+        {
+          "label": "Planilha Barema 2024 (XLSX)",
+          "url": "apps/barema/docs/barema-ppc-2024.xlsx"
         },
         {
           "label": "Regulamento PPC 2024 (PDF)",
@@ -4091,24 +4136,94 @@
         }
       ],
       "source": {
-        "title": "Regulamento de Atividades Complementares — BSI (PPC 2024)",
+        "title": "Regulamento de Atividades Complementares — BSI (PPC 2024 e 2010–2017)",
         "url": "documents/03_regulamentos_do_curso/ifba-vca_bsi_regulamento-atividades-complementares_ppc-2024_2024.pdf"
+      }
+    },
+    {
+      "id": "trancamento-jubilamento-reintegracao",
+      "priority": 89,
+      "title": "Trancamento, Prazo Máximo (Jubilamento) e Reintegração",
+      "subject": "Trancamento, jubilamento e reintegração",
+      "patterns": [
+        "\\b(?:jubilamento|jubilad[oa]|jubilar|prazo\\s+maximo\\s+(?:de\\s+integralizacao|para\\s+(?:formar|concluir))|tempo\\s+maximo\\s+(?:de\\s+integralizacao|para\\s+(?:formar|concluir))|integralizacao\\s+curricular|perda\\s+de\\s+matricula|perder\\s+(?:a\\s+)?matricula|cancelamento\\s+de\\s+matricula|desvinculacao)\\b",
+        "\\b(?:como\\s+funciona|como\\s+faco|como\\s+pedir|regras?|quantos?\\s+(?:semestres?|anos?|vezes?)|posso|pode|precisa\\s+destrancar|destrancar|fora\\s+do\\s+prazo|motivo\\s+de\\s+saude)\\b.*\\b(?:trancamento|trancar|reintegracao|reintegrar)\\b",
+        "\\b(?:trancamento\\s+(?:total|parcial)|trancar\\s+(?:o\\s+curso|a\\s+matricula|no\\s+primeiro\\s+semestre|no\\s+1\\s*o?\\s*semestre|por\\s+saude)|como\\s+funciona\\s+(?:a\\s+)?reintegracao)\\b"
+      ],
+      "exclude": [
+        "\\b(?:quando|datas?|calendario)\\b.*\\b(?:trancamento|trancar|reintegracao)\\b"
+      ],
+      "text": "⏸️ *Trancamento, Integralização (Jubilamento) e Reintegração — IFBA (CONSEPE Res. 23/2019 + PPC 2024)*\n\n• *Trancamento de matrícula (Art. 81–88):* solicitado via **Protocolo/CORES** até 25% do semestre (**31/03/2027** em 2027.1 · **08/09/2027** em 2027.2). **Não é permitido** no 1º semestre letivo, nem no 1º semestre após transferência ou reintegração.\n  – **Total:** até **2 semestres** (consecutivos ou alternados); **não entra** na contagem do prazo máximo de integralização (Art. 83 e 85).\n  – **Parcial:** até **2 vezes** por disciplina, mantendo inscrição em **no mínimo 3 disciplinas** no semestre (Art. 85).\n  – **Em qualquer época (Art. 88):** permitido por motivo de saúde (com atestado), cuidado de familiar de 1º grau, serviço militar, gravidez ou licença-maternidade.\n• *Prazo máximo / \"Jubilamento\" (Art. 15 e 78 + PPC 2024):* o BSI tem prazo mínimo de **8 semestres** e máximo de **16 semestres** (dobro da matriz). Perde o direito à matrícula quem ultrapassar esse prazo, reprovar por faltas em todas as disciplinas no 1º semestre ou deixar de renovar matrícula por 1 semestre.\n• *Reintegração (Art. 89–90):* formalizada via **Protocolo/CORES** para deliberação do Colegiado (prazos 2027: até **18/06/2027** para 2027.2 e **26/11/2027** para 2028.1); se deferida, segue plano de trabalho com o Colegiado e preserva a trajetória acadêmica anterior.",
+      "actions": [
+        {
+          "label": "Abrir Protocolo",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfLEx2SPGF76TRT7I31dQ8ZR3N8k038rKTqti36rOpWCVjynQ/viewform?pli=1"
+        },
+        {
+          "label": "Normas Acadêmicas (PDF)",
+          "url": "documents/05_normas_ifba/ifba_consepe_resolucao-023-2019_normas-academicas-ensino-superior.pdf"
+        },
+        {
+          "label": "Calendário 2027",
+          "url": "apps/calendario/"
+        }
+      ],
+      "source": {
+        "title": "Resolução IFBA/CONSEPE nº 23/2019 + PPC BSI 2024",
+        "url": "documents/05_normas_ifba/ifba_consepe_resolucao-023-2019_normas-academicas-ensino-superior.pdf"
+      }
+    },
+    {
+      "id": "provas-atividades-ementas",
+      "priority": 88,
+      "title": "Provas passadas, atividades e ementas das disciplinas",
+      "subject": "Provas passadas e ementas — BSI",
+      "patterns": [
+        "\\b(?:provas?\\s+(?:passadas?|antigas?|anteriores?)|atividades?\\s+(?:passadas?|antigas?|anteriores?)|banco\\s+de\\s+provas?|drive\\s+(?:de|das|do|dos)?\\s*(?:provas?|atividades?|materiais?|bsi)|repositorio\\s+(?:de|do)\\s*(?:provas?|materiais?))\\b",
+        "\\b(?:ementa|ementas|ementario|plano\\s+de\\s+ensino|conteudo\\s+programatico)\\b"
+      ],
+      "exclude": [
+        "\\b(?:prova\\s+final|provas\\s+finais|segunda\\s+chamada|2a\\s+chamada|revisao\\s+de\\s+prova|conhecimentos?\\s+previos?|aproveitamento\\s+de\\s+estudos?)\\b"
+      ],
+      "text": "📂 *Provas Passadas, Atividades e Ementas — BSI*\n\n• *Provas e Atividades Passadas:* acesse provas, listas e exercícios antigos compartilhados por estudantes na pasta **Provas e Atividades Passadas (Google Drive)** vinculada ao HUB.\n• *Ementas e bibliografias oficiais:* constam nos Projetos Pedagógicos do curso (**PPC 2024** para a matriz atual e **PPC 2017** para a matriz anterior), disponíveis abaixo e pesquisáveis no acervo do HUB.\n• *Ementa assinada/carimbada* (ex.: para aproveitamento em outra instituição): solicite via **Protocolo / CORES**.",
+      "actions": [
+        {
+          "label": "Provas e Atividades Passadas (Drive)",
+          "url": "https://drive.google.com/drive/folders/1WC7rQ6et4OiSq_4eZ9rLbKqGNeUm37dA"
+        },
+        {
+          "label": "PPC 2024 — Ementas (PDF)",
+          "url": "documents/01_ppc/ifba-vca_bsi_ppc_2024.pdf"
+        },
+        {
+          "label": "PPC 2017 — Ementas (PDF)",
+          "url": "documents/01_ppc/ifba-vca_bsi_ppc_2017.pdf"
+        },
+        {
+          "label": "Abrir Protocolo",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfLEx2SPGF76TRT7I31dQ8ZR3N8k038rKTqti36rOpWCVjynQ/viewform?pli=1"
+        }
+      ],
+      "source": {
+        "title": "Acervo de Provas Passadas + PPCs oficiais do BSI",
+        "url": "https://drive.google.com/drive/folders/1WC7rQ6et4OiSq_4eZ9rLbKqGNeUm37dA"
       }
     },
     {
       "id": "estagio-caens",
       "priority": 85,
-      "title": "Estágio Curricular Supervisionado e CAENS",
+      "title": "Estágio Curricular Supervisionado, Convalidação e CAENS",
       "subject": "Estágio supervisionado e CAENS",
       "patterns": [
-        "\\b(?:como\\s+funciona|regras?|requisitos?|quero\\s+fazer|duvida|documentos?|tce|termo\\s+de\\s+compromisso|convalidar|obrigatorio|nao\\s+obrigatorio)\\b.*\\bestagio\\b",
-        "\\bestagio\\b.*\\b(?:caens|tce|termo|plano|relatorio|60%|obrigatorio|matricula|regulamento|como)\\b",
+        "\\b(?:como\\s+funciona|regras?|requisitos?|quero\\s+fazer|duvida|documentos?|tce|termo\\s+de\\s+compromisso|convalida\\w*|obrigatorio|nao\\s+obrigatorio|clt|mei|pj|trabalho|emprego|autonomo|orientador|supervisor|convenio|termo\\s+aditivo|prorrogacao)\\b.*\\bestagio\\b",
+        "\\bestagio\\b.*\\b(?:caens|tce|termo|plano|relatorio|60|obrigatorio|nao\\s+obrigatorio|matricula|regulamento|como|clt|mei|pj|trabalho|emprego|autonomo|orientador|supervisor|convenio|prorrogacao|2024)\\b",
+        "\\b(?:caracterizacao\\s+de\\s+experiencia|aproveitamento\\s+profissional)\\b",
         "^(?:estagio|estagio\\s+supervisionado|estagio\\s+obrigatorio|caens)$"
       ],
       "exclude": [
         "\\b(?:barema|hora\\s+complementar|horas\\s+complementares|atividade\\s+complementar|atividades\\s+complementares|horario\\s+de\\s+estagio|sala\\s+de\\s+estagio|sisv80)\\b"
       ],
-      "text": "💼 *Estágio Curricular Supervisionado — BSI (Regulamento 2023)*\n\n• *Órgão responsável:* **CAENS** (Coordenação de Apoio ao Ensino), que orienta termos/planos/relatórios e efetiva a matrícula na disciplina junto à CORES.\n• *Requisitos para matrícula no Estágio Supervisionado:* ter integralizado ao menos **60% da carga horária total** do curso (desconsiderando atividades complementares e o próprio estágio), Plano de Estágio assinado e deferimento da Coordenação.\n• *Oferta na prévia 2027.1:* `Estágio Supervisionado` (`SISV80 - 246 - 2027.1`, 2 créd.) — Prof. Stênio Longo Araújo, quinta-feira `16h40–18h20` (*Sala não informada*).\n\nFale com o CAENS antes de iniciar ou assinar termos de compromisso.",
+      "text": "💼 *Estágio Curricular Supervisionado, Aproveitamento Profissional e CAENS — BSI*\n\n• *Obrigatoriedade por matriz:* no **PPC 2024**, o Estágio Supervisionado é **não obrigatório** (Seção 3.4), podendo pontuar como Atividade Complementar no Barema; continua obrigatório nas matrizes anteriores (ex.: PPC 2017).\n• *Requisitos e fluxo de matrícula (Regulamento 2023, Art. 5º e 14):* ter integralizado ao menos **60% da carga horária** do curso (excluindo atividades complementares e o próprio estágio) → confirmar/regularizar convênio da empresa na **CAENS** → preencher o **Plano de Estágio** (Apêndice A) com assinaturas do Supervisor, Professor Orientador e Professor da Disciplina → solicitar matrícula via **Protocolo**. Jornada máxima: **6h/dia e 30h/semana** (mín. 10 semanas a 30h/sem.; horas só contam após a matrícula).\n• *Aproveitamento Profissional / Trabalho (Art. 13):* quem atua ou atuou durante o vínculo no BSI (CLT com CTPS, servidor público, autônomo ou prestador de serviços com comprovação legal) em Desenvolvimento de Sistemas, Infraestrutura/TI ou Gestão/Governança de TI pode requerer **Caracterização de Experiência** para dispensar as atividades de estágio (dispensando relatórios parciais e assinatura de supervisor da empresa).\n• *Relatórios e nota (Art. 15–16):* 2 relatórios parciais + relatório final ao Professor Orientador e formulários da CAENS (que encaminha a nota final à CORES).\n• *Prévia 2027.1:* `Estágio Supervisionado` (`SISV80 - 246 - 2027.1`, 2 créd.) — Prof. Stênio Longo Araújo, quinta-feira `16h40–18h20` (*Sala não informada*).",
       "actions": [
         {
           "label": "CAENS — Estágios",
@@ -4119,29 +4234,34 @@
           "url": "https://wa.me/5577991318174"
         },
         {
+          "label": "Abrir Protocolo",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfLEx2SPGF76TRT7I31dQ8ZR3N8k038rKTqti36rOpWCVjynQ/viewform?pli=1"
+        },
+        {
           "label": "Regulamento de Estágio (PDF)",
           "url": "documents/03_regulamentos_do_curso/ifba-vca_bsi_regulamento-estagio-curricular-supervisionado_2023.pdf"
         }
       ],
       "source": {
-        "title": "Regulamento de Estágio Curricular Supervisionado — BSI (2023)",
+        "title": "Regulamento de Estágio Curricular Supervisionado — BSI (2023) + PPC 2024",
         "url": "documents/03_regulamentos_do_curso/ifba-vca_bsi_regulamento-estagio-curricular-supervisionado_2023.pdf"
       }
     },
     {
       "id": "tcc-pfc",
       "priority": 84,
-      "title": "TCC I, TCC II — regras, etapas e prazos",
+      "title": "TCC I, TCC II — matrícula, orientação, banca e prazos",
       "subject": "TCC / PFC — regras e prazos",
       "patterns": [
-        "\\b(?:como\\s+funciona|regras?|regulamento|etapas?|banca|defesa|deposito|orientador)\\b.*\\b(?:tcc|pfc|trabalho\\s+de\\s+conclusao)\\b",
-        "\\b(?:tcc|pfc|trabalho\\s+de\\s+conclusao)\\b.*\\b(?:regras?|regulamento|banca|defesa|como|etapas?)\\b",
+        "\\b(?:como\\s+funciona|regras?|regulamento|etapas?|banca|defesa|deposito|orientador|matricula\\w*|rematricula\\w*|termo\\s+de\\s+aceite|sumula|pre\\s*projeto|artigo|monografia|cep)\\b.*\\b(?:tcc|pfc|trabalho\\s+de\\s+conclusao)\\b",
+        "\\b(?:tcc|pfc|trabalho\\s+de\\s+conclusao)\\b.*\\b(?:regras?|regulamento|banca|defesa|como|etapas?|matricula\\w*|rematricula\\w*|orientador|formato|artigo|monografia|nota|cep|requisitos?)\\b",
+        "\\b(?:termo\\s+de\\s+aceite|sumula\\s+de\\s+projeto|trocar\\s+(?:de\\s+)?orientador)\\b",
         "^(?:tcc|pfc|tcc\\s+e\\s+pfc|trabalho\\s+de\\s+conclusao)$"
       ],
       "exclude": [
         "\\b(?:ver|buscar|pesquisar|publicados?|defendidos?|sobre|horario|horarios|sala|sup42|sisv34|sisv35)\\b"
       ],
-      "text": "📜 *TCC / PFC — BSI (Regulamento 2024 + Calendário 2027)*\n\n• *Etapas:* em **TCC I**, desenvolve-se o projeto de pesquisa com referencial teórico completo; em **TCC II**, executa-se o trabalho com defesa perante banca e depósito final no RI-IFBA.\n• *Prévia 2027.1 (16/12/2026):*\n  – **TCC I** (`SUP42 - 1288 - 2027.1` e `SISV34 - 246 - 2027.1`, 2 créd.): Prof. Djan Almeida Santos · quarta-feira `16h40–18h20` (*Sala não informada*)\n  – **TCC II** (`SISV35 - 246 - 2027.1`, 2 créd.): Prof. Leonardo Barreto Campos · terça-feira `16h40–18h20` (*Sala não informada*)\n• *Limites de registro de notas de PFC/TCC:* `12/02/2027` (2026.2) · `23/08/2027` (2027.1) · `04/02/2028` (2027.2).",
+      "text": "📜 *TCC / PFC — BSI (Regulamento 2024 + Calendário 2027)*\n\n• *Matrícula e etapas (Art. 4º–8º):*\n  – **TCC I:** matrícula exige **Termo de Aceite de Orientação** assinado (com resumo de 250–500 palavras) + **Súmula do Projeto de Pesquisa** (3 a 5 páginas), homologados pelo Colegiado; ao final, apresenta-se o projeto com referencial teórico completo.\n  – **TCC II:** exige aprovação em TCC I + Termo de Aceite + projeto de pesquisa; trabalho **individual** (teórico + prático) no formato de **monografia (ABNT)** ou **artigo científico (template SBC ou da conferência/periódico)**.\n  – *Troca de orientador/tema:* exige novo Termo de Aceite (ou novo projeto, se mudar tema) submetido ao Colegiado.\n• *Banca, nota e ética (Art. 17–33):* entrega escrita à banca (orientador + 2 docentes, mín. 1 interno) com **10 dias corridos** de antecedência; defesa de **40 min** (+ 20 min/avaliador); aprovação com **NF ≥ 7,0** (`0,4×NTE + 0,2×NAO + 0,4×NR`, **sem exame final**); **15 dias** após a defesa para versão definitiva corrigida. Pesquisas envolvendo **seres humanos** exigem aprovação prévia do **CEP** via Plataforma Brasil (sob pena de reprovação sumária).\n• *Prévia 2027.1 (16/12/2026):* **TCC I** (`SUP42` / `SISV34`, Prof. Djan, qua `16h40–18h20`) · **TCC II** (`SISV35`, Prof. Leonardo, ter `16h40–18h20`) — *Sala não informada*.\n• *Limites de registro de notas de PFC/TCC:* `12/02/2027` (2026.2) · `23/08/2027` (2027.1) · `04/02/2028` (2027.2).",
       "actions": [
         {
           "label": "Buscar TCCs BSI (RI-IFBA)",
@@ -4163,14 +4283,14 @@
       "title": "Média parcial, prova final e frequência mínima",
       "subject": "Notas, média final e frequência",
       "patterns": [
-        "\\b(?:quanto\\s+preciso\\s+tirar|quanto\\s+tira\\s+na\\s+final|nota\\s+p(?:ra|ara)\\s+passar|passar\\s+na\\s+final|nota\\s+na\\s+final|media\\s+final|media\\s+parcial|passar\\s+direto|nota\\s+minima|calcular\\s+media|calculo\\s+da\\s+final|tabela\\s+da\\s+final)\\b",
-        "\\b(?:reprovado\\s+por\\s+falta|limite\\s+de\\s+faltas?|quantas?\\s+faltas?\\s+posso|frequencia\\s+minima|porcentagem\\s+de\\s+faltas?)\\b",
+        "\\b(?:quanto\\s+preciso\\s+tirar|quanto\\s+tira\\s+na\\s+final|nota\\s+p(?:ra|ara)\\s+passar|passar\\s+na\\s+final|nota\\s+na\\s+final|media\\s+final|media\\s+parcial|passar\\s+direto|nota\\s+minima|media\\s+minima|reprovacao\\s+direta|calcular\\s+media|calculo\\s+da\\s+final|tabela\\s+da\\s+final)\\b",
+        "\\b(?:reprovado\\s+por\\s+falta|limite\\s+de\\s+faltas?|teto\\s+de\\s+faltas?|quantas?\\s+faltas?\\s+(?:posso|reprova\\w*)|posso\\s+faltar\\s+quantas?|frequencia\\s+minima|porcentagem\\s+de\\s+faltas?)\\b",
         "^(?:notas?\\s+e\\s+final|media\\s+e\\s+prova\\s+final)$"
       ],
       "exclude": [
         "\\b(?:quando|datas?|calendario|2027|segunda\\s+chamada|revisao|atestado|guarda\\s+religiosa|como\\s+passar\\s+em\\s+calculo)\\b"
       ],
-      "text": "🧮 *Notas, Prova Final e Frequência — Normas Acadêmicas (CONSEPE Res. 23/2019, Art. 112)*\n\n• *Aprovação direta:* Média Parcial (**MP ≥ 7,0**) e frequência **≥ 75%** das aulas.\n• *Prova Final:* aprovação exige **Média Final ≥ 5,0**, com peso 2 na Média Parcial e peso 1 na Prova Final: `MF = (2 × MP + PF) / 3` (logo, `PF ≥ 15 − 2 × MP`).\n  – Exemplos: MP `6,5` → precisa `2,0` · MP `6,0` → precisa `3,0` · MP `5,0` → precisa `5,0`.\n• *Frequência:* mínimo obrigatório de **75%** (mais de 25% de faltas gera reprovação por falta).\n\nUse a calculadora **Média e Prova Final** do HUB para simular suas notas exatas.",
+      "text": "🧮 *Notas, Prova Final e Frequência — Normas Acadêmicas (CONSEPE Res. 23/2019, Art. 112 e 117–119)*\n\n• *Aprovação direta:* Média Parcial (**MP ≥ 7,0**) e frequência **≥ 75%**.\n• *Direito à Prova Final (Art. 117–118):* precisa ter **MP ≥ 2,5** e **frequência ≥ 75%**. Com **MP < 2,5** ou menos de 75% de presença, há reprovação direta sem direito à final.\n• *Cálculo da Prova Final:* aprovação exige **Média Final ≥ 5,0**, com `MF = (2 × MP + PF) / 3` (logo, `PF ≥ 15 − 2 × MP`).\n  – Exemplos: MP `6,5` → precisa `2,0` · MP `6,0` → precisa `3,0` · MP `5,0` → precisa `5,0`.\n• *Frequência (mín. 75%):* mais de 25% de faltas reprova por falta (numa disciplina padrão de 60h / 72 aulas, 25% equivale a 18 aulas; confira sempre o total efetivo de aulas registradas na caderneta no SUAP).\n\nUse a calculadora **Média e Prova Final** do HUB para simular suas notas exatas.",
       "actions": [
         {
           "label": "Abrir Calculadora Média e Final",
@@ -4187,19 +4307,54 @@
       }
     },
     {
+      "id": "capne-inclusao-nome-social",
+      "priority": 81,
+      "title": "CAPNE, Acessibilidade, Inclusão e Nome Social",
+      "subject": "CAPNE, acessibilidade e nome social",
+      "patterns": [
+        "\\b(?:capne|napne|acessibilidade|atendimento\\s+educacional\\s+especializado|necessidades?\\s+(?:educacionais?\\s+)?especificas?|politica\\s+de\\s+inclusao|adaptacao\\s+(?:de\\s+prova|avaliativa|pedagogica)|tempo\\s+extra\\s+(?:na\\s+|de\\s+)?prova|tdah|autismo|tea|pessoa\\s+com\\s+deficiencia|pcd)\\b",
+        "\\b(?:nome\\s+social|identidade\\s+de\\s+genero)\\b"
+      ],
+      "exclude": [],
+      "text": "♿ *CAPNE, Acessibilidade, Inclusão e Nome Social — IFBA*\n\n• *CAPNE / Atendimento Educacional Especializado (CONSUP Res. 30/2017 + CONSEPE Res. 23/2019, Art. 121):* assegura AEE e adaptações pedagógicas/avaliativas — como instrumentos adaptados, ampliação de tempo em provas, acompanhamento individualizado, LIBRAS e tecnologias assistivas — a estudantes com deficiência, transtornos globais do desenvolvimento, altas habilidades/superdotação e transtornos específicos de aprendizagem. Acione o setor diretamente pelo **WhatsApp do CAPNE**.\n• *Uso do Nome Social (CONSUP Res. 22/2017):* garantido em sistemas de notas/frequência, e-mail, crachá, listas de presença, editais e colação de grau. Solicite por escrito via **Protocolo** à Diretoria Geral a qualquer momento (prazo administrativo máximo de **30 dias corridos**; estudantes adolescentes não precisam de autorização de responsável).",
+      "actions": [
+        {
+          "label": "WhatsApp CAPNE",
+          "url": "https://wa.me/5577998447168"
+        },
+        {
+          "label": "Abrir Protocolo",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfLEx2SPGF76TRT7I31dQ8ZR3N8k038rKTqti36rOpWCVjynQ/viewform?pli=1"
+        },
+        {
+          "label": "Política de Inclusão — Res. 30/2017 (PDF)",
+          "url": "documents/05_normas_ifba/ifba_consup_resolucao-030-2017_politica-inclusao-pessoas-deficiencia-necessidades-especificas.pdf"
+        },
+        {
+          "label": "Norma de Nome Social — Res. 22/2017 (PDF)",
+          "url": "documents/05_normas_ifba/ifba_consup_resolucao-022-2017_uso-nome-social.pdf"
+        }
+      ],
+      "source": {
+        "title": "CONSUP Res. 30/2017 (Inclusão) e Res. 22/2017 (Nome Social) — IFBA",
+        "url": "documents/05_normas_ifba/ifba_consup_resolucao-030-2017_politica-inclusao-pessoas-deficiencia-necessidades-especificas.pdf"
+      }
+    },
+    {
       "id": "matricula-reajuste",
       "priority": 80,
-      "title": "Matrícula, reajuste e quebra de pré-requisito",
+      "title": "Matrícula, Reajuste, Prioridade (CRE/CAP) e Quebra de Pré-requisito",
       "subject": "Matrícula, reajuste e pré-requisitos",
       "patterns": [
-        "\\b(?:quebra\\s+de\\s+pre\\s*requisito|quebra\\s+de\\s+requisito|sem\\s+pre\\s*requisito|cursar\\s+sem\\s+pre)\\b",
-        "\\b(?:como\\s+funciona|como\\s+faco|como\\s+pedir|duvida|nao\\s+consegui)\\b.*\\b(?:matricula|rematricula|renovacao|reajuste|inscricao\\s+em\\s+disciplina)\\b",
+        "\\b(?:quebra\\s+de\\s+pre\\s*requisito|quebra\\s+de\\s+requisito|sem\\s+pre\\s*requisito|cursar\\s+sem\\s+pre|co\\s*requisito)\\b",
+        "\\b(?:coeficiente\\s+de\\s+rendimento|coeficiente\\s+de\\s+aproveitamento|\\bcre\\b|\\bcap\\b|prioridade\\s+(?:de\\s+|na\\s+)?matricula|turma\\s+lotada|sem\\s+vaga|choque\\s+de\\s+horario|minimo\\s+de\\s+disciplinas)\\b",
+        "\\b(?:como\\s+funciona|como\\s+faco|como\\s+pedir|duvida|nao\\s+consegui|acompanhar|status)\\b.*\\b(?:matricula|rematricula|renovacao|reajuste|inscricao\\s+em\\s+disciplina)\\b",
         "\\b(?:matricula|rematricula|reajuste)\\b.*\\b(?:pre\\s*requisito|coordenacao|suap)\\b"
       ],
       "exclude": [
-        "\\b(?:trancar|trancamento|declaracao\\s+de\\s+matricula|atestado\\s+de\\s+matricula|comprovante\\s+de\\s+matricula)\\b"
+        "\\b(?:trancar|trancamento|declaracao\\s+de\\s+matricula|atestado\\s+de\\s+matricula|comprovante\\s+de\\s+matricula|jubilamento|cancelamento\\s+de\\s+matricula|perda\\s+de\\s+matricula)\\b"
       ],
-      "text": "📝 *Matrícula, Reajuste e Quebra de Pré-requisito — BSI 2027*\n\n*Prazos oficiais (Calendário 2027 — Graduação):*\n• *2027.1:* Renovação `15/02 a 18/02/2027` · Reajustes `22/02 e 23/02/2027` · Orientação da coordenação `24/02 e 25/02/2027`\n• *2027.2:* Renovação `26/07 a 29/07/2027` · Reajustes `02/08 e 03/08/2027` · Orientação da coordenação `04/08 e 05/08/2027`\n\n*Quebra de pré-requisito / falta de vaga:*\n• Não há liberação automática no sistema: confira o pré-requisito no Fluxograma, anote sua matriz (PPC 2024 ou 2017) e consulte a **Coordenação de BSI** (`csi.vdc@ifba.edu.br`) antes de protocolar.\n• Se orientada a formalização, abra requerimento via **Protocolo**.",
+      "text": "📝 *Matrícula, Reajuste, Prioridade (CRE/CAP) e Quebra de Pré-requisito — BSI 2027*\n\n*Prazos oficiais (Calendário 2027 — Graduação):*\n• *2027.1:* Renovação `15/02 a 18/02/2027` · Reajustes `22/02 e 23/02/2027` · Orientação da coordenação `24/02 e 25/02/2027`\n• *2027.2:* Renovação `26/07 a 29/07/2027` · Reajustes `02/08 e 03/08/2027` · Orientação da coordenação `04/08 e 05/08/2027`\n\n*Regras e prioridade em turmas lotadas (CONSEPE Res. 23/2019, Art. 73–77 e 120):*\n• *Limites e bloqueios:* mínimo de **3 disciplinas** por semestre (máx. disciplinas do semestre de referência + 2, salvo autorização da Coordenação); pendência na biblioteca bloqueia a inscrição e **choque de horário** parcial ou total cancela a inscrição.\n• *Ordem de prioridade nas vagas:* 1º compatibilidade com o semestre da disciplina · 2º concluintes · 3º adaptação curricular · 4º maior **CAP** (`CAP = CRE × ND − RPF × NS`, onde `CRE` é a média ponderada pelas creditações).\n• *Quebra de pré-requisito / co-requisito (Art. 77):* não é automática — o pedido é analisado pelo **Colegiado do Curso** (ex.: formandos, estágio, co-requisito) e homologado pela Diretoria de Ensino. Confira sua matriz no Fluxograma, alinhe com a Coordenação (`csi.vdc@ifba.edu.br`) e formalize via **Protocolo** no período de matrícula/reajuste.",
       "actions": [
         {
           "label": "Abrir SUAP",
@@ -4212,31 +4367,40 @@
         {
           "label": "Abrir Protocolo",
           "url": "https://docs.google.com/forms/d/e/1FAIpQLSfLEx2SPGF76TRT7I31dQ8ZR3N8k038rKTqti36rOpWCVjynQ/viewform?pli=1"
+        },
+        {
+          "label": "Normas Acadêmicas (PDF)",
+          "url": "documents/05_normas_ifba/ifba_consepe_resolucao-023-2019_normas-academicas-ensino-superior.pdf"
         }
       ],
       "source": {
-        "title": "Calendário Acadêmico 2027 + Guia de pré-requisitos do HUB",
+        "title": "Calendário Acadêmico 2027 + CONSEPE Res. 23/2019",
         "url": "apps/calendario/"
       }
     },
     {
       "id": "protocolo-setores",
       "priority": 78,
-      "title": "Protocolo, Coordenação, CORES, Setores e DASI",
+      "title": "Protocolo, SEI, Coordenação, CORES, Setores e DASI",
       "subject": "Protocolo e contatos dos setores",
       "patterns": [
-        "\\b(?:protocolo|requerimento|abrir\\s+processo|processo\\s+sei|contatos?\\s+dos?\\s+setores?|falar\\s+com\\s+(?:um\\s+)?setor)\\b",
-        "\\b(?:whatsapp|contato|email|e\\s+mail|telefone|ramal|instagram)\\b.*\\b(?:cores|coordenacao|coordenador|caens|capne|secretaria|dasi|servico\\s+social)\\b",
+        "\\b(?:protocolo|requerimento|abrir\\s+processo|processo\\s+sei|pesquisa\\s+publica\\s+sei|consulta\\s+publica\\s+sei|sei\\s+ifba|contatos?\\s+dos?\\s+setores?|falar\\s+com\\s+(?:um\\s+)?setor)\\b",
+        "\\b(?:acompanhar|consultar|andamento|status|numero)\\b.*\\b(?:processo|protocolo|requerimento)\\b",
+        "\\b(?:whatsapp|contato|email|e\\s+mail|telefone|ramal|instagram)\\b.*\\b(?:cores|coordenacao|coordenador|caens|secretaria|dasi|servico\\s+social|curso|bsi\\s+vdc)\\b",
         "\\b(?:quem\\s+e\\s+o\\s+coordenador|coordenador\\s+do\\s+curso|contato\\s+d[ao]\\s+secretaria|secretaria\\s+academica|diretorio\\s+academico|dasi)\\b"
       ],
       "exclude": [
-        "\\b(?:segunda\\s+chamada|guarda\\s+religiosa|trancamento|estagio\\s+obrigatorio)\\b"
+        "\\b(?:segunda\\s+chamada|guarda\\s+religiosa|trancamento|estagio\\s+obrigatorio|estatuto\\s+do\\s+dasi|o\\s+que\\s+e\\s+(?:o\\s+)?dasi)\\b"
       ],
-      "text": "🏛️ *Protocolo, Coordenação, Setores e DASI — IFBA Vitória da Conquista*\n\n• *Coordenação de BSI:* Prof. Cláudio Rodolfo Sousa de Oliveira · `csi.vdc@ifba.edu.br` · ramal 1261\n• *Protocolo (requerimentos formais):* use o formulário oficial de protocolo do campus e guarde o comprovante\n• *CORES (Secretaria / Registros Escolares — matrícula, histórico, diplomas):* WhatsApp disponível abaixo\n• *CAENS (Estágios / apoio ao ensino):* WhatsApp e página de estágios disponíveis abaixo\n• *CAPNE (Acessibilidade / necessidades específicas):* WhatsApp disponível abaixo\n• *Serviço Social (PAAE / auxílios):* `servicosocial.ifba@gmail.com`\n• *DASI (Diretório Acadêmico de SI):* Instagram `@dasi.ifba` · Linktree disponível abaixo",
+      "text": "🏛️ *Protocolo, SEI, Coordenação, Setores e DASI — IFBA Vitória da Conquista*\n\n• *Coordenação de BSI:* Prof. Cláudio Rodolfo Sousa de Oliveira · `csi.vdc@ifba.edu.br` · ramal 1261 · Instagram do curso `@bsi.vdc`\n• *Protocolo e acompanhamento no SEI:* formalize requerimentos pelo formulário de Protocolo, guarde o comprovante, solicite o número do processo ao Setor de Protocolo e acompanhe na **Pesquisa Pública do SEI IFBA**.\n• *CORES (Secretaria / Registros Escolares — matrícula, histórico, diplomas):* WhatsApp abaixo\n• *CAENS (Estágios / apoio ao ensino):* WhatsApp e página de estágios abaixo\n• *CAPNE (Acessibilidade / necessidades específicas):* WhatsApp `https://wa.me/5577998447168`\n• *CAAC (Atividades Complementares):* `caac.bsi.vdc@ifba.edu.br`\n• *Serviço Social (PAAE / auxílios):* `servicosocial.ifba@gmail.com`\n• *DASI (Diretório Acadêmico de SI):* Instagram `@dasi.ifba` · Linktree no HUB",
       "actions": [
         {
           "label": "Abrir Protocolo",
           "url": "https://docs.google.com/forms/d/e/1FAIpQLSfLEx2SPGF76TRT7I31dQ8ZR3N8k038rKTqti36rOpWCVjynQ/viewform?pli=1"
+        },
+        {
+          "label": "Pesquisa Pública SEI",
+          "url": "https://portal.ifba.edu.br/acesso-informacao/pesquisa-publica-sei/processos-de-aquisicao/"
         },
         {
           "label": "WhatsApp CORES",
@@ -4261,18 +4425,83 @@
       }
     },
     {
+      "id": "entidades-colegiado-representacao",
+      "priority": 77,
+      "title": "DASI, BTECH Jr., SINISTRA, Colegiado e NDE",
+      "subject": "Entidades estudantis, Colegiado e NDE",
+      "patterns": [
+        "\\b(?:btech|b\\s+tech|empresa\\s+junior|sinistra|atletica(?:\\s+academica)?|entidades?\\s+estudantis?)\\b",
+        "\\b(?:colegiado(?:\\s+do\\s+curso)?|representante\\s+discente|representacao\\s+discente|nucleo\\s+docente\\s+estruturante|\\bnde\\b|estatuto\\s+do\\s+dasi|o\\s+que\\s+e\\s+(?:o\\s+)?dasi)\\b"
+      ],
+      "exclude": [
+        "\\b(?:instagram\\s+do\\s+dasi|contato\\s+do\\s+dasi|email\\s+do\\s+dasi)\\b"
+      ],
+      "text": "🤝 *Entidades Estudantis e Instâncias do BSI — IFBA VCA*\n\n• *DASI (Diretório Acadêmico de SI):* representação discente oficial do curso (`@dasi.ifba`, Linktree e Estatuto 2026 no HUB).\n• *BTECH Jr.:* Empresa Júnior de Sistemas de Informação (`@btechjr`, Linktree abaixo).\n• *SINISTRA:* Atlética Acadêmica do curso (`@sinistraifba`, LinkMe no HUB).\n• *Colegiado do Curso (Portaria 184/2025-DG + Regimento 2024):* órgão consultivo e deliberativo presidido pela Coordenação, com docentes, área técnico-pedagógica e **2 representantes discentes** eleitos (mandato de 2 anos; delibera sobre quebra de pré-requisito, reintegração, ACP, TCC e regulamentos).\n• *NDE (Portaria 083/2025-DG):* Núcleo Docente Estruturante, responsável pelo acompanhamento e atualização do PPC.\n• *Pontuação no Barema (PPC 2024):* participação no DASI (15h/sem.), Colegiado (15h/sem.), Empresa Júnior/BTECH (15h/sem.) e Atlética/SINISTRA (3h/sem.) conta como Atividade Complementar.",
+      "actions": [
+        {
+          "label": "Instagram BTECH (@btechjr)",
+          "url": "https://www.instagram.com/btechjr/"
+        },
+        {
+          "label": "Instagram SINISTRA (@sinistraifba)",
+          "url": "https://www.instagram.com/sinistraifba/"
+        },
+        {
+          "label": "Linktree DASI",
+          "url": "https://linktr.ee/dasi.ifba"
+        },
+        {
+          "label": "Portaria Colegiado 184/2025 (PDF)",
+          "url": "documents/04_portarias/ifba-vca_bsi_portaria-colegiado-curso_184-2025-dg.pdf"
+        },
+        {
+          "label": "Estatuto DASI 2026 (PDF)",
+          "url": "documents/10_dasi_representacao_discente/ifba-vca_bsi_dasi_estatuto_2026-02-24.pdf"
+        }
+      ],
+      "source": {
+        "title": "Portarias Colegiado/NDE, Estatuto DASI e Registry do HUB",
+        "url": "documents/04_portarias/ifba-vca_bsi_portaria-colegiado-curso_184-2025-dg.pdf"
+      }
+    },
+    {
+      "id": "ausencia-docente-reposicao",
+      "priority": 76,
+      "title": "Ausência docente e reposição de aulas",
+      "subject": "Ausência docente e reposição de aulas",
+      "patterns": [
+        "\\b(?:ausencia\\s+docente|reposicao\\s+de\\s+aulas?|repor\\s+aulas?|professor\\s+faltou|docente\\s+faltou|falta\\s+de\\s+professor|norma\\s+de\\s+reposicao)\\b"
+      ],
+      "exclude": [],
+      "text": "📅 *Ausência Docente e Reposição de Aulas — IFBA (CONSUP Res. 178/2025)*\n\n• *Ausências programadas (Art. 2º):* priorizam permuta de aulas com outro docente; o formulário deve ser entregue à Coordenação com **15 dias** de antecedência.\n• *Ausências não programadas (Art. 3º–4º):* justificadas em até **48 horas úteis** via Protocolo; a Coordenação divulga o planejamento à turma em até **48 horas** e, ao retornar, o docente tem **48 horas** para propor a reposição.\n• *Regra obrigatória sobre reposições (Art. 4º §3º):* marcações de reposição combinadas diretamente com a turma **sem anuência da Coordenação não são válidas** e devem ser reprogramadas. Casos omissos: Direção de Ensino.",
+      "actions": [
+        {
+          "label": "Resolução CONSUP 178/2025 (PDF)",
+          "url": "documents/05_normas_ifba/ifba_consup_resolucao-178-2025_alteracao-norma-ausencia-docente-reposicao-aulas.pdf"
+        },
+        {
+          "label": "E-mail Coordenação BSI",
+          "url": "mailto:csi.vdc@ifba.edu.br"
+        }
+      ],
+      "source": {
+        "title": "Resolução CONSUP/IFBA nº 178/2025 — Ausência Docente e Reposição de Aulas",
+        "url": "documents/05_normas_ifba/ifba_consup_resolucao-178-2025_alteracao-norma-ausencia-docente-reposicao-aulas.pdf"
+      }
+    },
+    {
       "id": "matriz-optativas-migracao",
       "priority": 75,
-      "title": "Fluxograma, optativas, migração e conhecimentos prévios",
+      "title": "Fluxograma, optativas, migração e equivalência",
       "subject": "Matriz curricular, optativas e migração",
       "patterns": [
-        "\\b(?:fluxograma|optativas|migracao|migrar\\s+de\\s+matriz|quadro\\s+de\\s+equivalencia|equivalencia\\s+de\\s+disciplinas?|aproveitamento\\s+de\\s+estudos?|conhecimentos\\s+previos)\\b",
-        "\\b(?:quais|matriz|lista|como|onde|escolher)\\b.*\\boptativa\\b"
+        "\\b(?:fluxograma|optativas|migracao|migrar\\s+de\\s+matriz|quadro\\s+de\\s+equivalencia|equivalencia\\s+de\\s+disciplinas?)\\b",
+        "\\b(?:quais|matriz|lista|como|onde|escolher|quantas?|grupos?|linhas?|mesmo\\s+grupo)\\b.*\\boptativas?\\b"
       ],
       "exclude": [
         "\\b(?:horario|horarios|sala|salas|professor|prof)\\b.*\\boptativa\\s+[acd]\\b"
       ],
-      "text": "🗺️ *Fluxograma, Optativas, Migração e Conhecimentos Prévios — BSI*\n\n• *Fluxogramas interativos:* compare disciplinas e pré-requisitos nas matrizes **PPC 2024** e **PPC 2017** pelo app de Fluxogramas.\n• *Migração de matriz:* confira o **Regulamento de Migração Curricular** e o **Quadro de Equivalência (2010/2017 → 2024)** antes de abrir protocolo.\n• *Optativas (prévia 2027.1):* `Optativa A` (7º sem., Prof. Igor Luiz), `Optativa C` (8º sem., Prof. Crescêncio) e `Optativa D` (8º sem., Profa. Viviane).\n• *Avaliação de Conhecimentos Prévios (CONCAM Res. 004/2025):* prazos no Calendário 2027 até **31/03/2027** (2027.1) e **08/09/2027** (2027.2).",
+      "text": "🗺️ *Fluxograma, Optativas, Migração e Equivalência — BSI*\n\n• *Fluxogramas interativos:* compare disciplinas e pré-requisitos nas matrizes **PPC 2024** e **PPC 2017** pelo app de Fluxogramas.\n• *Regras das Optativas (PPC 2024, p. 27–28):* exige **180 horas** (**3 optativas** de 60h / 4 créditos), ofertadas a partir do 7º semestre em 3 grupos (Desenvolvimento, Infraestrutura e Gestão/Governança de TI). A escolha depende exclusivamente do discente dentre as ofertadas pelo Colegiado (não precisa dividir entre grupos diferentes; basta não repetir a mesma disciplina). Optativas extras (além do mínimo) podem pontuar no Barema (15h cada, até 2).\n• *Optativas na prévia 2027.1:* `Optativa A` (7º sem., Prof. Igor Luiz), `Optativa C` (8º sem., Prof. Crescêncio) e `Optativa D` (8º sem., Profa. Viviane).\n• *Migração de matriz:* confira o **Regulamento de Migração Curricular** e o **Quadro de Equivalência (2010/2017 → 2024)** antes de abrir protocolo.",
       "actions": [
         {
           "label": "Abrir Fluxogramas",
@@ -4292,7 +4521,7 @@
         }
       ],
       "source": {
-        "title": "Matrizes Curriculares e Regulamento de Migração — BSI",
+        "title": "Matrizes Curriculares, PPC 2024 e Regulamento de Migração — BSI",
         "url": "apps/fluxogramas/#sistemas-de-informacao/matriz-2024"
       }
     },
@@ -4302,11 +4531,12 @@
       "title": "SUAP, declarações, histórico e problema de acesso",
       "subject": "SUAP — declarações e acesso",
       "patterns": [
-        "\\b(?:nao\\s+consigo\\s+entrar\\s+no\\s+suap|problema\\s+de\\s+acesso\\s+ao\\s+suap|esqueci\\s+a\\s+senha\\s+do\\s+suap|recuperar\\s+senha\\s+suap|acesso\\s+ao\\s+suap|declaracao\\s+de\\s+matricula|atestado\\s+de\\s+matricula|comprovante\\s+de\\s+matricula|historico\\s+escolar|emitir\\s+declaracao)\\b",
-        "\\b(?:email\\s+institucional|e\\s+mail\\s+institucional|wifi|wi\\s*fi|eduroam)\\b.*\\b(?:como|acesso|senha|configurar|pedir)\\b"
+        "\\b(?:nao\\s+consigo\\s+entrar\\s+no\\s+suap|problema\\s+de\\s+acesso\\s+ao\\s+suap|esqueci\\s+a\\s+senha\\s+do\\s+suap|recuperar\\s+senha\\s+suap|acesso\\s+ao\\s+suap|declaracao\\s+de\\s+matricula|declaracao\\s+de\\s+vinculo|atestado\\s+de\\s+matricula|comprovante\\s+de\\s+matricula|comprovante\\s+de\\s+vinculo|historico\\s+escolar|historico\\s+academico|emitir\\s+declaracao|boletim\\s+suap)\\b",
+        "\\b(?:resetar|recuperar|trocar)\\s+(?:a\\s+)?(?:senha|acesso)\\b.*\\b(?:suap|email\\s+institucional|e\\s+mail\\s+institucional)\\b",
+        "\\b(?:email\\s+institucional|e\\s+mail\\s+institucional|wifi|wi\\s*fi|eduroam)\\b.*\\b(?:como|acesso|senha|configurar|pedir|resetar)\\b"
       ],
       "exclude": [],
-      "text": "🖥️ *SUAP — Declarações, Histórico e Problema de acesso ao SUAP*\n\n• *Declaração / atestado de matrícula e histórico escolar:* emitidos diretamente no portal **SUAP** (menu *Ensino → Dados do Aluno / Documentos*).\n• *Problema de acesso ao SUAP / senha:* use a recuperação de senha em `suap.ifba.edu.br`. Se a conta estiver bloqueada ou o e-mail desatualizado, procure a **CORES** pelo WhatsApp ou presencialmente informando matrícula e CPF.\n• *Classroom / e-mail institucional:* códigos do Google Classroom são repassados pelos docentes no início do semestre (na prévia 2027.1 ainda não há códigos publicados).",
+      "text": "🖥️ *SUAP — Declarações, Histórico e Problema de acesso ao SUAP*\n\n• *Declarações e histórico:* declaração/atestado de matrícula, comprovante de vínculo e histórico escolar são emitidos diretamente no **SUAP** (menu *Ensino → Dados do Aluno / Documentos*), onde também ficam o boletim e o status de pedidos de renovação de matrícula.\n• *Problema de acesso ao SUAP / senha:* use a recuperação de senha em `suap.ifba.edu.br`. Se a conta estiver bloqueada ou o e-mail desatualizado, procure a **CORES** pelo WhatsApp ou presencialmente informando matrícula e CPF.\n• *Classroom / e-mail institucional:* códigos do Google Classroom são repassados pelos docentes no início do semestre (na prévia 2027.1 ainda não há códigos publicados).",
       "actions": [
         {
           "label": "Abrir SUAP",
@@ -4335,7 +4565,7 @@
       "exclude": [
         "\\b(?:horario|horarios|sala|salas|professor|prof)\\b.*\\bacex\\b"
       ],
-      "text": "🤝 *ACEX — Atividades Curriculares de Extensão (Regulamento BSI 2023)*\n\n• *O que são:* componentes curriculares obrigatórios de extensão previstos no PPC (`ACEX I`, `II`, `III` e `IV`), envolvendo obrigatoriamente a **comunidade externa**.\n• *Regra importante:* cada atividade de extensão pode ser contabilizada **uma única vez** para integralização das ACEX.\n• *Prévia 2027.1 (todas 4 créd., 16h40–18h20, Sala não informada):*\n  – **ACEX I** (`EXT25`): Prof. Andrique · qua e qui\n  – **ACEX II** (`EXT32`): Prof. Cláudio · qua e qui\n  – **ACEX III** (`EXT39`): Profa. Amanda · seg e ter\n  – **ACEX IV** (`EXT45`): Profa. Marcela e Prof. Pablo · ter e sex",
+      "text": "🤝 *ACEX — Atividades Curriculares de Extensão (Regulamento BSI 2023)*\n\n• *O que são:* componentes curriculares obrigatórios de extensão previstos no PPC (`ACEX I`, `II`, `III` e `IV`), envolvendo obrigatoriamente a **comunidade externa**.\n• *Regra importante:* cada atividade de extensão pode ser contabilizada **uma única vez** para integralização das ACEX (e atividades feitas nas disciplinas de ACEX não podem ser reaproveitadas como Atividades Complementares no Barema).\n• *Prévia 2027.1 (todas 4 créd., 16h40–18h20, Sala não informada):*\n  – **ACEX I** (`EXT25`): Prof. Andrique · qua e qui\n  – **ACEX II** (`EXT32`): Prof. Cláudio · qua e qui\n  – **ACEX III** (`EXT39`): Profa. Amanda · seg e ter\n  – **ACEX IV** (`EXT45`): Profa. Marcela e Prof. Pablo · ter e sex",
       "actions": [
         {
           "label": "Regulamento ACEX BSI (PDF)",
@@ -4360,7 +4590,7 @@
         "\\b(?:biblioteca|pergamum|emprestimo\\s+de\\s+livro|nada\\s+consta\\s+biblioteca|renovar\\s+livro)\\b"
       ],
       "exclude": [],
-      "text": "📚 *Biblioteca e Catálogo Pergamum — IFBA*\n\n• Consulte o acervo, disponibilidade de livros e renovações diretamente no **Catálogo Pergamum** do IFBA.\n• Para declarações de *nada consta* (ex.: colação de grau ou transferência), regularize pendências na biblioteca do campus antes do requerimento.",
+      "text": "📚 *Biblioteca e Catálogo Pergamum — IFBA*\n\n• Consulte o acervo, disponibilidade de livros e renovações diretamente no **Catálogo Pergamum** do IFBA.\n• Atenção: pendências junto à biblioteca bloqueiam a renovação de matrícula semestral (CONSEPE Res. 23/2019, Art. 75) e a emissão de *nada consta* (colação de grau ou transferência).",
       "actions": [
         {
           "label": "Abrir Pergamum IFBA",

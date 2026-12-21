@@ -24,6 +24,14 @@ const norm = (s = '') =>
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
+    .replace(/\btranacamento\b/g, 'trancamento')
+    .replace(/\btrancamneto\b/g, 'trancamento')
+    .replace(/\bmatricual\b/g, 'matricula')
+    .replace(/\bmatriucula\b/g, 'matricula')
+    .replace(/\bcauculo\b/g, 'calculo')
+    .replace(/\bcrecencio\b/g, 'crescencio')
+    .replace(/\bcaledario\b/g, 'calendario')
+    .replace(/\bfluxogama\b/g, 'fluxograma')
     .replace(/[^a-z0-9\s]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
@@ -194,7 +202,13 @@ function searchSpecialShortcuts(query) {
       sources: []
     };
   }
-  if (/^(?:auxilio|auxilios|auxilio estudantil|auxilios estudantis|assistencia estudantil|paae|quais auxilios|quais auxilios estudantis|como pedir auxilio|como pedir auxilio estudantil)$/.test(qNorm)) {
+  const isAssistanceQuery = !/\b(?:whatsapp|contato|email|e\s+mail|telefone|ramal|instagram)\b.*\b(?:servico\s+social|assistente\s+social)\b/.test(qNorm)
+    && (
+      /^(?:auxilio|auxilios|auxilio estudantil|auxilios estudantis|assistencia estudantil|paae|quais auxilios|quais auxilios estudantis|como pedir auxilio|como pedir auxilio estudantil)$/.test(qNorm)
+      || /\b(?:paae|auxilio\s+(?:transporte|moradia|alimentacao|oculos|copia|impressao|aquisicoes|estudantil|permanencia)|bolsa\s+(?:estudo|pina|paae))\b/.test(qNorm)
+      || /\b(?:como|onde|quais|valor|valores|solicitar|pedir|funciona|edital|inscrever)\b.*\b(?:auxilio|auxilios|assistencia\s+estudantil)\b/.test(qNorm)
+    );
+  if (isAssistanceQuery) {
     const a = academicData?.assistance || {};
     return {
       intent: 'assistance',
@@ -211,7 +225,7 @@ function searchAcademic(query) {
   const qTokens = tokens(query);
   const qNorm = norm(query);
   if (isReligiousExemptionQuery(qNorm) || isTccSearchQuery(qNorm)) return null;
-  if (/\b(?:trancar|trancamento|segunda\s+chamada|2a\s+chamada|revisao\s+de\s+prova|atestado\s+medico|abono\s+de\s+faltas?|justificar\s+faltas?|limite\s+de\s+faltas?|reprovado\s+por\s+falta|frequencia\s+minima|nota\s+p(?:ra|ara)\s+passar|passar\s+na\s+final|quanto\s+preciso\s+tirar|media\s+final|barema|hora\s+complementar|horas\s+complementares|atividade\s+complementar|sabados?\s+letivos?)\b/.test(qNorm)) return null;
+  if (/\b(?:trancar|trancamento|jubilamento|jubilad[oa]|jubilar|integralizacao|perda\s+de\s+matricula|cancelamento\s+de\s+matricula|reintegracao|segunda\s+chamada|2a\s+chamada|revisao\s+de\s+(?:prova|exame|nota)|atestado\s+medico|atestado\b.*\b(?:final|falta|protocolo)|exercicios?\s+domiciliares?|atendimento\s+domiciliar|regime\s+domiciliar|abono\s+de\s+faltas?|justificar\s+faltas?|limite\s+de\s+faltas?|teto\s+de\s+faltas?|quantas?\s+faltas?|reprovado\s+por\s+falta|reprovacao\s+direta|frequencia\s+minima|media\s+minima|nota\s+p(?:ra|ara)\s+passar|passar\s+na\s+final|quanto\s+preciso\s+tirar|media\s+final|barema|caac|\bacc\b|hora\s+complementar|horas\s+complementares|atividade\s+complementar|sabados?\s+letivos?|provas?\s+(?:passadas?|antigas?|anteriores?)|atividades?\s+(?:passadas?|antigas?)|banco\s+de\s+provas?|ementa|ementas|ementario|plano\s+de\s+ensino|aproveitamento|reaproveitamento|conhecimentos?\s+previos?|\bacp\b|dispensa\s+de\s+(?:disciplina|materia|componente)|transferencia\s+(?:interna|externa)|portador\s+de\s+diploma|caracterizacao\s+de\s+experiencia|convalida\w*\s+(?:de\s+)?estagio|estagio\b[^?!]{0,40}\b(?:obrigatorio|nao\s+obrigatorio|clt|trabalho|emprego|autonomo|orientador|convenio|termo\s+aditivo|prorrogacao|2024)|termo\s+de\s+aceite|sumula\s+de\s+projeto|trocar\s+(?:de\s+)?orientador|coeficiente\s+de\s+(?:rendimento|aproveitamento)|\bcre\b|\bcap\b|prioridade\s+(?:de\s+|na\s+)?matricula|turma\s+lotada|choque\s+de\s+horario|minimo\s+de\s+disciplinas|co\s*requisito|quebra\s+de\s+pre|capne|napne|acessibilidade|nome\s+social|ausencia\s+docente|reposicao\s+de\s+aulas?|repor\s+aulas?|professor\s+faltou|docente\s+faltou|btech|b\s+tech|empresa\s+junior|sinistra|atletica|colegiado|representante\s+discente|\bnde\b|pesquisa\s+publica\s+sei|acompanhar\s+(?:o\s+)?(?:processo|protocolo)|consultar\s+(?:o\s+)?(?:processo|protocolo)|quantas?\s+optativas?|grupos?\s+de\s+optativas?)\b/.test(qNorm)) return null;
 
   const professors = listFrom(academicData?.professors);
   const schedules = listFrom(academicData?.scheduleEntries);
@@ -371,10 +385,10 @@ function searchCalendar(query) {
 
   // Never hijack religious-exemption, exam-grade-calc, second-call, exam-review, TCC-search, or SUAP-certificate queries
   if (isReligiousExemptionQuery(qNorm) || isTccSearchQuery(qNorm)) return null;
-  const isFaqGuidePriority = /\b(?:quanto\s+preciso\s+tirar|quanto\s+tira\s+na\s+final|nota\s+p(?:ra|ara)\s+passar|passar\s+na\s+final|nota\s+na\s+final|media\s+final|segunda\s+chamada|2a\s+chamada|revisao\s+de\s+prova|atestado\s+medico|quebra\s+de\s+pre|sem\s+pre\s*requisito|declaracao\s+de\s+matricula|atestado\s+de\s+matricula|comprovante\s+de\s+matricula|como\s+funciona|onde\s+ver|onde\s+abrir|como\s+pedir|como\s+emitir)\b/.test(qNorm);
+  const isFaqGuidePriority = /\b(?:quanto\s+preciso\s+tirar|quanto\s+tira\s+na\s+final|nota\s+p(?:ra|ara)\s+passar|passar\s+na\s+final|nota\s+na\s+final|media\s+final|media\s+minima|reprovacao\s+direta|quantas?\s+faltas?|teto\s+de\s+faltas?|segunda\s+chamada|2a\s+chamada|revisao\s+de\s+(?:prova|exame|nota)|atestado\s+medico|atestado\b.*\b(?:final|falta|protocolo)|exercicios?\s+domiciliares?|atendimento\s+domiciliar|regime\s+domiciliar|quebra\s+de\s+pre|sem\s+pre\s*requisito|co\s*requisito|declaracao\s+de\s+(?:matricula|vinculo)|atestado\s+de\s+matricula|comprovante\s+de\s+(?:matricula|vinculo)|como\s+funciona|onde\s+ver|onde\s+abrir|como\s+pedir|como\s+emitir|aproveitamento|reaproveitamento|conhecimentos?\s+previos?|\bacp\b|dispensa\s+de\s+(?:disciplina|materia|componente)|transferencia\s+(?:interna|externa)|portador\s+de\s+diploma|jubilamento|jubilad[oa]|jubilar|prazo\s+maximo\s+(?:de\s+integralizacao|para\s+(?:formar|concluir))|tempo\s+maximo|integralizacao\s+curricular|perda\s+de\s+matricula|cancelamento\s+de\s+matricula|trancamento\s+(?:total|parcial)|posso\s+trancar|quantos?\s+(?:semestres?|anos?|vezes?)\s+.*\b(?:trancar|trancamento|formar|concluir)|destrancar|provas?\s+(?:passadas?|antigas?|anteriores?)|atividades?\s+(?:passadas?|antigas?)|ementa|ementas|ementario|plano\s+de\s+ensino|caracterizacao\s+de\s+experiencia|aproveitamento\s+profissional|convalida\w*\s+(?:de\s+)?estagio|estagio\b[^?!]{0,40}\b(?:obrigatorio|nao\s+obrigatorio|clt|trabalho|emprego|autonomo|orientador|convenio|termo\s+aditivo|prorrogacao|2024)|termo\s+de\s+aceite|sumula\s+de\s+projeto|trocar\s+(?:de\s+)?orientador|banca\s+de\s+tcc|coeficiente\s+de\s+(?:rendimento|aproveitamento)|\bcre\b|\bcap\b|prioridade\s+(?:de\s+|na\s+)?matricula|turma\s+lotada|choque\s+de\s+horario|minimo\s+de\s+disciplinas|capne|napne|acessibilidade|nome\s+social|ausencia\s+docente|reposicao\s+de\s+aulas?|repor\s+aulas?|btech|b\s+tech|empresa\s+junior|sinistra|atletica|colegiado|representante\s+discente|\bnde\b|caac|\bacc\b|pesquisa\s+publica\s+sei|acompanhar\s+(?:o\s+)?(?:processo|protocolo)|consultar\s+(?:o\s+)?(?:processo|protocolo)|quantas?\s+optativas?|grupos?\s+de\s+optativas?)\b/.test(qNorm);
   if (isFaqGuidePriority && !/\bcalendario\b/.test(qNorm)) return null;
 
-  const hasExplicitCalendarKeyword = /\b(?:calendario|feriado|feriados|ferias|recesso|carnaval|semana\s+santa|sao\s+joao|sactec|novembro\s+negro|colacao|formatura|diploma|trancamento|trancar|reintegracao|conhecimentos\s+previos|provas?\s+finais|renovacao|rematricula|reajuste|acolhimento|sabados?\s+letivos?|2028)\b/.test(qNorm)
+  const hasExplicitCalendarKeyword = /\b(?:calendario|feriado|feriados|ferias|recesso|carnaval|semana\s+santa|sao\s+joao|sactec|novembro\s+negro|colacao|formatura|diploma|trancamento|trancar|reintegracao|provas?\s+finais|renovacao|rematricula|reajuste|acolhimento|sabados?\s+letivos?|2028)\b/.test(qNorm)
     || /\b(?:inicio|comeca|comecam|comeco|termino|termina|fim|volta|voltam|retorno)\b.*\b(?:semestre|aulas|ano\s+letivo)\b/.test(qNorm)
     || /\b(?:quando|datas?|prazo)\b.*\b(?:matricula|aulas|provas?\s+finais|ferias)\b/.test(qNorm)
     || /\b(?:notas?|pfc|tcc)\b.*\b(?:suap|prazo|limite|2026\s*2)\b/.test(qNorm)
@@ -427,7 +441,7 @@ function searchCalendar(query) {
     return { intent: 'calendar', cardId: 'calendar-recessos', subject: 'Recessos e eventos 2027', text: lines.join('\n'), sources: [source] };
   }
 
-  if (/\b(?:trancamento|trancar|reintegracao|conhecimentos previos)\b/.test(qNorm)) {
+  if (/\b(?:trancamento|trancar|reintegracao)\b/.test(qNorm)) {
     const lines = [
       `**Prazos de Trancamento, ACP e Reintegração — Graduação 2027 (Processo SEI ${cal.processoSei})**`,
       `- **2027.1:** Trancamento (25%) e Avaliação de Conhecimentos Prévios até **${s1.limiteTrancamento25}**; guarda religiosa até **${s1.limiteGuardaReligiosa}**.`,

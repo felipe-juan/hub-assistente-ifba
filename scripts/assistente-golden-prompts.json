@@ -1,0 +1,855 @@
+{
+  "schemaVersion": 1,
+  "description": "Single-source golden prompt verification suite for Assistente do HUB (Offline Engine + Cloudflare Worker + Live Smoke).",
+  "timezone": "America/Bahia",
+  "defaults": {
+    "mockNowBahia": "2027-03-08T19:00:00-03:00",
+    "invariants": {
+      "noDuplicateDocumentBullets": true,
+      "noUnderscoreItalics": true,
+      "noHeadingEmojis": true,
+      "noLiteralAsterisks": true
+    }
+  },
+  "constants": {
+    "officialScheduleUrl": "https://ifbaedubr-my.sharepoint.com/:x:/g/personal/rodrigobonfim_ifba_edu_br/cQrc5EAKSjEqTohwO5S8ToSiEgUD14pGiVmOs8YInZq8QwJQdQ?rtime=zEjXM4Bc30g",
+    "calendarAppUrl": "apps/calendario/",
+    "calendarImageAsset": "apps/assistente/assets/calendario-academico-2027.png",
+    "calculoGifUrl": "https://media1.tenor.com/m/BCrME2FPFTYAAAAd/d9luxe-cry.gif",
+    "protocoloFormsUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfLEx2SPGF76TRT7I31dQ8ZR3N8k038rKTqti36rOpWCVjynQ/viewform?pli=1"
+  },
+  "cases": [
+    {
+      "id": "schedule-aula-hoje-clarification",
+      "category": "schedule",
+      "mockNowBahia": "2027-03-08T19:00:00-03:00",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "aula hoje",
+          "expect": {
+            "intent": "clarification",
+            "cardId": "schedule-clarification",
+            "minOptions": 8,
+            "mustInclude": ["semestre", "disciplina", "professor"],
+            "mustNotInclude": ["178", "Ausência Docente", "ausencia-docente", "Ensalamento"],
+            "mustIncludeUrls": ["$officialScheduleUrl"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "schedule-aula-amanha-clarification",
+      "category": "schedule",
+      "mockNowBahia": "2027-03-08T19:00:00-03:00",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "aula amanhã",
+          "expect": {
+            "intent": "clarification",
+            "cardId": "schedule-clarification",
+            "minOptions": 8,
+            "mustInclude": ["semestre", "disciplina", "professor"],
+            "mustNotInclude": ["178", "Ausência Docente", "ausencia-docente", "Ensalamento"],
+            "mustIncludeUrls": ["$officialScheduleUrl"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "schedule-tem-aula-amanha-clarification",
+      "category": "schedule",
+      "mockNowBahia": "2027-03-08T19:00:00-03:00",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "tem aula amanhã?",
+          "expect": {
+            "intent": "clarification",
+            "cardId": "schedule-clarification",
+            "minOptions": 8,
+            "mustInclude": ["semestre", "disciplina", "professor"],
+            "mustNotInclude": ["178", "Ausência Docente", "ausencia-docente"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "schedule-aula-segunda-clarification",
+      "category": "schedule",
+      "mockNowBahia": "2027-03-08T19:00:00-03:00",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "aula segunda",
+          "expect": {
+            "intent": "clarification",
+            "cardId": "schedule-clarification",
+            "minOptions": 8,
+            "mustInclude": ["semestre", "disciplina", "professor"],
+            "mustNotInclude": ["178", "Ausência Docente", "ausencia-docente"],
+            "mustIncludeUrls": ["$officialScheduleUrl"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "schedule-proxima-aula-clarification",
+      "category": "schedule",
+      "mockNowBahia": "2027-03-08T19:00:00-03:00",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "próxima aula",
+          "expect": {
+            "intent": "clarification",
+            "cardId": "schedule-clarification",
+            "minOptions": 8,
+            "mustInclude": ["semestre", "disciplina"],
+            "mustNotInclude": ["178", "Ausência Docente", "ausencia-docente"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "schedule-direct-amanha-3-semestre",
+      "category": "schedule",
+      "mockNowBahia": "2027-03-08T19:00:00-03:00",
+      "liveEligible": false,
+      "turns": [
+        {
+          "user": "aula amanhã do 3º semestre",
+          "expect": {
+            "intent": "schedule",
+            "cardId": "schedule-semester",
+            "mustInclude": ["3º semestre", "terça-feira", "Sistemas Operacionais"],
+            "mustNotInclude": ["178", "Ausência Docente"],
+            "mustIncludeUrls": ["$officialScheduleUrl"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "schedule-direct-hoje-bd2",
+      "category": "schedule",
+      "mockNowBahia": "2027-03-08T19:00:00-03:00",
+      "liveEligible": false,
+      "turns": [
+        {
+          "user": "aula hoje de Banco de Dados II",
+          "expect": {
+            "intent": "schedule",
+            "cardId": "schedule-discipline",
+            "mustInclude": ["Banco de Dados II", "SISV15"],
+            "mustNotInclude": ["178", "Ausência Docente"],
+            "mustIncludeUrls": ["$officialScheduleUrl"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "schedule-direct-professor-luis-paulo-quarta",
+      "category": "schedule",
+      "mockNowBahia": "2027-03-08T19:00:00-03:00",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "aulas do professor Luís Paulo quarta",
+          "expect": {
+            "intent": "professor",
+            "cardId": "professor",
+            "mustInclude": ["Luís Paulo", "quarta-feira"],
+            "mustIncludeUrls": ["$officialScheduleUrl"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "schedule-direct-todas-aulas-terca",
+      "category": "schedule",
+      "mockNowBahia": "2027-03-08T19:00:00-03:00",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "todas as aulas de terça",
+          "expect": {
+            "intent": "schedule",
+            "cardId": "schedule-day",
+            "mustInclude": ["terça-feira", "Sistemas Operacionais"],
+            "mustIncludeUrls": ["$officialScheduleUrl"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "schedule-weekend-sunday-aula-hoje",
+      "category": "schedule",
+      "mockNowBahia": "2027-03-14T10:00:00-03:00",
+      "liveEligible": false,
+      "turns": [
+        {
+          "user": "aula hoje",
+          "expect": {
+            "intent": "clarification",
+            "cardId": "schedule-clarification",
+            "minOptions": 8,
+            "mustInclude": ["domingo", "não há aulas regulares"],
+            "mustNotInclude": ["178", "Ausência Docente"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "schedule-holiday-tiradentes-aula-hoje",
+      "category": "schedule",
+      "mockNowBahia": "2027-04-21T10:00:00-03:00",
+      "liveEligible": false,
+      "turns": [
+        {
+          "user": "aula hoje",
+          "expect": {
+            "intent": "clarification",
+            "cardId": "schedule-clarification",
+            "minOptions": 8,
+            "mustInclude": ["Tiradentes", "semestre"],
+            "mustNotInclude": ["178", "Ausência Docente"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "schedule-sabado-direct",
+      "category": "schedule",
+      "mockNowBahia": "2027-03-08T19:00:00-03:00",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "quais aulas sábado",
+          "expect": {
+            "intent": "schedule",
+            "cardId": "schedule-day",
+            "mustInclude": ["sábado", "Estruturas de Dados"],
+            "mustNotInclude": ["guarda religiosa", "IN PROEN"],
+            "mustIncludeUrls": ["$officialScheduleUrl"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "multi-turn-aula-amanha-to-3-semestre",
+      "category": "multi_turn",
+      "mockNowBahia": "2027-03-08T19:00:00-03:00",
+      "liveEligible": false,
+      "turns": [
+        {
+          "user": "aula amanhã",
+          "expect": {
+            "intent": "clarification",
+            "cardId": "schedule-clarification",
+            "mustInclude": ["terça-feira", "semestre"]
+          }
+        },
+        {
+          "user": "3º semestre",
+          "expect": {
+            "intent": "schedule",
+            "cardId": "schedule-semester",
+            "mustInclude": ["terça-feira", "3º semestre", "Sistemas Operacionais"],
+            "mustIncludeUrls": ["$officialScheduleUrl"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "multi-turn-aula-amanha-to-bd2",
+      "category": "multi_turn",
+      "mockNowBahia": "2027-03-08T19:00:00-03:00",
+      "liveEligible": false,
+      "turns": [
+        {
+          "user": "aula amanhã",
+          "expect": {
+            "intent": "clarification",
+            "cardId": "schedule-clarification"
+          }
+        },
+        {
+          "user": "Banco de Dados II",
+          "expect": {
+            "intent": "schedule",
+            "cardId": "schedule-discipline",
+            "mustInclude": ["Banco de Dados II", "SISV15"],
+            "mustIncludeUrls": ["$officialScheduleUrl"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "multi-turn-aula-amanha-to-luis-paulo",
+      "category": "multi_turn",
+      "mockNowBahia": "2027-03-08T19:00:00-03:00",
+      "liveEligible": false,
+      "turns": [
+        {
+          "user": "aula amanhã",
+          "expect": {
+            "intent": "clarification",
+            "cardId": "schedule-clarification"
+          }
+        },
+        {
+          "user": "Luís Paulo",
+          "expect": {
+            "intent": "professor",
+            "cardId": "professor",
+            "mustInclude": ["Luís Paulo", "@ifba.edu.br"],
+            "mustIncludeUrls": ["$officialScheduleUrl"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "multi-turn-aula-amanha-pivot-calendario",
+      "category": "multi_turn",
+      "mockNowBahia": "2027-03-08T19:00:00-03:00",
+      "liveEligible": false,
+      "turns": [
+        {
+          "user": "aula amanhã",
+          "expect": {
+            "intent": "clarification",
+            "cardId": "schedule-clarification"
+          }
+        },
+        {
+          "user": "calendário 2027",
+          "expect": {
+            "intent": "calendar",
+            "cardId": "calendar-geral",
+            "mustInclude": ["01/03/2027", "09/08/2027"],
+            "mustIncludeUrls": ["$calendarAppUrl"],
+            "mustIncludeMedia": [{ "kind": "image", "urlIncludes": "$calendarImageAsset", "localFile": "$calendarImageAsset" }],
+            "mediaFirst": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "multi-turn-email-professor-to-allan",
+      "category": "multi_turn",
+      "mockNowBahia": "2027-03-08T19:00:00-03:00",
+      "liveEligible": false,
+      "turns": [
+        {
+          "user": "email do professor",
+          "expect": {
+            "intent": "clarification",
+            "cardId": "contact-clarification",
+            "mustInclude": ["professor", "setor"]
+          }
+        },
+        {
+          "user": "Allan",
+          "expect": {
+            "intent": "professor",
+            "cardId": "professor",
+            "mustInclude": ["Allan de Sousa Soares", "allansoares@ifba.edu.br"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "multi-turn-prereq-to-bd2",
+      "category": "multi_turn",
+      "mockNowBahia": "2027-03-08T19:00:00-03:00",
+      "liveEligible": false,
+      "turns": [
+        {
+          "user": "qual o pré-requisito?",
+          "expect": {
+            "intent": "clarification",
+            "cardId": "prereq-clarification",
+            "mustInclude": ["disciplina", "PPC 2024"]
+          }
+        },
+        {
+          "user": "Banco de Dados II",
+          "expect": {
+            "intent": "faq",
+            "cardId": "prereq-discipline",
+            "mustInclude": ["Banco de Dados I", "Linguagem de Programação II", "Fluxogramas"],
+            "mustIncludeUrls": ["apps/fluxogramas/"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "calendar-visual-first-bare",
+      "category": "calendar",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "calendario",
+          "expect": {
+            "intent": "calendar",
+            "cardId": "calendar-geral",
+            "mustInclude": ["2027.1", "01/03/2027", "2027.2", "09/08/2027"],
+            "mustNotInclude": ["📅"],
+            "mustIncludeUrls": ["$calendarAppUrl"],
+            "mustIncludeMedia": [{ "kind": "image", "urlIncludes": "$calendarImageAsset", "localFile": "$calendarImageAsset", "primaryActionUrl": "$calendarAppUrl" }],
+            "mediaFirst": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "calendar-visual-first-academico",
+      "category": "calendar",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "calendário acadêmico",
+          "expect": {
+            "intent": "calendar",
+            "cardId": "calendar-geral",
+            "mustInclude": ["01/03/2027", "14/07/2027", "09/08/2027", "15/12/2027"],
+            "mustNotInclude": ["📅"],
+            "mustIncludeUrls": ["$calendarAppUrl"],
+            "mustIncludeMedia": [{ "kind": "image", "urlIncludes": "$calendarImageAsset", "localFile": "$calendarImageAsset", "primaryActionUrl": "$calendarAppUrl" }],
+            "mediaFirst": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "calendar-visual-first-2027",
+      "category": "calendar",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "calendário 2027",
+          "expect": {
+            "intent": "calendar",
+            "cardId": "calendar-geral",
+            "mustInclude": ["2027.1", "2027.2", "01/03/2027"],
+            "mustNotInclude": ["📅"],
+            "mustIncludeUrls": ["$calendarAppUrl"],
+            "mustIncludeMedia": [{ "kind": "image", "urlIncludes": "$calendarImageAsset", "localFile": "$calendarImageAsset", "primaryActionUrl": "$calendarAppUrl" }],
+            "mediaFirst": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "embed-calculo-humor-gif",
+      "category": "embeds",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "como passar em calculo",
+          "expect": {
+            "intent": "humor",
+            "cardId": "calculo-humor",
+            "mustInclude": ["Depende da sua religião", "santos", "ateu"],
+            "mustNotInclude": ["MATV01", "MATV15"],
+            "mustIncludeMedia": [{ "kind": "gif", "urlIncludes": "d9luxe-cry.gif" }]
+          }
+        }
+      ]
+    },
+    {
+      "id": "curriculum-quebra-prerequisito",
+      "category": "curriculum",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "quebra de pré-requisito",
+          "expect": {
+            "intent": "faq",
+            "cardId": "matricula-reajuste",
+            "mustInclude": ["Colegiado", "CONSEPE Res. 23/2019", "Art. 77", "csi.vdc@ifba.edu.br"],
+            "mustNotInclude": ["Eleicao Representantes", "Guarda Religiosa"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "curriculum-como-pedir-quebra-prerequisito",
+      "category": "curriculum",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "como pedir quebra de pré-requisito",
+          "expect": {
+            "intent": "faq",
+            "cardId": "matricula-reajuste",
+            "mustInclude": ["Colegiado", "Protocolo", "Fluxograma"],
+            "mustIncludeUrls": ["documents/05_normas_ifba/ifba_consepe_resolucao-023-2019_normas-academicas-ensino-superior.pdf"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "curriculum-prerequisito-bd2",
+      "category": "curriculum",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "pré-requisito de Banco de Dados II",
+          "expect": {
+            "intent": "faq",
+            "cardId": "prereq-discipline",
+            "mustInclude": ["Banco de Dados II", "Banco de Dados I", "Linguagem de Programação II", "PPC 2024"],
+            "mustIncludeUrls": ["apps/fluxogramas/"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "curriculum-prerequisito-underspecified",
+      "category": "curriculum",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "qual o pré-requisito?",
+          "expect": {
+            "intent": "clarification",
+            "cardId": "prereq-clarification",
+            "mustInclude": ["disciplina", "PPC 2024", "PPC 2017", "Fluxogramas"],
+            "mustIncludeUrls": ["apps/fluxogramas/"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "grades-quanto-preciso-na-final",
+      "category": "grades",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "quanto preciso na final?",
+          "expect": {
+            "intent": "faq",
+            "cardId": "notas-prova-final-frequencia",
+            "mustInclude": ["MF = (2 × MP + PF) / 3", "MP ≥ 7,0", "Média e Prova Final"],
+            "mustIncludeUrls": ["#media-final"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "grades-limite-de-faltas",
+      "category": "grades",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "limite de faltas",
+          "expect": {
+            "intent": "faq",
+            "cardId": "notas-prova-final-frequencia",
+            "mustInclude": ["75%", "25%", "18 aulas"],
+            "mustNotInclude": ["178", "Ausência Docente", "ausencia-docente"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "grades-quantas-faltas-posso-ter",
+      "category": "grades",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "quantas faltas posso ter",
+          "expect": {
+            "intent": "faq",
+            "cardId": "notas-prova-final-frequencia",
+            "mustInclude": ["75%", "25%"],
+            "mustNotInclude": ["178", "Ausência Docente", "ausencia-docente"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "grades-ausencia-docente-legitimate",
+      "category": "grades",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "ausência docente",
+          "expect": {
+            "intent": "faq",
+            "cardId": "ausencia-docente-reposicao",
+            "mustInclude": ["CONSUP Res. 178/2025", "15 dias", "48 horas", "anuência da Coordenação"],
+            "mustIncludeUrls": ["documents/05_normas_ifba/ifba_consup_resolucao-178-2025_alteracao-norma-ausencia-docente-reposicao-aulas.pdf"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "grades-professor-faltou-reposicao",
+      "category": "grades",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "professor faltou reposição",
+          "expect": {
+            "intent": "faq",
+            "cardId": "ausencia-docente-reposicao",
+            "mustInclude": ["CONSUP Res. 178/2025", "anuência da Coordenação"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "protocolos-bare-separation-notice",
+      "category": "protocolos",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "protocolo",
+          "expect": {
+            "intent": "faq",
+            "cardId": "protocolo-setores",
+            "mustInclude": ["Formulário oficial", "não envia nem sincroniza", "Protocolos e Requerimentos"],
+            "mustIncludeUrls": ["$protocoloFormsUrl"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "protocolos-como-abrir-protocolo",
+      "category": "protocolos",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "como abrir protocolo",
+          "expect": {
+            "intent": "faq",
+            "cardId": "protocolo-setores",
+            "mustInclude": ["Formulário oficial", "não envia nem sincroniza", "SEI"],
+            "mustIncludeUrls": ["$protocoloFormsUrl"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "protocolos-acp-aproveitamento",
+      "category": "protocolos",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "ACP aproveitamento de disciplina",
+          "expect": {
+            "intent": "faq",
+            "cardId": "aproveitamento-conhecimentos-previos",
+            "mustInclude": ["CONCAM Res. 004/2025", "10 componentes", "75%"],
+            "mustNotInclude": ["110 horas", "CAAC"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "protocolos-acc-barema-2024-vs-2017",
+      "category": "protocolos",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "barema ACC horas complementares",
+          "expect": {
+            "intent": "faq",
+            "cardId": "barema-atividades-complementares",
+            "mustInclude": ["110 horas", "200 horas", "caac.bsi.vdc@ifba.edu.br", "60%"],
+            "mustNotInclude": ["CONCAM Res. 004/2025", "10 componentes"],
+            "mustIncludeUrls": ["apps/barema/"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "contacts-whatsapp-cores",
+      "category": "contacts",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "whatsapp da CORES",
+          "expect": {
+            "intent": "faq",
+            "cardId": "protocolo-setores",
+            "mustInclude": ["CORES", "Secretaria"],
+            "mustIncludeUrls": ["https://wa.me/5577999299331"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "contacts-email-coordenacao",
+      "category": "contacts",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "email da coordenação",
+          "expect": {
+            "intent": "faq",
+            "cardId": "protocolo-setores",
+            "mustInclude": ["Leonardo Barreto Campos", "csi.vdc@ifba.edu.br", "1261"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "contacts-linktree-dasi",
+      "category": "contacts",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "linktree DASI",
+          "expect": {
+            "intent": "faq",
+            "cardId": "protocolo-setores",
+            "mustInclude": ["DASI", "@dasi.ifba", "linktr.ee/dasi.ifba"],
+            "mustIncludeUrls": ["https://linktr.ee/dasi.ifba"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "contacts-notion-bsi",
+      "category": "contacts",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "notion",
+          "expect": {
+            "intent": "faq",
+            "cardId": "notion-repositorio-bsi",
+            "mustInclude": ["Repositório BSI 2.0", "Notion"],
+            "mustIncludeUrls": ["https://app.notion.com/p/felipejuan/Reposit-rio-BSI-2-0-2d71fedecab280bfb1d6e2a466724fb4"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "collisions-slang-q-aula-tem-amanha",
+      "category": "collisions",
+      "mockNowBahia": "2027-03-08T19:00:00-03:00",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "q aula tem amanha",
+          "expect": {
+            "intent": "clarification",
+            "cardId": "schedule-clarification",
+            "minOptions": 8,
+            "mustNotInclude": ["178", "Ausência Docente"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "collisions-slang-tem-aula-hj",
+      "category": "collisions",
+      "mockNowBahia": "2027-03-08T19:00:00-03:00",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "tem aula hj",
+          "expect": {
+            "intent": "clarification",
+            "cardId": "schedule-clarification",
+            "minOptions": 8,
+            "mustNotInclude": ["178", "Ausência Docente"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "collisions-slang-zap-cores",
+      "category": "collisions",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "zap da cores",
+          "expect": {
+            "intent": "faq",
+            "cardId": "protocolo-setores",
+            "mustInclude": ["CORES"],
+            "mustIncludeUrls": ["https://wa.me/5577999299331"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "collisions-slang-quebra-pre-req",
+      "category": "collisions",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "quebra pre req",
+          "expect": {
+            "intent": "faq",
+            "cardId": "matricula-reajuste",
+            "mustInclude": ["Colegiado", "csi.vdc@ifba.edu.br"],
+            "mustNotInclude": ["Guarda Religiosa", "Eleicao"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "collisions-short-token-so-no-hijack",
+      "category": "collisions",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "so quero ver o calendario",
+          "expect": {
+            "intent": "calendar",
+            "cardId": "calendar-geral",
+            "mustInclude": ["01/03/2027"],
+            "mustNotInclude": ["Sistemas Operacionais", "SISV07"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "collisions-short-token-si-no-hijack",
+      "category": "collisions",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "curso de si",
+          "expect": {
+            "intent": "greeting",
+            "cardId": "help-overview",
+            "mustInclude": ["BSI", "Horários"],
+            "mustNotInclude": ["Segurança da Informação", "TEC37"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "collisions-estagio-disambiguation-and-groups",
+      "category": "collisions",
+      "liveEligible": true,
+      "turns": [
+        {
+          "user": "estágio",
+          "expect": {
+            "intent": "disambiguation",
+            "cardId": "estagio-disambiguation",
+            "minOptions": 2,
+            "mustInclude": ["Regras, documentos e vagas", "SISV80"]
+          }
+        },
+        {
+          "user": "quero estágio",
+          "expect": {
+            "intent": "faq",
+            "cardId": "estagio-caens",
+            "mustInclude": ["chat.whatsapp.com/IvQ2I6TAmdtLBzPnKUL6Jh", "IEL Bahia", "CAENS", "60%"]
+          }
+        }
+      ]
+    }
+  ]
+}

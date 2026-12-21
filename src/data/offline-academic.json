@@ -3466,6 +3466,7 @@
     ],
     "Interface Homem-Máquina": [
       "IHM",
+      "IHC",
       "Interface Homem Máquina",
       "Interface Homem Maquina",
       "SISV19",
@@ -3858,7 +3859,7 @@
   },
   "assistance": {
     "title": "PAAE — Guia de Auxílios e Bolsas",
-    "text": "💰 **PAAE — Auxílios e Bolsas (IFBA Vitória da Conquista)**\n\nO Programa de Assistência e Apoio ao Estudante atende estudantes regularmente matriculados em situação de vulnerabilidade socioeconômica. A seleção considera renda, composição familiar, moradia, saúde, participação em programas sociais e histórico acadêmico.\n\n**Modalidades e valores de referência (edital 2025)**\n- **Bolsa Estudo:** R$ 759,00/mês\n- **Auxílio Transporte:** R$ 240,00/mês (Vitória da Conquista) ou R$ 300,00/mês (outros municípios, distritos ou zona rural)\n- **Auxílio Moradia:** R$ 450,00/mês\n- **Auxílio Cópia e Impressão:** R$ 80,00/mês\n- **Auxílio Alimentação:** uma refeição diária no refeitório (não é pagamento em dinheiro)\n- **Auxílio para Aquisições / Almoxarifado Social:** materiais escolares, fardamento e necessidades acadêmicas, com valor definido após análise\n- **Auxílio para Óculos:** custeio de óculos de grau ou lentes (em 2025, sem valor fixo; exigiu relatório oftalmológico, receita válida e três orçamentos, sujeito ao orçamento disponível)\n- **Bolsa PINA:** vinculada a Projeto de Incentivo à Aprendizagem, conforme seleção e edital específicos\n\n⚠️ **Atenção:** os valores acima são referências de 2025 e podem mudar. A concessão depende da avaliação social, das vagas e do orçamento; o resultado individual sai no SUAP.\n\n**Como solicitar**\n1. Acompanhe a publicação do edital do PAAE\n2. Faça ou atualize a caracterização socioeconômica no SUAP\n3. Inscreva-se no edital e envie toda a documentação exigida\n4. Acompanhe homologação, resultado preliminar, recursos e resultado final pelo SUAP\n\n**Contato do Serviço Social**\n- E-mail: servicosocial.ifba@gmail.com\n- WhatsApp: (71) 3190-9279 (apenas mensagens)\n- Instagram: `@servicosocial.ifba.vdc`\n- Página oficial: https://portal.ifba.edu.br/conquista/ensino/servico-social-1\n- Inscrição e resultados: https://suap.ifba.edu.br/",
+    "text": "**PAAE — Auxílios e Bolsas (IFBA Vitória da Conquista)**\n\nO Programa de Assistência e Apoio ao Estudante atende estudantes regularmente matriculados em situação de vulnerabilidade socioeconômica. A seleção considera renda, composição familiar, moradia, saúde, participação em programas sociais e histórico acadêmico.\n\n**Modalidades e valores de referência (edital 2025)**\n- **Bolsa Estudo:** R$ 759,00/mês\n- **Auxílio Transporte:** R$ 240,00/mês (Vitória da Conquista) ou R$ 300,00/mês (outros municípios, distritos ou zona rural)\n- **Auxílio Moradia:** R$ 450,00/mês\n- **Auxílio Cópia e Impressão:** R$ 80,00/mês\n- **Auxílio Alimentação:** uma refeição diária no refeitório (não é pagamento em dinheiro)\n- **Auxílio para Aquisições / Almoxarifado Social:** materiais escolares, fardamento e necessidades acadêmicas, com valor definido após análise\n- **Auxílio para Óculos:** custeio de óculos de grau ou lentes (em 2025, sem valor fixo; exigiu relatório oftalmológico, receita válida e três orçamentos, sujeito ao orçamento disponível)\n- **Bolsa PINA:** vinculada a Projeto de Incentivo à Aprendizagem, conforme seleção e edital específicos\n\n⚠️ **Atenção:** os valores acima são referências de 2025 e podem mudar. A concessão depende da avaliação social, das vagas e do orçamento; o resultado individual sai no SUAP.\n\n**Como solicitar**\n1. Acompanhe a publicação do edital do PAAE\n2. Faça ou atualize a caracterização socioeconômica no SUAP\n3. Inscreva-se no edital e envie toda a documentação exigida\n4. Acompanhe homologação, resultado preliminar, recursos e resultado final pelo SUAP\n\n**Contato do Serviço Social**\n- E-mail: servicosocial.ifba@gmail.com\n- WhatsApp: (71) 3190-9279 (apenas mensagens)\n- Instagram: `@servicosocial.ifba.vdc`\n- Página oficial: https://portal.ifba.edu.br/conquista/ensino/servico-social-1\n- Inscrição e resultados: https://suap.ifba.edu.br/",
     "sourceUrl": "https://portal.ifba.edu.br/conquista/ensino/servico-social-1",
     "sourceTitle": "Serviço Social do IFBA Vitória da Conquista",
     "verifiedAt": "2026-08-04",
@@ -3992,7 +3993,7 @@
       "exclude": [
         "\\b(?:como\\s+passar|dicas?\\s+para\\s+passar)\\b.*\\b(?:calculo|calc)\\b"
       ],
-      "text": "🕊️ **Guarda Religiosa e Prestação Alternativa — IFBA**\nIN PROEN nº 003/2025 — Lei nº 13.796/2019\n\n**Como funciona**\n- Mediante prévio e motivado requerimento, o estudante pode se ausentar de aula ou avaliação em dia de guarda religiosa\n- O docente define uma **prestação alternativa** conforme o plano de aula\n\n**Prazos no Calendário 2027 (Graduação)**\n- **2027.1:** até **08/03/2027**\n- **2027.2:** até **16/08/2027**\n\n**Como solicitar**\n- Formalize o pedido pelo **Protocolo** do campus, anexando a justificativa dentro do prazo do semestre",
+      "text": "**Guarda Religiosa e Prestação Alternativa — IFBA**\nIN PROEN nº 003/2025 — Lei nº 13.796/2019\n\n**Como funciona**\n- Mediante prévio e motivado requerimento, o estudante pode se ausentar de aula ou avaliação em dia de guarda religiosa\n- O docente define uma **prestação alternativa** conforme o plano de aula\n\n**Prazos no Calendário 2027 (Graduação)**\n- **2027.1:** até **08/03/2027**\n- **2027.2:** até **16/08/2027**\n\n**Como solicitar**\n- Formalize o pedido pelo **Protocolo** do campus, anexando a justificativa dentro do prazo do semestre",
       "actions": [
         {
           "label": "Abrir Protocolo",
@@ -4039,7 +4040,7 @@
       "exclude": [
         "\\b(?:guarda\\s+religiosa|crenca|religiao|adventista|sabatista)\\b"
       ],
-      "text": "📋 **Segunda Chamada, Revisão, Atestado e Exercício Domiciliar**\nNormas Acadêmicas — CONSEPE Res. 23/2019\n\n**Segunda chamada (Art. 114)**\n- Vale para qualquer atividade avaliativa mediante requerimento via **Protocolo** em até **2 dias úteis** após o término do afastamento\n- Exige comprovação documental (saúde, serviço militar, voto, convocação judicial/eleitoral etc.)\n- A Coordenação emite parecer e comunica o docente\n- Faltas por participação em reuniões do Colegiado também garantem justificativa e segunda chamada (Art. 8º)\n\n**Revisão de exame final (Art. 122)**\n- Prazo: até **48 horas** após a publicação do resultado, via Protocolo/CORES dirigido à Coordenação\n- 1ª instância: reavaliação pelo docente; persistindo divergência, recurso em 2ª instância para banca de **3 docentes** nomeada pelo Colegiado\n\n**Atestado e Atendimento Domiciliar (Art. 105–110)**\n- Atestados isolados fundamentam segunda chamada, mas **não eliminam** a exigência mínima de **75% de frequência**\n- Para afastamentos **superiores a 15 dias** (doença infectocontagiosa, tratamento de saúde, cuidado de familiar de 1º grau com parecer do Serviço Social ou licença-gestante de até 6 meses), é possível requerer **Atendimento Domiciliar** via Protocolo\n- Duração: até **60 dias** (prorrogável por igual período), com frequência computada; não se aplica a estágios nem a atividades práticas que exijam presença física",
+      "text": "**Segunda Chamada, Revisão, Atestado e Exercício Domiciliar**\nNormas Acadêmicas — CONSEPE Res. 23/2019\n\n**Segunda chamada (Art. 114)**\n- Vale para qualquer atividade avaliativa mediante requerimento via **Protocolo** em até **2 dias úteis** após o término do afastamento\n- Exige comprovação documental (saúde, serviço militar, voto, convocação judicial/eleitoral etc.)\n- A Coordenação emite parecer e comunica o docente\n- Faltas por participação em reuniões do Colegiado também garantem justificativa e segunda chamada (Art. 8º)\n\n**Revisão de exame final (Art. 122)**\n- Prazo: até **48 horas** após a publicação do resultado, via Protocolo/CORES dirigido à Coordenação\n- 1ª instância: reavaliação pelo docente; persistindo divergência, recurso em 2ª instância para banca de **3 docentes** nomeada pelo Colegiado\n\n**Atestado e Atendimento Domiciliar (Art. 105–110)**\n- Atestados isolados fundamentam segunda chamada, mas **não eliminam** a exigência mínima de **75% de frequência**\n- Para afastamentos **superiores a 15 dias** (doença infectocontagiosa, tratamento de saúde, cuidado de familiar de 1º grau com parecer do Serviço Social ou licença-gestante de até 6 meses), é possível requerer **Atendimento Domiciliar** via Protocolo\n- Duração: até **60 dias** (prorrogável por igual período), com frequência computada; não se aplica a estágios nem a atividades práticas que exijam presença física",
       "actions": [
         {
           "label": "Abrir Protocolo",
@@ -4068,7 +4069,7 @@
       "exclude": [
         "\\b(?:regras?|regulamento|etapas?|prazo|prazos|notas?|horario|horarios|sala|sup42|sisv34|sisv35)\\b"
       ],
-      "text": "🔎 **Buscar TCCs Publicados do BSI — RI-IFBA**\n\nPesquise monografias e TCCs já defendidos em **Sistemas de Informação (IFBA Vitória da Conquista)** diretamente no app **TCCs BSI — RI-IFBA** do HUB:\n- Filtre por tema, autor, orientador ou ano\n- Acesse o registro oficial no Repositório Institucional e o PDF completo",
+      "text": "**Buscar TCCs Publicados do BSI — RI-IFBA**\n\nPesquise monografias e TCCs já defendidos em **Sistemas de Informação (IFBA Vitória da Conquista)** diretamente no app **TCCs BSI — RI-IFBA** do HUB:\n- Filtre por tema, autor, orientador ou ano\n- Acesse o registro oficial no Repositório Institucional e o PDF completo",
       "actions": [
         {
           "label": "Abrir busca de TCCs BSI",
@@ -4104,7 +4105,7 @@
       "exclude": [
         "\\b(?:optativa\\s+alem|atividades?\\s+complementares?|horas?\\s+complementares?|barema|caracterizacao\\s+de\\s+experiencia|aproveitamento\\s+profissional|convalidar\\s+estagio|coeficiente\\s+de\\s+aproveitamento)\\b"
       ],
-      "text": "⚡ **Aproveitamento de Estudos, Conhecimentos Prévios (ACP) e Transferência**\n\n**Avaliação de Conhecimentos Prévios — ACP (CONCAM Res. 004/2025)**\n- Permite dispensar disciplinas por experiência profissional ou formação anterior mediante comprovação documental (contrato na área, disciplina cursada em nível técnico/superior/pós etc.)\n- Avaliação de até **4 horas** por banca, com parecer em até **15 dias úteis**\n- Limites: até **10 componentes** no curso, sendo **1 pedido por semestre**\n- Prazos 2027 (até 25% do semestre): **31/03/2027** (2027.1) e **08/09/2027** (2027.2)\n- **Restrições:** não se aplica a Estágio, TCC/PFC nem ACEX; confira na lista oficial homologada pelo Colegiado quais disciplinas estão **aptas** e **inaptas** no BSI (na matriz 2024, por exemplo, BD I/II, ED, IA, PDS, Sistemas Distribuídos e Direito Cibernético são inaptas)\n- Acompanhamento: peça o número do processo ao Setor de Protocolo e consulte na **Pesquisa Pública do SEI**\n\n**Aproveitamento de Estudos de outra IES ou curso (CONSEPE Res. 23/2019, Art. 123–126)**\n- Pode ser solicitado em qualquer época via **Protocolo/CORES**\n- Documentos: **histórico autenticado** e programas/ementas assinados (programas dispensados se cursada no próprio IFBA)\n- Exige compatibilidade mínima de **75% da carga horária e do conteúdo**; a dispensa só vale após deferimento\n\n**Transferência e Portador de Diploma (Art. 39–47)**\n- Ingresso por edital específico, conforme disponibilidade de vagas\n- Transferência exige curso similar e mínimo de **3 semestres** ou **35% da carga horária** cursados com aprovação",
+      "text": "**Aproveitamento de Estudos, Conhecimentos Prévios (ACP) e Transferência**\n\n**Avaliação de Conhecimentos Prévios — ACP (CONCAM Res. 004/2025)**\n- Permite dispensar disciplinas por experiência profissional ou formação anterior mediante comprovação documental (contrato na área, disciplina cursada em nível técnico/superior/pós etc.)\n- Avaliação de até **4 horas** por banca, com parecer em até **15 dias úteis**\n- Limites: até **10 componentes** no curso, sendo **1 pedido por semestre**\n- Prazos 2027 (até 25% do semestre): **31/03/2027** (2027.1) e **08/09/2027** (2027.2)\n- **Restrições:** não se aplica a Estágio, TCC/PFC nem ACEX; confira na lista oficial homologada pelo Colegiado quais disciplinas estão **aptas** e **inaptas** no BSI (na matriz 2024, por exemplo, BD I/II, ED, IA, PDS, Sistemas Distribuídos e Direito Cibernético são inaptas)\n- Acompanhamento: peça o número do processo ao Setor de Protocolo e consulte na **Pesquisa Pública do SEI**\n\n**Aproveitamento de Estudos de outra IES ou curso (CONSEPE Res. 23/2019, Art. 123–126)**\n- Pode ser solicitado em qualquer época via **Protocolo/CORES**\n- Documentos: **histórico autenticado** e programas/ementas assinados (programas dispensados se cursada no próprio IFBA)\n- Exige compatibilidade mínima de **75% da carga horária e do conteúdo**; a dispensa só vale após deferimento\n\n**Transferência e Portador de Diploma (Art. 39–47)**\n- Ingresso por edital específico, conforme disponibilidade de vagas\n- Transferência exige curso similar e mínimo de **3 semestres** ou **35% da carga horária** cursados com aprovação",
       "actions": [
         {
           "label": "Lista de disciplinas aptas ACP (PDF)",
@@ -4146,7 +4147,7 @@
         "\\b(?:doacao\\s+de\\s+sangue|alura|udemy|dio|curso\\s+online|optativa\\s+extra)\\b.*\\b(?:horas?\\s+complementares?|atividades?\\s+complementares?|barema|conta\\s+como\\s+hora)\\b"
       ],
       "exclude": [],
-      "text": "🎓 **Barema e Atividades Complementares — BSI**\nRegulamentos 2024\n\n**Carga horária obrigatória**\n- **PPC 2024:** **110 horas**, distribuídas em no mínimo **3 das 7 categorias** (atividades das disciplinas de **ACEX I–IV não contam**, Art. 11 §2º)\n- **Matrizes 2010–2017:** **200 horas**, também em no mínimo **3 das 7 categorias**\n\n**Como e quando solicitar validação**\n- Pré-requisito: ter concluído com aprovação ao menos **60% da carga horária total do curso** (Art. 3º §2º)\n- Envio: encaminhe a **planilha do Barema preenchida** e os comprovantes para a **CAAC** em caac.bsi.vdc@ifba.edu.br (mesmo canal para dúvidas; prazo de recurso de **15 dias letivos**, Art. 18–19)\n- Certificados do campus (Week-IT, SACTEC, GruPy-VCA e minicursos): emita em http://certificados.conquista.ifba.edu.br/\n\n**Exemplos que pontuam (PPC 2024)**\n- Estágio não obrigatório, monitoria e pesquisa\n- Cursos de capacitação (inclusive Alura, DIO e Udemy — até 30h)\n- Atuação em BTECH Jr., DASI, Colegiado e Atlética\n- Doação de sangue e optativas extras (comprovadas no histórico do SUAP)\n\nUse o simulador **Barema** no HUB para conferir tetos e documentos exigidos em cada item.",
+      "text": "**Barema e Atividades Complementares — BSI**\nRegulamentos 2024\n\n**Carga horária obrigatória**\n- **PPC 2024:** **110 horas**, distribuídas em no mínimo **3 das 7 categorias** (atividades das disciplinas de **ACEX I–IV não contam**, Art. 11 §2º)\n- **Matrizes 2010–2017:** **200 horas**, também em no mínimo **3 das 7 categorias**\n\n**Como e quando solicitar validação**\n- Pré-requisito: ter concluído com aprovação ao menos **60% da carga horária total do curso** (Art. 3º §2º)\n- Envio: encaminhe a **planilha do Barema preenchida** e os comprovantes para a **CAAC** em caac.bsi.vdc@ifba.edu.br (mesmo canal para dúvidas; prazo de recurso de **15 dias letivos**, Art. 18–19)\n- Certificados do campus (Week-IT, SACTEC, GruPy-VCA e minicursos): emita em http://certificados.conquista.ifba.edu.br/\n\n**Exemplos que pontuam (PPC 2024)**\n- Estágio não obrigatório, monitoria e pesquisa\n- Cursos de capacitação (inclusive Alura, DIO e Udemy — até 30h)\n- Atuação em BTECH Jr., DASI, Colegiado e Atlética\n- Doação de sangue e optativas extras (comprovadas no histórico do SUAP)\n\nUse o simulador **Barema** no HUB para conferir tetos e documentos exigidos em cada item.",
       "actions": [
         {
           "label": "Abrir Barema (Simulador)",
@@ -4198,7 +4199,7 @@
       "exclude": [
         "\\b(?:quando|datas?|calendario)\\b.*\\b(?:trancamento|trancar|reintegracao)\\b"
       ],
-      "text": "⏸️ **Trancamento, Integralização (Jubilamento) e Reintegração**\nCONSEPE Res. 23/2019 e PPC 2024\n\n**Trancamento de matrícula (Art. 81–88)**\n- Prazo regular (até 25% do semestre, via **Protocolo/CORES**): **31/03/2027** em 2027.1 e **08/09/2027** em 2027.2\n- **Restrição:** não é permitido no **1º semestre** letivo, nem no 1º semestre após transferência ou reintegração\n- **Trancamento total:** até **2 semestres** (consecutivos ou alternados); **não entra** na contagem do prazo máximo de integralização (Art. 83 e 85)\n- **Trancamento parcial:** até **2 vezes** por disciplina, mantendo inscrição em no mínimo **3 disciplinas** no semestre (Art. 85)\n- **Em qualquer época (Art. 88):** permitido por motivo de saúde (com atestado), cuidado de familiar de 1º grau, serviço militar, gravidez ou licença-maternidade\n\n**Prazo máximo / Jubilamento (Art. 15 e 78 + PPC 2024)**\n- Prazo mínimo do BSI: **8 semestres**\n- Prazo máximo de integralização: **16 semestres** (dobro da matriz)\n- Perde o direito à matrícula quem ultrapassar o prazo máximo, reprovar por faltas em todas as disciplinas no 1º semestre ou deixar de renovar matrícula por 1 semestre\n\n**Reintegração (Art. 89–90)**\n- Solicitação via **Protocolo/CORES** para deliberação do Colegiado\n- Prazos 2027: até **18/06/2027** (para 2027.2) e **26/11/2027** (para 2028.1)\n- Se deferida, segue plano de trabalho definido pelo Colegiado e preserva a trajetória anterior",
+      "text": "**Trancamento, Integralização (Jubilamento) e Reintegração**\nCONSEPE Res. 23/2019 e PPC 2024\n\n**Trancamento de matrícula (Art. 81–88)**\n- Prazo regular (até 25% do semestre, via **Protocolo/CORES**): **31/03/2027** em 2027.1 e **08/09/2027** em 2027.2\n- **Restrição:** não é permitido no **1º semestre** letivo, nem no 1º semestre após transferência ou reintegração\n- **Trancamento total:** até **2 semestres** (consecutivos ou alternados); **não entra** na contagem do prazo máximo de integralização (Art. 83 e 85)\n- **Trancamento parcial:** até **2 vezes** por disciplina, mantendo inscrição em no mínimo **3 disciplinas** no semestre (Art. 85)\n- **Em qualquer época (Art. 88):** permitido por motivo de saúde (com atestado), cuidado de familiar de 1º grau, serviço militar, gravidez ou licença-maternidade\n\n**Prazo máximo / Jubilamento (Art. 15 e 78 + PPC 2024)**\n- Prazo mínimo do BSI: **8 semestres**\n- Prazo máximo de integralização: **16 semestres** (dobro da matriz)\n- Perde o direito à matrícula quem ultrapassar o prazo máximo, reprovar por faltas em todas as disciplinas no 1º semestre ou deixar de renovar matrícula por 1 semestre\n\n**Reintegração (Art. 89–90)**\n- Solicitação via **Protocolo/CORES** para deliberação do Colegiado\n- Prazos 2027: até **18/06/2027** (para 2027.2) e **26/11/2027** (para 2028.1)\n- Se deferida, segue plano de trabalho definido pelo Colegiado e preserva a trajetória anterior",
       "actions": [
         {
           "label": "Abrir Protocolo",
@@ -4237,7 +4238,7 @@
       "exclude": [
         "\\b(?:prova\\s+final|provas\\s+finais|segunda\\s+chamada|2a\\s+chamada|revisao\\s+de\\s+prova|conhecimentos?\\s+previos?|aproveitamento\\s+de\\s+estudos?)\\b"
       ],
-      "text": "📂 **Provas Passadas, Atividades e Ementas — BSI**\n\n**Pastas de provas e atividades passadas (Google Drive)**\n- **Repositório Geral do BSI (todos os semestres — veteranos):** https://drive.google.com/drive/folders/1WC7rQ6et4OiSq_4eZ9rLbKqGNeUm37dA\n  - Atenção: algumas disciplinas mais antigas podem ter mudado de professor ou matriz\n- **Avaliações Turma 2025.2 (PPC 2024 — em andamento):** https://drive.google.com/drive/folders/1d7RuJsK8dhAFFu1z45nC6nYTscY8aqSl?usp=sharing\n  - Reúne provas e atividades mais recentes dos primeiros semestres na matriz atual\n\n**Ementas e bibliografias oficiais**\n- Disponíveis nos Projetos Pedagógicos do curso (**PPC 2024** para a matriz atual e **PPC 2017** para a matriz anterior)\n- **Ementa assinada/carimbada** (para aproveitamento em outra instituição): solicite via **Protocolo / CORES**",
+      "text": "**Provas Passadas, Atividades e Ementas — BSI**\n\n**Pastas de provas e atividades passadas (Google Drive)**\n- **Repositório Geral do BSI (todos os semestres — veteranos):** https://drive.google.com/drive/folders/1WC7rQ6et4OiSq_4eZ9rLbKqGNeUm37dA\n  - Atenção: algumas disciplinas mais antigas podem ter mudado de professor ou matriz\n- **Avaliações Turma 2025.2 (PPC 2024 — em andamento):** https://drive.google.com/drive/folders/1d7RuJsK8dhAFFu1z45nC6nYTscY8aqSl?usp=sharing\n  - Reúne provas e atividades mais recentes dos primeiros semestres na matriz atual\n\n**Ementas e bibliografias oficiais**\n- Disponíveis nos Projetos Pedagógicos do curso (**PPC 2024** para a matriz atual e **PPC 2017** para a matriz anterior)\n- **Ementa assinada/carimbada** (para aproveitamento em outra instituição): solicite via **Protocolo / CORES**",
       "actions": [
         {
           "label": "Provas Passadas — Geral (Drive)",
@@ -4285,7 +4286,7 @@
       "exclude": [
         "\\b(?:barema|horas?\\s+complementar(?:es)?|atividades?\\s+complementar(?:es)?|caac|validar\\s+certificados?|enviar\\s+certificados?)\\b"
       ],
-      "text": "🏅 **Certificados de Eventos — IFBA Vitória da Conquista**\n\n- **Onde emitir:** acesse http://certificados.conquista.ifba.edu.br/ para baixar certificados da **Week-IT**, **SACTEC**, **GruPy-VCA**, minicursos e palestras do campus\n- **Horas complementares:** guarde os PDFs para simular no **Barema** do HUB e enviar à **CAAC** (caac.bsi.vdc@ifba.edu.br) após cumprir ao menos **60% do curso**",
+      "text": "**Certificados de Eventos — IFBA Vitória da Conquista**\n\n- **Onde emitir:** acesse http://certificados.conquista.ifba.edu.br/ para baixar certificados da **Week-IT**, **SACTEC**, **GruPy-VCA**, minicursos e palestras do campus\n- **Horas complementares:** guarde os PDFs para simular no **Barema** do HUB e enviar à **CAAC** (caac.bsi.vdc@ifba.edu.br) após cumprir ao menos **60% do curso**",
       "actions": [
         {
           "label": "Portal de Certificados (IFBA VCA)",
@@ -4317,7 +4318,7 @@
       "exclude": [
         "\\b(?:nao\\s+consigo\\s+entrar\\s+no\\s+suap|esqueci\\s+a\\s+senha\\s+do\\s+suap|recuperar\\s+senha\\s+suap|declaracao\\s+de\\s+matricula|historico\\s+escolar)\\b"
       ],
-      "text": "📧 **E-mail Institucional (`@ifba.edu.br`) e Benefícios Estudantis**\n\n**Acesso e recuperação**\n- **Formato padrão:** `<sua_matricula>@ifba.edu.br` (usado no Google Classroom, Google Workspace e comunicados oficiais)\n- **Senha / recuperação:** abra um chamado pelo **SUAP** (ou procure a **CORES** se também estiver sem acesso ao SUAP)\n\n**Benefícios estudantis disponíveis**\n_(Sujeitos às regras de verificação vigentes em cada plataforma)_\n- **GitHub Student Developer Pack:** GitHub Copilot, ferramentas dev, domínios e créditos em nuvem\n- **JetBrains Educational Licenses:** IDEs profissionais gratuitas (IntelliJ IDEA, PyCharm, WebStorm, DataGrip etc.)\n- **Microsoft 365 Education e Azure for Students:** pacote Office acadêmico e créditos de nuvem sem cartão\n- **Figma Education e Notion Education:** planos educacionais e descontos estudantis em ferramentas parceiras\n- **Google Workspace institucional:** Drive, Docs, Meet e Classroom vinculados à conta do IFBA\n\n**Dica:** tenha em mãos o PDF da Declaração de Matrícula do **SUAP**, pois algumas plataformas pedem esse comprovante além do e-mail `@ifba.edu.br`.",
+      "text": "**E-mail Institucional (`@ifba.edu.br`) e Benefícios Estudantis**\n\n**Acesso e recuperação**\n- **Formato padrão:** `<sua_matricula>@ifba.edu.br` (usado no Google Classroom, Google Workspace e comunicados oficiais)\n- **Senha / recuperação:** abra um chamado pelo **SUAP** (ou procure a **CORES** se também estiver sem acesso ao SUAP)\n\n**Benefícios estudantis disponíveis**\n_(Sujeitos às regras de verificação vigentes em cada plataforma)_\n- **GitHub Student Developer Pack:** GitHub Copilot, ferramentas dev, domínios e créditos em nuvem\n- **JetBrains Educational Licenses:** IDEs profissionais gratuitas (IntelliJ IDEA, PyCharm, WebStorm, DataGrip etc.)\n- **Microsoft 365 Education e Azure for Students:** pacote Office acadêmico e créditos de nuvem sem cartão\n- **Figma Education e Notion Education:** planos educacionais e descontos estudantis em ferramentas parceiras\n- **Google Workspace institucional:** Drive, Docs, Meet e Classroom vinculados à conta do IFBA\n\n**Dica:** tenha em mãos o PDF da Declaração de Matrícula do **SUAP**, pois algumas plataformas pedem esse comprovante além do e-mail `@ifba.edu.br`.",
       "actions": [
         {
           "label": "Abrir SUAP",
@@ -4348,7 +4349,7 @@
       "exclude": [
         "\\b(?:barema|hora\\s+complementar|horas\\s+complementares|atividade\\s+complementar|atividades\\s+complementares|horario\\s+(?:de|da|do)\\s+estagio|horarios?\\s+estagio|sala\\s+(?:de|da|do)\\s+estagio|professor\\s+(?:de|da|do)?\\s*estagio|aula\\s+(?:de|da|do)?\\s*estagio|sisv80)\\b"
       ],
-      "text": "💼 **Estágio — Regras, Documentos e Onde Encontrar Vagas (BSI)**\nRegulamento de Estágio 2023, PPC 2024 e canais de oportunidades\n\n**Onde encontrar vagas e grupos de estágio**\n- **Grupos de WhatsApp (vagas de estágio):**\n  - Grupo de Vagas 1: https://chat.whatsapp.com/IvQ2I6TAmdtLBzPnKUL6Jh\n  - Grupo de Vagas 2: https://chat.whatsapp.com/IpbibLVw00pC8CuHSRhnFD\n  - Grupo de Vagas 3: https://chat.whatsapp.com/LrCkEleE2yV8eo2tZHRqil\n- **Plataformas e agentes de integração:**\n  - IEL Bahia (Vagas): https://candidato.ielbahia.com.br/Vaga\n  - CIEE: https://web.ciee.org.br/\n  - Nube (Vagas): https://www.nube.com.br/estudantes/vagas/\n  - Sólides Vagas: https://vagas.solides.com.br/\n- **Divulgações do campus:** acompanhe também a página de estágios da **CAENS**\n\n**Obrigatoriedade por matriz**\n- **PPC 2024:** estágio **não obrigatório** (Seção 3.4); pode pontuar como Atividade Complementar no Barema\n- **Matrizes anteriores (ex.: PPC 2017):** continua obrigatório\n\n**Requisitos, documentos e fluxo na CAENS (Art. 5º e 14)**\n1. Ter integralizado ao menos **60% da carga horária** do curso (sem contar atividades complementares nem o próprio estágio)\n2. Confirmar ou regularizar o **convênio** da empresa na **CAENS**\n3. Preencher e registrar o **Termo de Compromisso de Estágio (TCE)** e o **Plano de Estágio** (Apêndice A) com assinaturas do Supervisor, Professor Orientador e Professor da Disciplina\n4. Solicitar a matrícula via **Protocolo** (jornada máxima de **6h/dia** e **30h/semana**, mínimo de 10 semanas a 30h/sem.; horas só contam após a matrícula)\n\n**Aproveitamento Profissional / Trabalho (Art. 13)**\n- Quem atua ou atuou durante o vínculo no BSI em Desenvolvimento de Sistemas, Infraestrutura/TI ou Gestão/Governança de TI (CLT com CTPS, servidor público, autônomo ou prestador com comprovação legal) pode requerer **Caracterização de Experiência**\n- O deferimento dispensa relatórios parciais e assinatura de supervisor da empresa\n\n**Relatórios e contato da CAENS (Art. 15–16)**\n- 2 relatórios parciais + relatório final ao Professor Orientador e formulários da **CAENS** (que encaminha a nota à CORES)\n- Para consultar a turma de **Estágio Supervisionado** (`SISV80`, 7º sem. / 2027.1), use o botão abaixo",
+      "text": "**Estágio — Regras, Documentos e Onde Encontrar Vagas (BSI)**\nRegulamento de Estágio 2023, PPC 2024 e canais de oportunidades\n\n**Onde encontrar vagas e grupos de estágio**\n- **Grupos de WhatsApp (vagas de estágio):**\n  - Grupo de Vagas 1: https://chat.whatsapp.com/IvQ2I6TAmdtLBzPnKUL6Jh\n  - Grupo de Vagas 2: https://chat.whatsapp.com/IpbibLVw00pC8CuHSRhnFD\n  - Grupo de Vagas 3: https://chat.whatsapp.com/LrCkEleE2yV8eo2tZHRqil\n- **Plataformas e agentes de integração:**\n  - IEL Bahia (Vagas): https://candidato.ielbahia.com.br/Vaga\n  - CIEE: https://web.ciee.org.br/\n  - Nube (Vagas): https://www.nube.com.br/estudantes/vagas/\n  - Sólides Vagas: https://vagas.solides.com.br/\n- **Divulgações do campus:** acompanhe também a página de estágios da **CAENS**\n\n**Obrigatoriedade por matriz**\n- **PPC 2024:** estágio **não obrigatório** (Seção 3.4); pode pontuar como Atividade Complementar no Barema\n- **Matrizes anteriores (ex.: PPC 2017):** continua obrigatório\n\n**Requisitos, documentos e fluxo na CAENS (Art. 5º e 14)**\n1. Ter integralizado ao menos **60% da carga horária** do curso (sem contar atividades complementares nem o próprio estágio)\n2. Confirmar ou regularizar o **convênio** da empresa na **CAENS**\n3. Preencher e registrar o **Termo de Compromisso de Estágio (TCE)** e o **Plano de Estágio** (Apêndice A) com assinaturas do Supervisor, Professor Orientador e Professor da Disciplina\n4. Solicitar a matrícula via **Protocolo** (jornada máxima de **6h/dia** e **30h/semana**, mínimo de 10 semanas a 30h/sem.; horas só contam após a matrícula)\n\n**Aproveitamento Profissional / Trabalho (Art. 13)**\n- Quem atua ou atuou durante o vínculo no BSI em Desenvolvimento de Sistemas, Infraestrutura/TI ou Gestão/Governança de TI (CLT com CTPS, servidor público, autônomo ou prestador com comprovação legal) pode requerer **Caracterização de Experiência**\n- O deferimento dispensa relatórios parciais e assinatura de supervisor da empresa\n\n**Relatórios e contato da CAENS (Art. 15–16)**\n- 2 relatórios parciais + relatório final ao Professor Orientador e formulários da **CAENS** (que encaminha a nota à CORES)\n- Para consultar a turma de **Estágio Supervisionado** (`SISV80`, 7º sem. / 2027.1), use o botão abaixo",
       "actions": [
         {
           "label": "CAENS — Estágios",
@@ -4382,7 +4383,7 @@
       "options": [
         {
           "id": "estagio-ver-horario",
-          "label": "🕒 Ver horário de Estágio Supervisionado (7º sem. / 2027.1)",
+          "label": "Ver horário de Estágio Supervisionado (7º sem. / 2027.1)",
           "value": "Horário da disciplina Estágio Supervisionado",
           "kind": "choice"
         }
@@ -4409,7 +4410,7 @@
       "exclude": [
         "\\b(?:ver|buscar|pesquisar|publicados?|defendidos?|sobre|horario|horarios|sala|salas|sup42|sisv34|sisv35)\\b"
       ],
-      "text": "📜 **TCC / PFC — BSI**\nRegulamento 2024 e Calendário 2027\n\n**Matrícula e etapas (Art. 4º–8º)**\n- **TCC I:** exige **Termo de Aceite de Orientação** assinado (resumo de 250–500 palavras) e **Súmula do Projeto de Pesquisa** (3 a 5 páginas), homologados pelo Colegiado; ao final, apresenta-se o projeto com referencial teórico completo\n- **TCC II:** exige aprovação em TCC I, Termo de Aceite e projeto; trabalho **individual** (teórico + prático) em formato de **monografia (ABNT)** ou **artigo científico** (template SBC ou da conferência/periódico)\n- **Troca de orientador ou tema:** exige novo Termo de Aceite (e novo projeto, se mudar o tema) submetido ao Colegiado\n\n**Banca, nota e ética (Art. 17–33)**\n- Entrega escrita à banca (orientador + 2 docentes, mínimo 1 interno): **10 dias corridos** antes da defesa\n- Defesa: **40 min** de apresentação + 20 min por avaliador\n- Aprovação: **NF ≥ 7,0**, calculada por `0,4 × NTE + 0,2 × NAO + 0,4 × NR` (**sem exame final**)\n- Versão definitiva corrigida: entrega em até **15 dias** após a defesa\n- **Ética:** pesquisas com **seres humanos** exigem aprovação prévia do **CEP** (Plataforma Brasil), sob pena de reprovação sumária\n\n**Ofertas — 2027.1 (Prévia 16/12/2026)**\n\n**TCC I**\n- Ofertas: `SUP42` / `SISV34`\n- Professor: Djan Almeida Santos\n- Horário: Quarta-feira, 16h40–18h20\n- Sala: Não informada\n\n**TCC II**\n- Oferta: `SISV35`\n- Professor: Leonardo Barreto Campos\n- Horário: Terça-feira, 16h40–18h20\n- Sala: Não informada\n\n**Limites de registro de notas de PFC / TCC**\n- 2026.2: até **12/02/2027**\n- 2027.1: até **23/08/2027**\n- 2027.2: até **04/02/2028**",
+      "text": "**TCC / PFC — BSI**\nRegulamento 2024 e Calendário 2027\n\n**Matrícula e etapas (Art. 4º–8º)**\n- **TCC I:** exige **Termo de Aceite de Orientação** assinado (resumo de 250–500 palavras) e **Súmula do Projeto de Pesquisa** (3 a 5 páginas), homologados pelo Colegiado; ao final, apresenta-se o projeto com referencial teórico completo\n- **TCC II:** exige aprovação em TCC I, Termo de Aceite e projeto; trabalho **individual** (teórico + prático) em formato de **monografia (ABNT)** ou **artigo científico** (template SBC ou da conferência/periódico)\n- **Troca de orientador ou tema:** exige novo Termo de Aceite (e novo projeto, se mudar o tema) submetido ao Colegiado\n\n**Banca, nota e ética (Art. 17–33)**\n- Entrega escrita à banca (orientador + 2 docentes, mínimo 1 interno): **10 dias corridos** antes da defesa\n- Defesa: **40 min** de apresentação + 20 min por avaliador\n- Aprovação: **NF ≥ 7,0**, calculada por `0,4 × NTE + 0,2 × NAO + 0,4 × NR` (**sem exame final**)\n- Versão definitiva corrigida: entrega em até **15 dias** após a defesa\n- **Ética:** pesquisas com **seres humanos** exigem aprovação prévia do **CEP** (Plataforma Brasil), sob pena de reprovação sumária\n\n**Ofertas — 2027.1 (Prévia 16/12/2026)**\n\n**TCC I**\n- Ofertas: `SUP42` / `SISV34`\n- Professor: Djan Almeida Santos\n- Horário: Quarta-feira, 16h40–18h20\n- Sala: Não informada\n\n**TCC II**\n- Oferta: `SISV35`\n- Professor: Leonardo Barreto Campos\n- Horário: Terça-feira, 16h40–18h20\n- Sala: Não informada\n\n**Limites de registro de notas de PFC / TCC**\n- 2026.2: até **12/02/2027**\n- 2027.1: até **23/08/2027**\n- 2027.2: até **04/02/2028**",
       "actions": [
         {
           "label": "Buscar TCCs BSI (RI-IFBA)",
@@ -4427,13 +4428,13 @@
       "options": [
         {
           "id": "tcc-ver-horarios",
-          "label": "🕒 Ver horários de TCC I e TCC II (2027.1)",
+          "label": "Ver horários de TCC I e TCC II (2027.1)",
           "value": "Horário de TCC I e TCC II",
           "kind": "choice"
         },
         {
           "id": "tcc-buscar-ri",
-          "label": "🔎 Buscar TCCs publicados (RI-IFBA)",
+          "label": "Buscar TCCs publicados (RI-IFBA)",
           "value": "Ver TCCs publicados",
           "kind": "choice"
         }
@@ -4452,14 +4453,14 @@
       "title": "Média parcial, prova final e frequência mínima",
       "subject": "Notas, média final e frequência",
       "patterns": [
-        "\\b(?:quanto\\s+preciso\\s+tirar|quanto\\s+tira\\s+na\\s+final|nota\\s+p(?:ra|ara)\\s+passar|passar\\s+na\\s+final|nota\\s+na\\s+final|media\\s+final|media\\s+parcial|passar\\s+direto|nota\\s+minima|media\\s+minima|reprovacao\\s+direta|calcular\\s+media|calculo\\s+da\\s+final|tabela\\s+da\\s+final)\\b",
+        "\\b(?:quanto\\s+preciso\\s+(?:tirar\\s+)?(?:na\\s+final|pra\\s+passar|para\\s+passar)|quanto\\s+tira\\s+na\\s+final|nota\\s+p(?:ra|ara)\\s+passar|passar\\s+na\\s+final|nota\\s+na\\s+final|media\\s+final|media\\s+parcial|passar\\s+direto|nota\\s+minima|media\\s+minima|reprovacao\\s+direta|calcular\\s+media|calculo\\s+da\\s+final|tabela\\s+da\\s+final)\\b",
         "\\b(?:reprovado\\s+por\\s+falta|limite\\s+de\\s+faltas?|teto\\s+de\\s+faltas?|quantas?\\s+faltas?\\s+(?:posso|reprova\\w*)|posso\\s+faltar\\s+quantas?|frequencia\\s+minima|porcentagem\\s+de\\s+faltas?)\\b",
-        "^(?:notas?\\s+e\\s+final|media\\s+e\\s+prova\\s+final)$"
+        "^(?:notas?(?:\\s+e\\s+final)?|media(?:\\s+e\\s+prova\\s+final)?|final|faltas?|frequencia)$"
       ],
       "exclude": [
         "\\b(?:quando|datas?|calendario|2027|segunda\\s+chamada|revisao|atestado|guarda\\s+religiosa|como\\s+passar\\s+em\\s+calculo)\\b"
       ],
-      "text": "🧮 **Notas, Prova Final e Frequência — IFBA**\nNormas Acadêmicas — CONSEPE Res. 23/2019 (Art. 112 e 117–119)\n\n**Critérios de aprovação**\n- **Aprovação direta:** Média Parcial **MP ≥ 7,0** e frequência **≥ 75%**\n- **Direito à Prova Final (Art. 117–118):** exige **MP ≥ 2,5** e **frequência ≥ 75%** (abaixo disso há **reprovação direta**, sem direito à final)\n\n**Cálculo da Prova Final**\n- Aprovação exige **Média Final ≥ 5,0**, com `MF = (2 × MP + PF) / 3` (logo, `PF ≥ 15 − 2 × MP`)\n- Exemplos rápidos:\n  - MP `6,5` → precisa de `2,0` na final\n  - MP `6,0` → precisa de `3,0` na final\n  - MP `5,0` → precisa de `5,0` na final\n\n**Frequência mínima**\n- Mínimo obrigatório de **75% de presença** (mais de 25% de faltas reprova)\n- Em uma disciplina padrão de 60h (72 aulas), 25% equivale a **18 aulas**; confira sempre o total efetivo registrado na caderneta do SUAP\n\nUse a calculadora **Média e Prova Final** do HUB para simular suas notas exatas.",
+      "text": "**Notas, Prova Final e Frequência — IFBA**\nNormas Acadêmicas — CONSEPE Res. 23/2019 (Art. 112 e 117–119)\n\n**Critérios de aprovação**\n- **Aprovação direta:** Média Parcial **MP ≥ 7,0** e frequência **≥ 75%**\n- **Direito à Prova Final (Art. 117–118):** exige **MP ≥ 2,5** e **frequência ≥ 75%** (abaixo disso há **reprovação direta**, sem direito à final)\n\n**Cálculo da Prova Final**\n- Aprovação exige **Média Final ≥ 5,0**, com `MF = (2 × MP + PF) / 3` (logo, `PF ≥ 15 − 2 × MP`)\n- Exemplos rápidos:\n  - MP `6,5` → precisa de `2,0` na final\n  - MP `6,0` → precisa de `3,0` na final\n  - MP `5,0` → precisa de `5,0` na final\n\n**Frequência mínima**\n- Mínimo obrigatório de **75% de presença** (mais de 25% de faltas reprova)\n- Em uma disciplina padrão de 60h (72 aulas), 25% equivale a **18 aulas**; confira sempre o total efetivo registrado na caderneta do SUAP\n\nUse a calculadora **Média e Prova Final** do HUB para simular suas notas exatas.",
       "actions": [
         {
           "label": "Abrir Calculadora Média e Final",
@@ -4492,7 +4493,7 @@
         "\\b(?:nome\\s+social|identidade\\s+de\\s+genero)\\b"
       ],
       "exclude": [],
-      "text": "♿ **CAPNE, Acessibilidade, Inclusão e Nome Social — IFBA**\n\n**CAPNE e Atendimento Educacional Especializado**\nCONSUP Res. 30/2017 e CONSEPE Res. 23/2019 (Art. 121)\n- Assegura AEE e adaptações pedagógicas/avaliativas a estudantes com deficiência, transtornos globais do desenvolvimento, altas habilidades/superdotação e transtornos específicos de aprendizagem\n- Inclui instrumentos adaptados, **ampliação de tempo** em provas, acompanhamento individualizado, LIBRAS e tecnologias assistivas\n- Contato direto: **WhatsApp do CAPNE** (botão abaixo)\n\n**Uso do Nome Social (CONSUP Res. 22/2017)**\n- Garantido em sistemas de notas/frequência, e-mail, crachá, listas de presença, editais e colação de grau\n- Como pedir: solicite por escrito via **Protocolo** à Diretoria Geral a qualquer momento\n- Prazo administrativo máximo: **30 dias** corridos (estudantes adolescentes não precisam de autorização de responsável)",
+      "text": "**CAPNE, Acessibilidade, Inclusão e Nome Social — IFBA**\n\n**CAPNE e Atendimento Educacional Especializado**\nCONSUP Res. 30/2017 e CONSEPE Res. 23/2019 (Art. 121)\n- Assegura AEE e adaptações pedagógicas/avaliativas a estudantes com deficiência, transtornos globais do desenvolvimento, altas habilidades/superdotação e transtornos específicos de aprendizagem\n- Inclui instrumentos adaptados, **ampliação de tempo** em provas, acompanhamento individualizado, LIBRAS e tecnologias assistivas\n- Contato direto: **WhatsApp do CAPNE** (botão abaixo)\n\n**Uso do Nome Social (CONSUP Res. 22/2017)**\n- Garantido em sistemas de notas/frequência, e-mail, crachá, listas de presença, editais e colação de grau\n- Como pedir: solicite por escrito via **Protocolo** à Diretoria Geral a qualquer momento\n- Prazo administrativo máximo: **30 dias** corridos (estudantes adolescentes não precisam de autorização de responsável)",
       "actions": [
         {
           "label": "WhatsApp CAPNE",
@@ -4529,7 +4530,7 @@
       "title": "Matrícula, Reajuste, Prioridade (CRE/CAP) e Quebra de Pré-requisito",
       "subject": "Matrícula, reajuste e pré-requisitos",
       "patterns": [
-        "\\b(?:quebra\\s+de\\s+pre\\s*requisito|quebra\\s+de\\s+requisito|sem\\s+pre\\s*requisito|cursar\\s+sem\\s+pre|co\\s*requisito)\\b",
+        "\\b(?:quebra\\s+(?:de\\s+)?pre\\s*requisito|quebra\\s+(?:de\\s+)?requisito|sem\\s+pre\\s*requisito|cursar\\s+sem\\s+pre|co\\s*requisito)\\b",
         "\\b(?:coeficiente\\s+de\\s+rendimento|coeficiente\\s+de\\s+aproveitamento|\\bcre\\b|\\bcap\\b|prioridade\\s+(?:de\\s+|na\\s+)?matricula|turma\\s+lotada|sem\\s+vaga|choque\\s+de\\s+horario|minimo\\s+de\\s+disciplinas)\\b",
         "\\b(?:como\\s+funciona|como\\s+faco|como\\s+pedir|duvida|nao\\s+consegui|acompanhar|status)\\b.*\\b(?:matricula|rematricula|renovacao|reajuste|inscricao\\s+em\\s+disciplina)\\b",
         "\\b(?:matricula|rematricula|reajuste)\\b.*\\b(?:pre\\s*requisito|coordenacao|suap)\\b"
@@ -4537,7 +4538,7 @@
       "exclude": [
         "\\b(?:trancar|trancamento|declaracao\\s+de\\s+matricula|atestado\\s+de\\s+matricula|comprovante\\s+de\\s+matricula|jubilamento|cancelamento\\s+de\\s+matricula|perda\\s+de\\s+matricula)\\b"
       ],
-      "text": "📝 **Matrícula, Reajuste, Prioridade (CRE/CAP) e Quebra de Pré-requisito**\n\n**Prazos oficiais — Calendário 2027 (Graduação)**\n\n**2027.1**\n- Renovação de matrícula: **15/02 a 18/02/2027**\n- Reajustes: **22/02 e 23/02/2027**\n- Orientação da coordenação: 24/02 e 25/02/2027\n\n**2027.2**\n- Renovação de matrícula: **26/07 a 29/07/2027**\n- Reajustes: **02/08 e 03/08/2027**\n- Orientação da coordenação: 04/08 e 05/08/2027\n\n**Limites e bloqueios (CONSEPE Res. 23/2019, Art. 73–77 e 120)**\n- Mínimo de **3 disciplinas** por semestre (máximo: disciplinas do semestre de referência + 2, salvo autorização da Coordenação)\n- Pendência na biblioteca bloqueia a inscrição\n- **Choque de horário** (parcial ou total) cancela a inscrição\n\n**Ordem de prioridade em turmas lotadas**\n1. Compatibilidade com o semestre da disciplina\n2. Estudantes **concluintes**\n3. Adaptação curricular\n4. Maior **CAP**: `CAP = CRE × ND − RPF × NS` (`CRE` = média ponderada pelas creditações)\n\n**Quebra de pré-requisito / co-requisito (Art. 77)**\n- Não é automática: o pedido é analisado pelo **Colegiado do Curso** (ex.: formandos, estágio, co-requisito) e homologado pela Diretoria de Ensino\n- Confira sua matriz no Fluxograma, alinhe com a Coordenação (csi.vdc@ifba.edu.br) e formalize via **Protocolo** no período de matrícula/reajuste",
+      "text": "**Matrícula, Reajuste, Prioridade (CRE/CAP) e Quebra de Pré-requisito**\n\n**Prazos oficiais — Calendário 2027 (Graduação)**\n\n**2027.1**\n- Renovação de matrícula: **15/02 a 18/02/2027**\n- Reajustes: **22/02 e 23/02/2027**\n- Orientação da coordenação: 24/02 e 25/02/2027\n\n**2027.2**\n- Renovação de matrícula: **26/07 a 29/07/2027**\n- Reajustes: **02/08 e 03/08/2027**\n- Orientação da coordenação: 04/08 e 05/08/2027\n\n**Limites e bloqueios (CONSEPE Res. 23/2019, Art. 73–77 e 120)**\n- Mínimo de **3 disciplinas** por semestre (máximo: disciplinas do semestre de referência + 2, salvo autorização da Coordenação)\n- Pendência na biblioteca bloqueia a inscrição\n- **Choque de horário** (parcial ou total) cancela a inscrição\n\n**Ordem de prioridade em turmas lotadas**\n1. Compatibilidade com o semestre da disciplina\n2. Estudantes **concluintes**\n3. Adaptação curricular\n4. Maior **CAP**: `CAP = CRE × ND − RPF × NS` (`CRE` = média ponderada pelas creditações)\n\n**Quebra de pré-requisito / co-requisito (Art. 77)**\n- Não é automática: o pedido é analisado pelo **Colegiado do Curso** (ex.: formandos, estágio, co-requisito) e homologado pela Diretoria de Ensino\n- Confira sua matriz no Fluxograma, alinhe com a Coordenação (csi.vdc@ifba.edu.br) e formalize via **Protocolo** no período de matrícula/reajuste",
       "actions": [
         {
           "label": "Abrir SUAP",
@@ -4590,7 +4591,7 @@
       "exclude": [
         "\\b(?:auxilio\\s+transporte|auxilio\\s+alimentacao|paae|bolsa\\s+estudo)\\b"
       ],
-      "text": "🚌 **Ônibus (Vodebuzu) e Rotina no Campus — IFBA VCA**\n\n**Ônibus e transporte público**\n- **Linhas, horários e integração:** consulte o portal oficial **Vodebuzu** em https://vodebuzu.pmvc.ba.gov.br/\n- **Recarga do passe estudantil:** faça com antecedência, pois o crédito pode levar tempo até compensar na catraca do ônibus\n\n⚠️ **Atenção:** utilize sempre o site oficial do Vodebuzu — a Prefeitura já alertou sobre **aplicativos não oficiais** com esse nome.\n\n**Documentos estudantis e rotina do campus**\n- **Passe estudantil, carteirinha/DNE e meia-entrada:** emita sua **Declaração de Matrícula** diretamente no **SUAP**\n- **Refeitório:** beneficiários do **Auxílio Alimentação (PAAE)** têm direito a uma refeição diária\n- **Catraca e cadastro presencial:** para regularização de acesso ou dados cadastrais, procure a **CORES** e acompanhe comunicados no acervo do HUB",
+      "text": "**Ônibus (Vodebuzu) e Rotina no Campus — IFBA VCA**\n\n**Ônibus e transporte público**\n- **Linhas, horários e integração:** consulte o portal oficial **Vodebuzu** em https://vodebuzu.pmvc.ba.gov.br/\n- **Recarga do passe estudantil:** faça com antecedência, pois o crédito pode levar tempo até compensar na catraca do ônibus\n\n⚠️ **Atenção:** utilize sempre o site oficial do Vodebuzu — a Prefeitura já alertou sobre **aplicativos não oficiais** com esse nome.\n\n**Documentos estudantis e rotina do campus**\n- **Passe estudantil, carteirinha/DNE e meia-entrada:** emita sua **Declaração de Matrícula** diretamente no **SUAP**\n- **Refeitório:** beneficiários do **Auxílio Alimentação (PAAE)** têm direito a uma refeição diária\n- **Catraca e cadastro presencial:** para regularização de acesso ou dados cadastrais, procure a **CORES** e acompanhe comunicados no acervo do HUB",
       "actions": [
         {
           "label": "Vodebuzu — Ônibus (PMVC)",
@@ -4625,8 +4626,12 @@
       "exclude": [
         "\\b(?:segunda\\s+chamada|guarda\\s+religiosa|trancamento|estagio\\s+obrigatorio|estatuto\\s+do\\s+dasi|o\\s+que\\s+e\\s+(?:o\\s+)?dasi|manual\\s+(?:de\\s+)?sobrevivencia|manual\\s+do\\s+dasi|guia\\s+do\\s+dasi)\\b"
       ],
-      "text": "🏛️ **Protocolo, SEI, Coordenação, CORES e Setores — IFBA VCA**\n\n**Protocolo e acompanhamento no SEI**\n- **Abrir Protocolo (Formulário oficial):** clique no botão **Abrir Protocolo** abaixo ou acesse https://docs.google.com/forms/d/e/1FAIpQLSfLEx2SPGF76TRT7I31dQ8ZR3N8k038rKTqti36rOpWCVjynQ/viewform?pli=1\n- Anexe comprovantes em PDF quando necessário e guarde o comprovante de envio\n- **Acompanhar processo no SEI:** peça o número do processo ao Setor de Protocolo e consulte na **Pesquisa Pública do SEI**\n\n**Coordenação do BSI**\n- Coordenador: Prof. **Leonardo Barreto Campos**\n- E-mail: csi.vdc@ifba.edu.br\n- Ramal: `1261`\n- Instagram do curso: `@bsi.vdc`\n\n**Demais setores e representação**\n- **CORES** (Secretaria / Registros Escolares — matrícula, histórico, diplomas): WhatsApp abaixo\n- **CAENS** (Estágios e apoio ao ensino): WhatsApp e página de estágios abaixo\n- **CAPNE** (Acessibilidade / necessidades específicas): https://wa.me/5577998447168\n- **CAAC** (Atividades Complementares): caac.bsi.vdc@ifba.edu.br\n- **Serviço Social** (PAAE / auxílios): servicosocial.ifba@gmail.com\n- **DASI** (Diretório Acadêmico de SI): Instagram `@dasi.ifba` e Linktree no HUB",
+      "text": "**Protocolo, SEI, Coordenação, CORES e Setores — IFBA VCA**\n\n**Protocolo e acompanhamento no SEI**\n- **Abrir Protocolo (Formulário oficial):** clique no botão **Abrir Protocolo** abaixo ou acesse https://docs.google.com/forms/d/e/1FAIpQLSfLEx2SPGF76TRT7I31dQ8ZR3N8k038rKTqti36rOpWCVjynQ/viewform?pli=1\n- **Preparação no HUB vs. envio oficial:** o app **Protocolos e Requerimentos** do HUB ajuda a conferir os documentos exigidos e gerar o texto formal localmente no navegador, mas não envia nem sincroniza nada com o IFBA — o protocolo só é aberto quando você envia os arquivos e o texto diretamente no **Formulário oficial**\n- Anexe comprovantes em PDF quando necessário e guarde o comprovante de envio\n- **Acompanhar processo no SEI:** peça o número do processo ao Setor de Protocolo e consulte na **Pesquisa Pública do SEI**\n\n**Coordenação do BSI**\n- Coordenador: Prof. **Leonardo Barreto Campos**\n- E-mail: csi.vdc@ifba.edu.br\n- Ramal: `1261`\n- Instagram do curso: `@bsi.vdc`\n\n**Demais setores e representação**\n- **CORES** (Secretaria / Registros Escolares — matrícula, histórico, diplomas): WhatsApp abaixo\n- **CAENS** (Estágios e apoio ao ensino): WhatsApp e página de estágios abaixo\n- **CAPNE** (Acessibilidade / necessidades específicas): https://wa.me/5577998447168\n- **CAAC** (Atividades Complementares): caac.bsi.vdc@ifba.edu.br\n- **Serviço Social** (PAAE / auxílios): servicosocial.ifba@gmail.com\n- **DASI** (Diretório Acadêmico de SI): Instagram `@dasi.ifba` e Linktree https://linktr.ee/dasi.ifba",
       "actions": [
+        {
+          "label": "Montador de Protocolos (HUB)",
+          "url": "apps/protocolos/"
+        },
         {
           "label": "Abrir Protocolo (Formulário)",
           "url": "https://docs.google.com/forms/d/e/1FAIpQLSfLEx2SPGF76TRT7I31dQ8ZR3N8k038rKTqti36rOpWCVjynQ/viewform?pli=1"
@@ -4654,6 +4659,10 @@
         {
           "label": "E-mail Coordenação BSI",
           "url": "mailto:csi.vdc@ifba.edu.br"
+        },
+        {
+          "label": "Linktree DASI",
+          "url": "https://linktr.ee/dasi.ifba"
         }
       ],
       "source": {
@@ -4685,7 +4694,7 @@
       "exclude": [
         "\\b(?:acolhimento|calendario|quando|data|datas)\\b"
       ],
-      "text": "🧭 **Manual de Sobrevivência Universitária do DASI — BSI**\n\nGuia produzido por veteranos do Diretório Acadêmico de Sistemas de Informação (DASI) para ajudar calouros nos primeiros passos no IFBA Vitória da Conquista:\n- **Acessar o manual (Notion):** https://enchanting-jackfruit-c87.notion.site/Manual-de-sobreviv-ncia-universit-ria-do-DASI-1ae70489ece280a88192e254a978fad7\n- **Conteúdo:** orientações práticas de chegada ao curso, rotina acadêmica e informações básicas sobre a instituição\n- **Complemente pelo HUB:** confira também o **Fluxograma atual (PPC 2024)**, o **Calendário Acadêmico 2027** e os contatos dos setores",
+      "text": "**Manual de Sobrevivência Universitária do DASI — BSI**\n\nGuia produzido por veteranos do Diretório Acadêmico de Sistemas de Informação (DASI) para ajudar calouros nos primeiros passos no IFBA Vitória da Conquista:\n- **Acessar o manual (Notion):** https://enchanting-jackfruit-c87.notion.site/Manual-de-sobreviv-ncia-universit-ria-do-DASI-1ae70489ece280a88192e254a978fad7\n- **Conteúdo:** orientações práticas de chegada ao curso, rotina acadêmica e informações básicas sobre a instituição\n- **Complemente pelo HUB:** confira também o **Fluxograma atual (PPC 2024)**, o **Calendário Acadêmico 2027** e os contatos dos setores",
       "actions": [
         {
           "label": "Abrir Manual do DASI (Notion)",
@@ -4710,6 +4719,30 @@
       }
     },
     {
+      "id": "notion-repositorio-bsi",
+      "priority": 82,
+      "title": "Repositório BSI 2.0 (Notion)",
+      "subject": "Notion BSI — Repositório BSI 2.0",
+      "patterns": [
+        "\\b(?:notion\\s+bsi|repositorio\\s+bsi(?:\\s+2(?:\\s*0)?)?|notion\\s+do\\s+(?:hub|curso|bsi)|link\\s+do\\s+notion|abrir\\s+notion)\\b",
+        "^notion$"
+      ],
+      "exclude": [
+        "\\b(?:notion\\s+education|email\\s+institucional|beneficios?|manual\\s+(?:de\\s+)?sobrevivencia|manual\\s+do\\s+dasi|guia\\s+do\\s+dasi)\\b"
+      ],
+      "text": "**Repositório BSI 2.0 (Notion)**\n\nEspaço organizado no **Notion** com anotações, resumos, materiais de estudo e referências úteis para estudantes de Sistemas de Informação (IFBA Vitória da Conquista):\n- **Acessar Notion BSI:** https://app.notion.com/p/felipejuan/Reposit-rio-BSI-2-0-2d71fedecab280bfb1d6e2a466724fb4\n- Também disponível na seção **Links** da página inicial e na barra lateral do HUB",
+      "actions": [
+        {
+          "label": "Abrir Notion BSI",
+          "url": "https://app.notion.com/p/felipejuan/Reposit-rio-BSI-2-0-2d71fedecab280bfb1d6e2a466724fb4"
+        }
+      ],
+      "source": {
+        "title": "Repositório BSI 2.0 — Notion",
+        "url": "https://app.notion.com/p/felipejuan/Reposit-rio-BSI-2-0-2d71fedecab280bfb1d6e2a466724fb4"
+      }
+    },
+    {
       "id": "entidades-colegiado-representacao",
       "priority": 77,
       "title": "DASI, BTECH Jr., SINISTRA, GruPy-VCA, Colegiado e NDE",
@@ -4721,7 +4754,7 @@
       "exclude": [
         "\\b(?:instagram\\s+do\\s+dasi|contato\\s+do\\s+dasi|email\\s+do\\s+dasi)\\b"
       ],
-      "text": "🤝 **Entidades Estudantis, Comunidades Tech e Instâncias do BSI**\n\n**Entidades estudantis**\n- **DASI** (Diretório Acadêmico de SI): representação discente oficial (`@dasi.ifba`, Linktree, Estatuto 2026 no HUB e **Manual de Sobrevivência Universitária do DASI** para calouros)\n- **BTECH Jr.:** Empresa Júnior de Sistemas de Informação (`@btechjr`, Linktree no HUB)\n- **SINISTRA:** Atlética Acadêmica do curso (`@sinistraifba`, LinkMe no HUB)\n\n**Comunidades tech ligadas ao curso e campus**\n- **GruPy-VCA** (`@grupy_vca`): comunidade **Python** de Vitória da Conquista com encontros, minicursos e eventos (certificados no portal do campus)\n- **Coletivo Lovelace:** iniciativa voltada às mulheres na computação — https://linktr.ee/coletivo.lovelace\n- **ENAC IFBA:** `@enac.ifba`\n\n**Instâncias do curso**\n- **Colegiado do Curso** (Portaria 184/2025-DG + Regimento 2024): órgão consultivo e deliberativo presidido pela Coordenação, com docentes, área técnico-pedagógica e **2 representantes discentes** eleitos (mandato de 2 anos; delibera sobre quebra de pré-requisito, reintegração, ACP, TCC e regulamentos)\n- **NDE** (Portaria 083/2025-DG): **Núcleo Docente Estruturante**, responsável pelo acompanhamento e atualização do PPC\n\n**Pontuação no Barema (PPC 2024)**\n- DASI, Colegiado e BTECH Jr.: **15h/sem.** cada\n- Atlética SINISTRA: **3h/sem.**",
+      "text": "**Entidades Estudantis, Comunidades Tech e Instâncias do BSI**\n\n**Entidades estudantis**\n- **DASI** (Diretório Acadêmico de SI): representação discente oficial (`@dasi.ifba`, Linktree, Estatuto 2026 no HUB e **Manual de Sobrevivência Universitária do DASI** para calouros)\n- **BTECH Jr.:** Empresa Júnior de Sistemas de Informação (`@btechjr`, Linktree no HUB)\n- **SINISTRA:** Atlética Acadêmica do curso (`@sinistraifba`, LinkMe no HUB)\n\n**Comunidades tech ligadas ao curso e campus**\n- **GruPy-VCA** (`@grupy_vca`): comunidade **Python** de Vitória da Conquista com encontros, minicursos e eventos (certificados no portal do campus)\n- **Coletivo Lovelace:** iniciativa voltada às mulheres na computação — https://linktr.ee/coletivo.lovelace\n- **ENAC IFBA:** `@enac.ifba`\n\n**Instâncias do curso**\n- **Colegiado do Curso** (Portaria 184/2025-DG + Regimento 2024): órgão consultivo e deliberativo presidido pela Coordenação, com docentes, área técnico-pedagógica e **2 representantes discentes** eleitos (mandato de 2 anos; delibera sobre quebra de pré-requisito, reintegração, ACP, TCC e regulamentos)\n- **NDE** (Portaria 083/2025-DG): **Núcleo Docente Estruturante**, responsável pelo acompanhamento e atualização do PPC\n\n**Pontuação no Barema (PPC 2024)**\n- DASI, Colegiado e BTECH Jr.: **15h/sem.** cada\n- Atlética SINISTRA: **3h/sem.**",
       "actions": [
         {
           "label": "Instagram BTECH (@btechjr)",
@@ -4770,7 +4803,7 @@
         "\\b(?:ausencia\\s+docente|reposicao\\s+de\\s+aulas?|repor\\s+aulas?|professor\\s+faltou|docente\\s+faltou|falta\\s+de\\s+professor|norma\\s+de\\s+reposicao)\\b"
       ],
       "exclude": [],
-      "text": "📅 **Ausência Docente e Reposição de Aulas — IFBA**\nCONSUP Res. 178/2025\n\n**Ausências programadas (Art. 2º)**\n- Priorizam permuta de aulas com outro docente\n- Formulário entregue à Coordenação com **15 dias** de antecedência\n\n**Ausências não programadas (Art. 3º–4º)**\n- Justificativa em até **48 horas** úteis via Protocolo\n- A Coordenação divulga o planejamento à turma em até **48 horas**\n- Ao retornar, o docente tem **48 horas** para propor a reposição\n\n**Regra sobre reposições (Art. 4º §3º)**\n- Reposições combinadas diretamente com a turma **sem anuência da Coordenação não são válidas** e devem ser reprogramadas\n- Casos omissos são encaminhados à Direção de Ensino",
+      "text": "**Ausência Docente e Reposição de Aulas — IFBA**\nCONSUP Res. 178/2025\n\n**Ausências programadas (Art. 2º)**\n- Priorizam permuta de aulas com outro docente\n- Formulário entregue à Coordenação com **15 dias** de antecedência\n\n**Ausências não programadas (Art. 3º–4º)**\n- Justificativa em até **48 horas** úteis via Protocolo\n- A Coordenação divulga o planejamento à turma em até **48 horas**\n- Ao retornar, o docente tem **48 horas** para propor a reposição\n\n**Regra sobre reposições (Art. 4º §3º)**\n- Reposições combinadas diretamente com a turma **sem anuência da Coordenação não são válidas** e devem ser reprogramadas\n- Casos omissos são encaminhados à Direção de Ensino",
       "actions": [
         {
           "label": "Resolução CONSUP 178/2025 (PDF)",
@@ -4799,7 +4832,7 @@
       "exclude": [
         "\\b(?:como\\s+passar|passar\\s+em\\s+calculo|horario|horarios|sala|salas|email|provas?\\s+(?:passadas?|antigas?|anteriores?)|segunda\\s+chamada|trancar|trancamento|aproveitamento|reaproveitamento)\\b"
       ],
-      "text": "📐 **Materiais Gratuitos de Estudo — Matemática Discreta e Cálculo**\n\n**Matemática Discreta I e II (MDI / MDII)**\n- **Matemática Para Gente Grande (YouTube):** canal de videoaulas do Prof. Allan de Sousa Soares — https://youtube.com/c/matematicaparagentegrande\n\n**Revisão de Matemática Básica para Cálculo**\n- Tópicos-base mais usados: álgebra, funções, geometria analítica e trigonometria\n- **Khan Academy** (videoaulas, resumos e exercícios interativos gratuitos): https://www.khanacademy.org/\n- **Professor Ferretto (YouTube)** (playlists gratuitas de matemática básica e pré-cálculo): https://www.youtube.com/@professorferretto\n\n**Prática com avaliações anteriores**\n- Use também as pastas de **Provas e Atividades Passadas (Google Drive)** disponíveis no HUB",
+      "text": "**Materiais Gratuitos de Estudo — Matemática Discreta e Cálculo**\n\n**Matemática Discreta I e II (MDI / MDII)**\n- **Matemática Para Gente Grande (YouTube):** canal de videoaulas do Prof. Allan de Sousa Soares — https://youtube.com/c/matematicaparagentegrande\n\n**Revisão de Matemática Básica para Cálculo**\n- Tópicos-base mais usados: álgebra, funções, geometria analítica e trigonometria\n- **Khan Academy** (videoaulas, resumos e exercícios interativos gratuitos): https://www.khanacademy.org/\n- **Professor Ferretto (YouTube)** (playlists gratuitas de matemática básica e pré-cálculo): https://www.youtube.com/@professorferretto\n\n**Prática com avaliações anteriores**\n- Use também as pastas de **Provas e Atividades Passadas (Google Drive)** disponíveis no HUB",
       "actions": [
         {
           "label": "Matemática Para Gente Grande (YouTube)",
@@ -4847,7 +4880,7 @@
       "exclude": [
         "\\b(?:horario|horarios|sala|salas|professor|prof)\\b.*\\boptativa\\s+[acd]\\b"
       ],
-      "text": "🗺️ **Fluxograma, Optativas, Migração e Equivalência — BSI**\n\n**Fluxogramas interativos**\n- Compare disciplinas e pré-requisitos nas matrizes **PPC 2024** e **PPC 2017** pelo app **Fluxogramas** do HUB\n\n**Regras das Optativas (PPC 2024, p. 27–28)**\n- Carga exigida: **180 horas** (**3 optativas** de 60h / 4 créditos), ofertadas a partir do 7º semestre\n- Distribuídas em 3 grupos: Desenvolvimento, Infraestrutura e Gestão/Governança de TI\n- Escolha livre dentre as ofertadas pelo Colegiado: **não precisa dividir entre grupos** diferentes (basta não repetir a mesma disciplina)\n- Optativas extras (além do mínimo) podem pontuar no Barema: 15h cada, até 2 disciplinas\n\n**Optativas na prévia 2027.1**\n- **Optativa A** (7º semestre): Prof. Igor Luiz\n- **Optativa C** (8º semestre): Prof. Crescêncio\n- **Optativa D** (8º semestre): Profa. Viviane\n\n**Migração de matriz**\n- Consulte o **Regulamento de Migração Curricular** e o **Quadro de Equivalência (2010/2017 → 2024)** antes de abrir protocolo",
+      "text": "**Fluxograma, Optativas, Migração e Equivalência — BSI**\n\n**Fluxogramas interativos**\n- Compare disciplinas e pré-requisitos nas matrizes **PPC 2024** e **PPC 2017** pelo app **Fluxogramas** do HUB\n\n**Regras das Optativas (PPC 2024, p. 27–28)**\n- Carga exigida: **180 horas** (**3 optativas** de 60h / 4 créditos), ofertadas a partir do 7º semestre\n- Distribuídas em 3 grupos: Desenvolvimento, Infraestrutura e Gestão/Governança de TI\n- Escolha livre dentre as ofertadas pelo Colegiado: **não precisa dividir entre grupos** diferentes (basta não repetir a mesma disciplina)\n- Optativas extras (além do mínimo) podem pontuar no Barema: 15h cada, até 2 disciplinas\n\n**Optativas na prévia 2027.1**\n- **Optativa A** (7º semestre): Prof. Igor Luiz\n- **Optativa C** (8º semestre): Prof. Crescêncio\n- **Optativa D** (8º semestre): Profa. Viviane\n\n**Migração de matriz**\n- Consulte o **Regulamento de Migração Curricular** e o **Quadro de Equivalência (2010/2017 → 2024)** antes de abrir protocolo",
       "actions": [
         {
           "label": "Abrir Fluxogramas",
@@ -4888,7 +4921,7 @@
         "\\b(?:resetar|recuperar|trocar)\\s+(?:a\\s+)?(?:senha|acesso)\\b.*\\bsuap\\b"
       ],
       "exclude": [],
-      "text": "🖥️ **SUAP — Declarações, Histórico e Acesso**\n\n**Declarações e documentos**\n- Emita declaração/atestado de matrícula, comprovante de vínculo e histórico escolar diretamente em https://suap.ifba.edu.br/\n- Caminho no menu: _Ensino → Dados do Aluno / Documentos_ (onde também ficam o boletim e o status de pedidos de renovação)\n\n**Problema de acesso ou senha**\n- Use a recuperação de senha na página inicial do SUAP (https://suap.ifba.edu.br/)\n- Se a conta estiver bloqueada ou o e-mail desatualizado, procure a **CORES** pelo WhatsApp ou presencialmente informando matrícula e CPF\n\n**Google Classroom**\n- Códigos do Classroom são repassados pelos docentes no início do semestre (na prévia 2027.1 ainda não há códigos publicados)",
+      "text": "**SUAP — Declarações, Histórico e Acesso**\n\n**Declarações e documentos**\n- Emita declaração/atestado de matrícula, comprovante de vínculo e histórico escolar diretamente em https://suap.ifba.edu.br/\n- Caminho no menu: _Ensino → Dados do Aluno / Documentos_ (onde também ficam o boletim e o status de pedidos de renovação)\n\n**Problema de acesso ou senha**\n- Use a recuperação de senha na página inicial do SUAP (https://suap.ifba.edu.br/)\n- Se a conta estiver bloqueada ou o e-mail desatualizado, procure a **CORES** pelo WhatsApp ou presencialmente informando matrícula e CPF\n\n**Google Classroom**\n- Códigos do Classroom são repassados pelos docentes no início do semestre (na prévia 2027.1 ainda não há códigos publicados)",
       "actions": [
         {
           "label": "Abrir SUAP",
@@ -4917,7 +4950,7 @@
       "exclude": [
         "\\b(?:horario|horarios|sala|salas|professor|prof|aula|aulas|ext25|ext32|ext39|ext45)\\b"
       ],
-      "text": "🤝 **ACEX — Atividades Curriculares de Extensão**\nRegulamento BSI 2023\n\n**Como funcionam**\n- Componentes curriculares obrigatórios de extensão (`ACEX I`, `II`, `III` e `IV`), envolvendo obrigatoriamente a **comunidade externa**\n- Cada atividade de extensão pode ser contabilizada **uma única vez** para integralização das ACEX\n- Atividades feitas nas disciplinas de ACEX **não contam** como Atividades Complementares no Barema\n\n**Ofertas — 2027.1 (Prévia 16/12/2026)**\n_(Todas com 4 créditos, horário 16h40–18h20 e Sala: Não informada)_\n- **ACEX I** (`EXT25`): Prof. Andrique — Quarta e quinta-feira\n- **ACEX II** (`EXT32`): Prof. Cláudio — Quarta e quinta-feira\n- **ACEX III** (`EXT39`): Profa. Amanda — Segunda e terça-feira\n- **ACEX IV** (`EXT45`): Profa. Marcela e Prof. Pablo — Terça e sexta-feira",
+      "text": "**ACEX — Atividades Curriculares de Extensão**\nRegulamento BSI 2023\n\n**Como funcionam**\n- Componentes curriculares obrigatórios de extensão (`ACEX I`, `II`, `III` e `IV`), envolvendo obrigatoriamente a **comunidade externa**\n- Cada atividade de extensão pode ser contabilizada **uma única vez** para integralização das ACEX\n- Atividades feitas nas disciplinas de ACEX **não contam** como Atividades Complementares no Barema\n\n**Ofertas — 2027.1 (Prévia 16/12/2026)**\n_(Todas com 4 créditos, horário 16h40–18h20 e Sala: Não informada)_\n- **ACEX I** (`EXT25`): Prof. Andrique — Quarta e quinta-feira\n- **ACEX II** (`EXT32`): Prof. Cláudio — Quarta e quinta-feira\n- **ACEX III** (`EXT39`): Profa. Amanda — Segunda e terça-feira\n- **ACEX IV** (`EXT45`): Profa. Marcela e Prof. Pablo — Terça e sexta-feira",
       "actions": [
         {
           "label": "Regulamento ACEX BSI (PDF)",
@@ -4935,7 +4968,7 @@
       "options": [
         {
           "id": "acex-ver-horarios",
-          "label": "🕒 Ver horários de ACEX I–IV (2027.1)",
+          "label": "Ver horários de ACEX I–IV (2027.1)",
           "value": "Horários de ACEX I a IV",
           "kind": "choice"
         }
@@ -4957,7 +4990,7 @@
         "\\b(?:biblioteca|pergamum|emprestimo\\s+de\\s+livro|nada\\s+consta\\s+biblioteca|renovar\\s+livro)\\b"
       ],
       "exclude": [],
-      "text": "📚 **Biblioteca e Catálogo Pergamum — IFBA**\n\n- Consulte o acervo, disponibilidade de livros e renovações diretamente no **Catálogo Pergamum** do IFBA\n- **Atenção:** pendências na biblioteca bloqueiam a renovação de matrícula semestral (CONSEPE Res. 23/2019, Art. 75) e a emissão de _nada consta_ para colação de grau ou transferência",
+      "text": "**Biblioteca e Catálogo Pergamum — IFBA**\n\n- Consulte o acervo, disponibilidade de livros e renovações diretamente no **Catálogo Pergamum** do IFBA\n- **Atenção:** pendências na biblioteca bloqueiam a renovação de matrícula semestral (CONSEPE Res. 23/2019, Art. 75) e a emissão de _nada consta_ para colação de grau ou transferência",
       "actions": [
         {
           "label": "Abrir Pergamum IFBA",
@@ -4981,8 +5014,12 @@
       "exclude": [
         "\\b(?:segunda|terca|quarta|quinta|sexta|sabado|domingo|[1-8]\\s*(?:o|º)?\\s*semestre|semestre\\s*[1-8])\\b"
       ],
-      "text": "🕒 **Salas e Horários — BSI 2027.1 (Prévia 16/12/2026)**\n\nEstão carregadas **54 ofertas** (60 registros de aula) do **1º ao 8º semestre**. Todas as salas constam como **Não informada** nesta prévia.\n\n**Como consultar aqui**\n- Por semestre: _\"horários do 1º semestre 2027.1\"_, _\"horários do 7º semestre\"_\n- Por dia da semana: _\"aulas de sábado\"_, _\"aulas de segunda-feira\"_\n- Por disciplina ou código: _\"horário de IHM\"_, _\"horário de TCC I\"_, `SUP42`, `SISV34`\n- Por docente: _\"horários do professor Allan\"_, _\"professora Aline\"_\n\n⚠️ **Prévia 16/12/2026:** salas ainda não informadas; horários e salas podem sofrer ajustes antes do início das aulas.",
+      "text": "**Salas e Horários — BSI 2027.1 (Prévia 16/12/2026)**\n\nEstão carregadas **54 ofertas** (60 registros de aula) do **1º ao 8º semestre**. Todas as salas constam como **Não informada** nesta prévia.\n\n**Como consultar aqui**\n- Por semestre: _\"horários do 1º semestre 2027.1\"_, _\"horários do 7º semestre\"_\n- Por dia da semana: _\"aulas de sábado\"_, _\"aulas de segunda-feira\"_\n- Por disciplina ou código: _\"horário de IHM\"_, _\"horário de TCC I\"_, `SUP42`, `SISV34`\n- Por docente: _\"horários do professor Allan\"_, _\"professora Aline\"_\n\n⚠️ **Prévia 16/12/2026:** salas ainda não informadas; horários e salas podem sofrer ajustes antes do início das aulas.",
       "actions": [
+        {
+          "label": "Montador de Grade BSI",
+          "url": "apps/grade/"
+        },
         {
           "label": "Quadro de Horários BSI 2027.1 (Planilha)",
           "url": "https://ifbaedubr-my.sharepoint.com/:x:/g/personal/rodrigobonfim_ifba_edu_br/cQrc5EAKSjEqTohwO5S8ToSiEgUD14pGiVmOs8YInZq8QwJQdQ?rtime=zEjXM4Bc30g"
@@ -5007,5 +5044,237 @@
         }
       ]
     }
-  ]
+  ],
+  "prerequisites": {
+    "2017": {
+      "Algoritmos e Programação": [],
+      "Leitura e Produção de Gêneros Acadêmicos": [],
+      "Fundamentos de Sistemas de Informação": [],
+      "Matemática Discreta I": [],
+      "Introdução à Ciência da Computação": [],
+      "Inglês Instrumental": [],
+      "Linguagem de Programação I": [
+        "Algoritmos e Programação"
+      ],
+      "Organização e Arquitetura de Computadores": [],
+      "Computador, Ética e Sociedade": [],
+      "Matemática Discreta II": [
+        "Matemática Discreta I"
+      ],
+      "Cálculo Diferencial Aplicado à Computação": [
+        "Matemática Discreta I"
+      ],
+      "Administração": [],
+      "Linguagem de Programação II": [
+        "Linguagem de Programação I"
+      ],
+      "Estruturas de Dados": [
+        "Linguagem de Programação I"
+      ],
+      "Sistemas Operacionais": [
+        "Organização e Arquitetura de Computadores"
+      ],
+      "Probabilidade e Estatística": [],
+      "Direito e Legislação em Informática": [],
+      "Organizações, Sistemas e Métodos": [],
+      "Metodologia da Pesquisa Científica": [],
+      "Análise e Modelagem de Sistemas": [
+        "Linguagem de Programação II"
+      ],
+      "Banco de Dados I": [
+        "Linguagem de Programação I"
+      ],
+      "Redes de Computadores": [
+        "Sistemas Operacionais"
+      ],
+      "Paradigmas de Linguagens de Programação": [
+        "Linguagem de Programação II"
+      ],
+      "Empreendedorismo": [],
+      "Programação Web": [
+        "Linguagem de Programação II",
+        "Banco de Dados I"
+      ],
+      "Processo de Desenvolvimento de Software": [
+        "Análise e Modelagem de Sistemas"
+      ],
+      "Banco de Dados II": [
+        "Linguagem de Programação II",
+        "Banco de Dados I"
+      ],
+      "Projeto e Administração de Redes": [
+        "Redes de Computadores"
+      ],
+      "Complexidade de Algoritmos": [
+        "Cálculo Diferencial Aplicado à Computação",
+        "Estruturas de Dados"
+      ],
+      "Economia": [],
+      "Inteligência Artificial": [
+        "Matemática Discreta II"
+      ],
+      "Contabilidade Geral e Custos": [],
+      "Engenharia de Software": [
+        "Processo de Desenvolvimento de Software"
+      ],
+      "Segurança e Auditoria de Sistemas": [
+        "Redes de Computadores",
+        "Banco de Dados II"
+      ],
+      "Sistemas Distribuídos": [
+        "Redes de Computadores"
+      ],
+      "Optativa A": [],
+      "Qualidade de Software": [
+        "Engenharia de Software"
+      ],
+      "Trabalho de Conclusão de Curso I": [],
+      "Interface Homem-Máquina": [
+        "Engenharia de Software"
+      ],
+      "Estágio Supervisionado": [],
+      "Gestão de Projetos": [
+        "Engenharia de Software"
+      ],
+      "Optativa B": [],
+      "Gestão e Governança de TI": [
+        "Fundamentos de Sistemas de Informação",
+        "Organizações, Sistemas e Métodos"
+      ],
+      "Meio Ambiente": [],
+      "Trabalho de Conclusão de Curso II": [
+        "Trabalho de Conclusão de Curso I"
+      ],
+      "Sistemas de Apoio a Decisão": [
+        "Fundamentos de Sistemas de Informação"
+      ],
+      "Optativa C": [],
+      "Optativa D": []
+    },
+    "2024": {
+      "Algoritmos e Programação": [],
+      "Leitura e Produção de Gêneros Acadêmicos": [],
+      "Fundamentos de Sistemas de Informação": [],
+      "Matemática Discreta I": [],
+      "Introdução à Ciência da Computação": [],
+      "Inglês Aplicado à Computação": [],
+      "Linguagem de Programação I": [
+        "Algoritmos e Programação"
+      ],
+      "Organização e Arquitetura de Computadores": [],
+      "Computador, Ética e Sociedade": [],
+      "Matemática Discreta II": [
+        "Matemática Discreta I"
+      ],
+      "Cálculo Diferencial Aplicado à Computação": [
+        "Matemática Discreta I"
+      ],
+      "Administração": [],
+      "Linguagem de Programação II": [
+        "Linguagem de Programação I"
+      ],
+      "Estruturas de Dados": [
+        "Linguagem de Programação I"
+      ],
+      "Sistemas Operacionais": [
+        "Organização e Arquitetura de Computadores"
+      ],
+      "Probabilidade e Estatística": [],
+      "Direito Cibernético": [],
+      "Organização, Sistemas e Métodos": [
+        "Administração"
+      ],
+      "Metodologia da Pesquisa Científica": [],
+      "Análise e Modelagem de Sistemas": [
+        "Linguagem de Programação II"
+      ],
+      "Banco de Dados I": [
+        "Linguagem de Programação I"
+      ],
+      "Redes de Computadores": [
+        "Sistemas Operacionais"
+      ],
+      "Programação Web I": [
+        "Linguagem de Programação II"
+      ],
+      "Empreendedorismo": [
+        "Administração"
+      ],
+      "Atividades Curriculares de Extensão I": [],
+      "Processo de Desenvolvimento de Software": [
+        "Análise e Modelagem de Sistemas"
+      ],
+      "Complexidade de Algoritmos": [
+        "Cálculo Diferencial Aplicado à Computação",
+        "Estruturas de Dados"
+      ],
+      "Banco de Dados II": [
+        "Banco de Dados I",
+        "Linguagem de Programação II"
+      ],
+      "Projeto e Administração de Redes": [
+        "Redes de Computadores"
+      ],
+      "Programação Web II": [
+        "Banco de Dados I",
+        "Programação Web I"
+      ],
+      "Economia": [],
+      "Atividades Curriculares de Extensão II": [
+        "Atividades Curriculares de Extensão I"
+      ],
+      "Inteligência Artificial": [
+        "Linguagem de Programação II",
+        "Matemática Discreta II"
+      ],
+      "Programação para Dispositivos Móveis": [
+        "Processo de Desenvolvimento de Software"
+      ],
+      "Engenharia de Software": [
+        "Processo de Desenvolvimento de Software"
+      ],
+      "Sistemas Distribuídos": [
+        "Redes de Computadores"
+      ],
+      "Segurança da Informação": [
+        "Banco de Dados I",
+        "Redes de Computadores"
+      ],
+      "Gestão de Projetos": [
+        "Administração",
+        "Processo de Desenvolvimento de Software"
+      ],
+      "Atividades Curriculares de Extensão III": [
+        "Atividades Curriculares de Extensão II"
+      ],
+      "Desenvolvimento Distribuído na Internet": [
+        "Processo de Desenvolvimento de Software",
+        "Sistemas Distribuídos"
+      ],
+      "Qualidade de Software": [
+        "Engenharia de Software"
+      ],
+      "Trabalho de Conclusão de Curso I": [],
+      "Interface Homem-Máquina": [
+        "Engenharia de Software"
+      ],
+      "Sistemas de Apoio à Decisão": [
+        "Gestão de Projetos"
+      ],
+      "Atividades Curriculares de Extensão IV": [
+        "Atividades Curriculares de Extensão III"
+      ],
+      "Optativa A": [],
+      "Meio Ambiente": [],
+      "Gestão e Governança de TI": [
+        "Gestão de Projetos",
+        "Segurança da Informação"
+      ],
+      "Trabalho de Conclusão de Curso II": [
+        "Trabalho de Conclusão de Curso I"
+      ],
+      "Optativa B": [],
+      "Optativa C": []
+    }
+  }
 }

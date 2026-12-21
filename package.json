@@ -5,7 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "wrangler dev",
-    "deploy": "wrangler deploy",
+    "verify": "node --check src/index.js && node scripts/verify_assistente_golden.mjs --worker-only --worker-dir . --spec scripts/assistente-golden-prompts.json",
+    "test": "npm run verify",
+    "verify:live": "node scripts/verify_assistente_golden.mjs --live --spec scripts/assistente-golden-prompts.json",
+    "predeploy": "npm run verify",
+    "deploy": "wrangler deploy && echo 'Worker publicado. Rode npm run verify:live para validar em producao.'",
     "logs": "wrangler d1 execute hub-assistente-db --remote --command \"SELECT id, created_at, intent, message FROM query_logs ORDER BY id DESC LIMIT 30;\""
   },
   "devDependencies": {

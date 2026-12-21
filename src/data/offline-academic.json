@@ -4112,11 +4112,15 @@
         "\\b(?:doacao\\s+de\\s+sangue|alura|udemy|dio|curso\\s+online|optativa\\s+extra)\\b.*\\b(?:horas?\\s+complementares?|atividades?\\s+complementares?|barema|conta\\s+como\\s+hora)\\b"
       ],
       "exclude": [],
-      "text": "🎓 *Barema e Atividades Complementares — BSI (Regulamentos 2024)*\n\n• *Carga horária obrigatória:*\n  – **PPC 2024:** **110 horas**, pontuando em no mínimo **3 das 7 categorias** (atividades feitas nas disciplinas de **ACEX I–IV não contam**, Art. 11 §2º).\n  – **Matrizes 2010–2017:** **200 horas**, também em no mínimo **3 das 7 categorias**.\n• *Quando e para onde enviar:* a validação só pode ser solicitada após cumprir com aprovação ao menos **60% da carga horária total do curso** (Art. 3º §2º). Encaminhe a **planilha do Barema preenchida** junto com os documentos comprobatórios à **CAAC** (Comissão de Avaliação de Atividades Complementares) pelo e-mail **`caac.bsi.vdc@ifba.edu.br`** (também usado para dúvidas; recurso em até **15 dias letivos**, Art. 18–19).\n• *Exemplos que pontuam (PPC 2024):* estágio não obrigatório, cursos de capacitação (inclusive plataformas digitais como Alura, DIO, Udemy — até 30h), monitoria, pesquisa, empresa júnior (BTECH), DASI, Colegiado, Atlética, doação de sangue e optativas extras (com histórico do SUAP). Use o simulador **Barema** no HUB para conferir tetos e documentos de cada item.",
+      "text": "🎓 *Barema e Atividades Complementares — BSI (Regulamentos 2024)*\n\n• *Carga horária obrigatória:*\n  – **PPC 2024:** **110 horas**, pontuando em no mínimo **3 das 7 categorias** (atividades feitas nas disciplinas de **ACEX I–IV não contam**, Art. 11 §2º).\n  – **Matrizes 2010–2017:** **200 horas**, também em no mínimo **3 das 7 categorias**.\n• *Certificados de eventos do campus:* certificados da Week-IT, SACTEC, GruPy-VCA e minicursos podem ser emitidos no portal `http://certificados.conquista.ifba.edu.br/`.\n• *Quando e para onde enviar:* a validação só pode ser solicitada após cumprir com aprovação ao menos **60% da carga horária total do curso** (Art. 3º §2º). Encaminhe a **planilha do Barema preenchida** junto com os documentos comprobatórios à **CAAC** (Comissão de Avaliação de Atividades Complementares) pelo e-mail **`caac.bsi.vdc@ifba.edu.br`** (também usado para dúvidas; recurso em até **15 dias letivos**, Art. 18–19).\n• *Exemplos que pontuam (PPC 2024):* estágio não obrigatório, cursos de capacitação (inclusive plataformas digitais como Alura, DIO, Udemy — até 30h), monitoria, pesquisa, empresa júnior (BTECH), DASI, Colegiado, Atlética, doação de sangue e optativas extras (com histórico do SUAP). Use o simulador **Barema** no HUB para conferir tetos e documentos de cada item.",
       "actions": [
         {
           "label": "Abrir Barema (Simulador)",
           "url": "apps/barema/"
+        },
+        {
+          "label": "Emitir Certificados de Eventos",
+          "url": "http://certificados.conquista.ifba.edu.br/"
         },
         {
           "label": "E-mail da CAAC",
@@ -4207,6 +4211,67 @@
       "source": {
         "title": "Acervo de Provas Passadas + PPCs oficiais do BSI",
         "url": "https://drive.google.com/drive/folders/1WC7rQ6et4OiSq_4eZ9rLbKqGNeUm37dA"
+      }
+    },
+    {
+      "id": "certificados-eventos",
+      "priority": 87,
+      "title": "Certificados de Eventos — IFBA Vitória da Conquista",
+      "subject": "Certificados de eventos do campus",
+      "patterns": [
+        "\\b(?:certificados?\\s+(?:de|do|da|dos|das)\\s+(?:eventos?|week\\s*it|sactec|grupy(?:\\s*vca)?|minicursos?|palestras?|participacao|ifba|campus)|portal\\s+(?:de|dos?)\\s+certificados?|site\\s+(?:de|dos?)\\s+certificados?|emissao\\s+(?:de|dos?)\\s+certificados?|certificados\\s+conquista)\\b",
+        "\\b(?:emitir|baixar|pegar|tirar|ver|achar|encontrar|link\\s+d[oe]s?)\\b.*\\bcertificados?\\b",
+        "^(?:certificados?|certificados?\\s+ifba|certificados?\\s+eventos?)$"
+      ],
+      "exclude": [
+        "\\b(?:barema|horas?\\s+complementar(?:es)?|atividades?\\s+complementar(?:es)?|caac|validar\\s+certificados?|enviar\\s+certificados?)\\b"
+      ],
+      "text": "🏅 *Certificados de Eventos — IFBA Vitória da Conquista*\n\n• *Onde emitir:* acesse o portal oficial de certificados do campus em `http://certificados.conquista.ifba.edu.br/` para baixar certificados de eventos como **Week-IT**, **SACTEC**, **GruPy-VCA**, minicursos e palestras.\n• *Dica para horas complementares:* guarde os PDFs emitidos para somar no simulador **Barema** do HUB e enviar posteriormente à **CAAC** (`caac.bsi.vdc@ifba.edu.br`) quando atingir ao menos **60% do curso**.",
+      "actions": [
+        {
+          "label": "Portal de Certificados (IFBA VCA)",
+          "url": "http://certificados.conquista.ifba.edu.br/"
+        },
+        {
+          "label": "Abrir Barema (Simulador)",
+          "url": "apps/barema/"
+        },
+        {
+          "label": "E-mail da CAAC",
+          "url": "mailto:caac.bsi.vdc@ifba.edu.br"
+        }
+      ],
+      "source": {
+        "title": "Portal de Certificados — IFBA Vitória da Conquista",
+        "url": "http://certificados.conquista.ifba.edu.br/"
+      }
+    },
+    {
+      "id": "email-institucional-beneficios",
+      "priority": 86,
+      "title": "E-mail institucional (@ifba.edu.br) e benefícios estudantis",
+      "subject": "E-mail institucional e benefícios estudantis",
+      "patterns": [
+        "\\b(?:email\\s+institucional|e\\s+mail\\s+institucional|conta\\s+institucional|email\\s+do\\s+ifba|e\\s+mail\\s+do\\s+ifba|beneficios?\\s+(?:do\\s+email|estudantis?|de\\s+estudante)|vantagens?\\s+do\\s+email)\\b",
+        "\\b(?:github\\s+(?:student|education|pack)|jetbrains|office\\s*365|microsoft\\s*365|pacote\\s+office|azure\\s+for\\s+students|canva\\s+(?:pro|education)|figma\\s+education|notion\\s+education|eduroam|wi\\s*fi\\s+do\\s+ifba|wifi\\s+do\\s+ifba)\\b"
+      ],
+      "exclude": [
+        "\\b(?:nao\\s+consigo\\s+entrar\\s+no\\s+suap|esqueci\\s+a\\s+senha\\s+do\\s+suap|recuperar\\s+senha\\s+suap|declaracao\\s+de\\s+matricula|historico\\s+escolar)\\b"
+      ],
+      "text": "📧 *E-mail Institucional (`@ifba.edu.br`) e Benefícios Estudantis*\n\n• *Formato padrão:* o e-mail institucional discente segue o padrão `<sua_matricula>@ifba.edu.br`, usado no Google Classroom, Google Workspace e comunicações oficiais.\n• *Senha / recuperação:* caso precise resetar a senha do e-mail institucional, abra um chamado pelo **SUAP** (ou procure a **CORES** se também estiver sem acesso ao SUAP).\n• *Benefícios estudantis que você pode solicitar com o `@ifba.edu.br` (sujeitos à verificação vigente de cada plataforma):*\n  – **GitHub Student Developer Pack:** GitHub Copilot, ferramentas dev, domínios e créditos em nuvem;\n  – **JetBrains Educational Licenses:** acesso gratuito às IDEs profissionais (IntelliJ IDEA, PyCharm, WebStorm, DataGrip etc.);\n  – **Microsoft 365 Education & Azure for Students:** ferramentas Office acadêmicas e créditos de nuvem sem cartão;\n  – **Figma Education, Notion Education e descontos estudantis** em plataformas de design/software e serviços parceiros;\n  – **Google Workspace institucional:** Drive, Docs, Meet e Classroom vinculados à conta do IFBA.\n• *Dica:* mantenha seu comprovante/declaração de matrícula do **SUAP** em mãos, pois algumas plataformas pedem o PDF da declaração além do e-mail `@ifba.edu.br`.",
+      "actions": [
+        {
+          "label": "Abrir SUAP",
+          "url": "https://suap.ifba.edu.br/"
+        },
+        {
+          "label": "WhatsApp CORES",
+          "url": "https://wa.me/5577999299331"
+        }
+      ],
+      "source": {
+        "title": "Conta institucional IFBA e SUAP",
+        "url": "https://suap.ifba.edu.br/"
       }
     },
     {
@@ -4379,12 +4444,45 @@
       }
     },
     {
+      "id": "rotina-onibus-campus",
+      "priority": 79,
+      "title": "Ônibus (Vodebuzu), Transporte e Rotina do Campus",
+      "subject": "Ônibus, transporte e rotina do campus",
+      "patterns": [
+        "\\b(?:onibus|buzu|busao|vodebuzu|integracao\\s+de\\s+onibus|linhas?\\s+de\\s+onibus|transporte\\s+publico|ponto\\s+de\\s+onibus|passe\\s+estudantil|cartao\\s+de\\s+onibus)\\b",
+        "\\b(?:carteirinha(?:\\s+estudantil|\\s+de\\s+estudante)?|\\bdne\\b|meia\\s+entrada|refeitorio|cantina|\\bru\\b|catraca|biometria|digital\\s+na\\s+catraca)\\b"
+      ],
+      "exclude": [
+        "\\b(?:auxilio\\s+transporte|auxilio\\s+alimentacao|paae|bolsa\\s+estudo)\\b"
+      ],
+      "text": "🚌 *Ônibus (Vodebuzu) e Rotina no Campus — IFBA Vitória da Conquista*\n\n• *Ônibus, linhas e integração:* consulte itinerários, horários e regras de integração do transporte público de Vitória da Conquista no portal oficial **Vodebuzu** (`https://vodebuzu.pmvc.ba.gov.br/`). Atenção: use sempre o site oficial — a Prefeitura já alertou sobre aplicativos não oficiais com esse nome.\n• *Recarga do passe estudantil:* faça a recarga com antecedência, pois o crédito pode levar tempo até compensar na catraca do ônibus.\n• *Declaração para passe estudantil, carteirinha/DNE e meia-entrada:* emita sua **Declaração de Matrícula** diretamente no **SUAP**.\n• *Refeitório, cantina e catraca:* beneficiários do **Auxílio Alimentação (PAAE)** têm direito a uma refeição diária no refeitório; para cadastro de acesso/regularização cadastral presencial, procure a **CORES** e acompanhe comunicados oficiais do campus no acervo do HUB.",
+      "actions": [
+        {
+          "label": "Vodebuzu — Ônibus (PMVC)",
+          "url": "https://vodebuzu.pmvc.ba.gov.br/"
+        },
+        {
+          "label": "Abrir SUAP",
+          "url": "https://suap.ifba.edu.br/"
+        },
+        {
+          "label": "WhatsApp CORES",
+          "url": "https://wa.me/5577999299331"
+        }
+      ],
+      "source": {
+        "title": "Portal oficial Vodebuzu (PMVC) e canais do HUB",
+        "url": "https://vodebuzu.pmvc.ba.gov.br/"
+      }
+    },
+    {
       "id": "protocolo-setores",
       "priority": 78,
       "title": "Protocolo, SEI, Coordenação, CORES, Setores e DASI",
       "subject": "Protocolo e contatos dos setores",
       "patterns": [
-        "\\b(?:protocolo|requerimento|abrir\\s+processo|processo\\s+sei|pesquisa\\s+publica\\s+sei|consulta\\s+publica\\s+sei|sei\\s+ifba|contatos?\\s+dos?\\s+setores?|falar\\s+com\\s+(?:um\\s+)?setor)\\b",
+        "\\b(?:protocolo|protocolar|requerimento|abrir\\s+processo|processo\\s+sei|pesquisa\\s+publica\\s+sei|consulta\\s+publica\\s+sei|sei\\s+ifba|contatos?\\s+dos?\\s+setores?|falar\\s+com\\s+(?:um\\s+)?setor)\\b",
+        "\\b(?:link|formulario|forms|qr\\s*code|site|pagina|onde|como|abrir|enviar|mandar|fazer|preciso)\\b.*\\b(?:protocolo|protocolar|requerimento)\\b",
         "\\b(?:acompanhar|consultar|andamento|status|numero)\\b.*\\b(?:processo|protocolo|requerimento)\\b",
         "\\b(?:whatsapp|contato|email|e\\s+mail|telefone|ramal|instagram)\\b.*\\b(?:cores|coordenacao|coordenador|caens|secretaria|dasi|servico\\s+social|curso|bsi\\s+vdc)\\b",
         "\\b(?:quem\\s+e\\s+o\\s+coordenador|coordenador\\s+do\\s+curso|contato\\s+d[ao]\\s+secretaria|secretaria\\s+academica|diretorio\\s+academico|dasi)\\b"
@@ -4392,11 +4490,15 @@
       "exclude": [
         "\\b(?:segunda\\s+chamada|guarda\\s+religiosa|trancamento|estagio\\s+obrigatorio|estatuto\\s+do\\s+dasi|o\\s+que\\s+e\\s+(?:o\\s+)?dasi)\\b"
       ],
-      "text": "🏛️ *Protocolo, SEI, Coordenação, Setores e DASI — IFBA Vitória da Conquista*\n\n• *Coordenação de BSI:* Prof. Cláudio Rodolfo Sousa de Oliveira · `csi.vdc@ifba.edu.br` · ramal 1261 · Instagram do curso `@bsi.vdc`\n• *Protocolo e acompanhamento no SEI:* formalize requerimentos pelo formulário de Protocolo, guarde o comprovante, solicite o número do processo ao Setor de Protocolo e acompanhe na **Pesquisa Pública do SEI IFBA**.\n• *CORES (Secretaria / Registros Escolares — matrícula, histórico, diplomas):* WhatsApp abaixo\n• *CAENS (Estágios / apoio ao ensino):* WhatsApp e página de estágios abaixo\n• *CAPNE (Acessibilidade / necessidades específicas):* WhatsApp `https://wa.me/5577998447168`\n• *CAAC (Atividades Complementares):* `caac.bsi.vdc@ifba.edu.br`\n• *Serviço Social (PAAE / auxílios):* `servicosocial.ifba@gmail.com`\n• *DASI (Diretório Acadêmico de SI):* Instagram `@dasi.ifba` · Linktree no HUB",
+      "text": "📝 *Protocolo, SEI, Coordenação, CORES e Setores — IFBA Vitória da Conquista*\n\n• *Abrir Protocolo (Formulário oficial):* use o botão **Abrir Protocolo** abaixo (`https://docs.google.com/forms/d/e/1FAIpQLSfLEx2SPGF76TRT7I31dQ8ZR3N8k038rKTqti36rOpWCVjynQ/viewform?pli=1`), anexe comprovantes em PDF quando necessário e guarde o comprovante de envio.\n• *Orientações e acompanhamento no SEI:* confira a página oficial do Protocolo do campus e, com o número do processo (solicitado ao Setor de Protocolo), acompanhe o andamento na **Pesquisa Pública do SEI IFBA**.\n• *Coordenação de BSI:* Prof. **Leonardo Barreto Campos** · `csi.vdc@ifba.edu.br` · ramal 1261 · Instagram do curso `@bsi.vdc`\n• *CORES (Secretaria / Registros Escolares — matrícula, histórico, diplomas):* WhatsApp abaixo\n• *CAENS (Estágios / apoio ao ensino):* WhatsApp e página de estágios abaixo\n• *CAPNE (Acessibilidade / necessidades específicas):* WhatsApp `https://wa.me/5577998447168`\n• *CAAC (Atividades Complementares):* `caac.bsi.vdc@ifba.edu.br`\n• *Serviço Social (PAAE / auxílios):* `servicosocial.ifba@gmail.com`\n• *DASI (Diretório Acadêmico de SI):* Instagram `@dasi.ifba` · Linktree no HUB",
       "actions": [
         {
-          "label": "Abrir Protocolo",
+          "label": "Abrir Protocolo (Formulário)",
           "url": "https://docs.google.com/forms/d/e/1FAIpQLSfLEx2SPGF76TRT7I31dQ8ZR3N8k038rKTqti36rOpWCVjynQ/viewform?pli=1"
+        },
+        {
+          "label": "Página do Protocolo (IFBA)",
+          "url": "https://portal.ifba.edu.br/conquista/capas-e-paginas-administrativo/protocolo"
         },
         {
           "label": "Pesquisa Pública SEI",
@@ -4420,23 +4522,23 @@
         }
       ],
       "source": {
-        "title": "Canais oficiais e guia de setores do HUB SI",
-        "url": "index.html#onde-resolvo"
+        "title": "Protocolo, SEI e canais oficiais do HUB SI",
+        "url": "https://portal.ifba.edu.br/conquista/capas-e-paginas-administrativo/protocolo"
       }
     },
     {
       "id": "entidades-colegiado-representacao",
       "priority": 77,
-      "title": "DASI, BTECH Jr., SINISTRA, Colegiado e NDE",
-      "subject": "Entidades estudantis, Colegiado e NDE",
+      "title": "DASI, BTECH Jr., SINISTRA, GruPy-VCA, Colegiado e NDE",
+      "subject": "Entidades, comunidades, Colegiado e NDE",
       "patterns": [
-        "\\b(?:btech|b\\s+tech|empresa\\s+junior|sinistra|atletica(?:\\s+academica)?|entidades?\\s+estudantis?)\\b",
+        "\\b(?:btech|b\\s+tech|empresa\\s+junior|sinistra|atletica(?:\\s+academica)?|grupy(?:\\s*vca)?|comunidade\\s+python|grupo\\s+python|coletivo\\s+lovelace|lovelace|\\benac\\b|entidades?\\s+estudantis?|comunidades?\\s+(?:tech|de\\s+tecnologia|do\\s+curso))\\b",
         "\\b(?:colegiado(?:\\s+do\\s+curso)?|representante\\s+discente|representacao\\s+discente|nucleo\\s+docente\\s+estruturante|\\bnde\\b|estatuto\\s+do\\s+dasi|o\\s+que\\s+e\\s+(?:o\\s+)?dasi)\\b"
       ],
       "exclude": [
         "\\b(?:instagram\\s+do\\s+dasi|contato\\s+do\\s+dasi|email\\s+do\\s+dasi)\\b"
       ],
-      "text": "🤝 *Entidades Estudantis e Instâncias do BSI — IFBA VCA*\n\n• *DASI (Diretório Acadêmico de SI):* representação discente oficial do curso (`@dasi.ifba`, Linktree e Estatuto 2026 no HUB).\n• *BTECH Jr.:* Empresa Júnior de Sistemas de Informação (`@btechjr`, Linktree abaixo).\n• *SINISTRA:* Atlética Acadêmica do curso (`@sinistraifba`, LinkMe no HUB).\n• *Colegiado do Curso (Portaria 184/2025-DG + Regimento 2024):* órgão consultivo e deliberativo presidido pela Coordenação, com docentes, área técnico-pedagógica e **2 representantes discentes** eleitos (mandato de 2 anos; delibera sobre quebra de pré-requisito, reintegração, ACP, TCC e regulamentos).\n• *NDE (Portaria 083/2025-DG):* Núcleo Docente Estruturante, responsável pelo acompanhamento e atualização do PPC.\n• *Pontuação no Barema (PPC 2024):* participação no DASI (15h/sem.), Colegiado (15h/sem.), Empresa Júnior/BTECH (15h/sem.) e Atlética/SINISTRA (3h/sem.) conta como Atividade Complementar.",
+      "text": "🤝 *Entidades Estudantis, Comunidades Tech e Instâncias do BSI — IFBA VCA*\n\n• *DASI (Diretório Acadêmico de SI):* representação discente oficial do curso (`@dasi.ifba`, Linktree e Estatuto 2026 no HUB).\n• *BTECH Jr.:* Empresa Júnior de Sistemas de Informação (`@btechjr`, Linktree no HUB).\n• *SINISTRA:* Atlética Acadêmica do curso (`@sinistraifba`, LinkMe no HUB).\n• *Comunidades tech ligadas ao curso/campus:*\n  – **GruPy-VCA** (`@grupy_vca`): comunidade Python de Vitória da Conquista, com encontros, minicursos e eventos (com certificados emitidos no portal do campus);\n  – **Coletivo Lovelace** (`linktr.ee/coletivo.lovelace`): iniciativa voltada às mulheres na computação;\n  – **ENAC IFBA** (`@enac.ifba`).\n• *Colegiado do Curso (Portaria 184/2025-DG + Regimento 2024):* órgão consultivo e deliberativo presidido pela Coordenação, com docentes, área técnico-pedagógica e **2 representantes discentes** eleitos (mandato de 2 anos; delibera sobre quebra de pré-requisito, reintegração, ACP, TCC e regulamentos).\n• *NDE (Portaria 083/2025-DG):* Núcleo Docente Estruturante, responsável pelo acompanhamento e atualização do PPC.\n• *Pontuação no Barema (PPC 2024):* atuação no DASI (15h/sem.), Colegiado (15h/sem.), Empresa Júnior/BTECH (15h/sem.) e Atlética/SINISTRA (3h/sem.) conta como Atividade Complementar.",
       "actions": [
         {
           "label": "Instagram BTECH (@btechjr)",
@@ -4445,6 +4547,14 @@
         {
           "label": "Instagram SINISTRA (@sinistraifba)",
           "url": "https://www.instagram.com/sinistraifba/"
+        },
+        {
+          "label": "Instagram GruPy-VCA (@grupy_vca)",
+          "url": "https://www.instagram.com/grupy_vca/"
+        },
+        {
+          "label": "Coletivo Lovelace",
+          "url": "https://linktr.ee/coletivo.lovelace"
         },
         {
           "label": "Linktree DASI",
@@ -4532,8 +4642,7 @@
       "subject": "SUAP — declarações e acesso",
       "patterns": [
         "\\b(?:nao\\s+consigo\\s+entrar\\s+no\\s+suap|problema\\s+de\\s+acesso\\s+ao\\s+suap|esqueci\\s+a\\s+senha\\s+do\\s+suap|recuperar\\s+senha\\s+suap|acesso\\s+ao\\s+suap|declaracao\\s+de\\s+matricula|declaracao\\s+de\\s+vinculo|atestado\\s+de\\s+matricula|comprovante\\s+de\\s+matricula|comprovante\\s+de\\s+vinculo|historico\\s+escolar|historico\\s+academico|emitir\\s+declaracao|boletim\\s+suap)\\b",
-        "\\b(?:resetar|recuperar|trocar)\\s+(?:a\\s+)?(?:senha|acesso)\\b.*\\b(?:suap|email\\s+institucional|e\\s+mail\\s+institucional)\\b",
-        "\\b(?:email\\s+institucional|e\\s+mail\\s+institucional|wifi|wi\\s*fi|eduroam)\\b.*\\b(?:como|acesso|senha|configurar|pedir|resetar)\\b"
+        "\\b(?:resetar|recuperar|trocar)\\s+(?:a\\s+)?(?:senha|acesso)\\b.*\\bsuap\\b"
       ],
       "exclude": [],
       "text": "🖥️ *SUAP — Declarações, Histórico e Problema de acesso ao SUAP*\n\n• *Declarações e histórico:* declaração/atestado de matrícula, comprovante de vínculo e histórico escolar são emitidos diretamente no **SUAP** (menu *Ensino → Dados do Aluno / Documentos*), onde também ficam o boletim e o status de pedidos de renovação de matrícula.\n• *Problema de acesso ao SUAP / senha:* use a recuperação de senha em `suap.ifba.edu.br`. Se a conta estiver bloqueada ou o e-mail desatualizado, procure a **CORES** pelo WhatsApp ou presencialmente informando matrícula e CPF.\n• *Classroom / e-mail institucional:* códigos do Google Classroom são repassados pelos docentes no início do semestre (na prévia 2027.1 ainda não há códigos publicados).",

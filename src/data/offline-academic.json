@@ -4017,6 +4017,12 @@
           "url": "apps/calendario/",
           "kind": "app"
         }
+      ],
+      "sources": [
+        {
+          "title": "Montador de Protocolos & Requerimentos (HUB)",
+          "url": "apps/protocolos/"
+        }
       ]
     },
     {
@@ -4560,6 +4566,16 @@
           "url": "documents/05_normas_ifba/ifba_consepe_resolucao-023-2019_normas-academicas-ensino-superior.pdf",
           "kind": "document"
         }
+      ],
+      "sources": [
+        {
+          "title": "Montador de Grade BSI 2027.1 (HUB)",
+          "url": "apps/grade/"
+        },
+        {
+          "title": "Quebra de Pré-requisito — Requerimento pronto (HUB)",
+          "url": "apps/protocolos/#quebra-requisito"
+        }
       ]
     },
     {
@@ -4649,6 +4665,12 @@
           "title": "Formulário Oficial de Protocolo",
           "url": "https://docs.google.com/forms/d/e/1FAIpQLSfLEx2SPGF76TRT7I31dQ8ZR3N8k038rKTqti36rOpWCVjynQ/viewform?pli=1",
           "kind": "link"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Montador de Protocolos & Requerimentos (HUB)",
+          "url": "apps/protocolos/"
         }
       ]
     },
@@ -4977,7 +4999,13 @@
       "source": {
         "title": "Quadro de Horários BSI 2027.1",
         "url": "https://ifbaedubr-my.sharepoint.com/:x:/g/personal/rodrigobonfim_ifba_edu_br/cQrc5EAKSjEqTohwO5S8ToSiEgUD14pGiVmOs8YInZq8QwJQdQ?rtime=zEjXM4Bc30g"
-      }
+      },
+      "sources": [
+        {
+          "title": "Montador de Grade BSI 2027.1 (HUB)",
+          "url": "apps/grade/"
+        }
+      ]
     }
   ]
 }

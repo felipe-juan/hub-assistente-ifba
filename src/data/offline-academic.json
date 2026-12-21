@@ -4730,7 +4730,7 @@
       "exclude": [
         "\\b(?:notion\\s+education|email\\s+institucional|beneficios?|manual\\s+(?:de\\s+)?sobrevivencia|manual\\s+do\\s+dasi|guia\\s+do\\s+dasi)\\b"
       ],
-      "text": "**Repositório BSI 2.0 (Notion)**\n\nEspaço organizado no **Notion** com anotações, resumos, materiais de estudo e referências úteis para estudantes de Sistemas de Informação (IFBA Vitória da Conquista):\n- **Acessar Notion BSI:** https://app.notion.com/p/felipejuan/Reposit-rio-BSI-2-0-2d71fedecab280bfb1d6e2a466724fb4\n- Também disponível na seção **Links** da página inicial e na barra lateral do HUB",
+      "text": "**Repositório BSI 2.0 (Notion)**\n\nEspaço organizado no **Notion** com dicas, provas anteriores, resumos, anotações e materiais de estudo para estudantes de Sistemas de Informação (IFBA Vitória da Conquista):\n- **Acessar Notion BSI:** https://app.notion.com/p/felipejuan/Reposit-rio-BSI-2-0-2d71fedecab280bfb1d6e2a466724fb4\n- Também disponível na seção **Links** da página inicial e na barra lateral do HUB",
       "actions": [
         {
           "label": "Abrir Notion BSI",

@@ -731,11 +731,12 @@ function searchSpecialShortcuts(query) {
     };
   }
   if (isCalculusHumorQuery(qNorm)) {
+    const notionUrl = 'https://app.notion.com/p/felipejuan/Reposit-rio-BSI-2-0-2d71fedecab280bfb1d6e2a466724fb4';
     return {
       intent: 'humor',
       cardId: 'calculo-humor',
       subject: 'Como Passar em Cálculo?',
-      text: 'Depende da sua religião:\n- Se católico, apele para todos os santos;\n- Se evangélico, faça jejum e campanha de oração;\n- Se for umbanda/candomblé, faça despacho pras entidades e pros orixás;\n- Se for ateu, apenas lamento.',
+      text: `Depende da sua religião:\n- Se católico, apele para todos os santos;\n- Se evangélico, faça jejum e campanha de oração;\n- Se for umbanda/candomblé, faça despacho pras entidades e pros orixás;\n- Se for ateu, apenas lamento.\n\nMas se estiver sério, acesse o repositório abaixo para dicas e provas anteriores:\n${notionUrl}`,
       attachment: {
         kind: 'gif',
         mime: 'image/gif',
@@ -744,7 +745,7 @@ function searchSpecialShortcuts(query) {
         alt: 'GIF de humor sobre como passar em Cálculo',
         url: 'https://media1.tenor.com/m/BCrME2FPFTYAAAAd/d9luxe-cry.gif'
       },
-      sources: [],
+      sources: [{ title: 'Repositório BSI 2.0 (Notion)', url: notionUrl, verified: true }],
       clearsContext: true
     };
   }

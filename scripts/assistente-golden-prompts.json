@@ -16,6 +16,7 @@
     "calendarAppUrl": "apps/calendario/",
     "calendarImageAsset": "apps/assistente/assets/calendario-academico-2027.png",
     "calculoGifUrl": "https://media1.tenor.com/m/BCrME2FPFTYAAAAd/d9luxe-cry.gif",
+    "notionBsiUrl": "https://app.notion.com/p/felipejuan/Reposit-rio-BSI-2-0-2d71fedecab280bfb1d6e2a466724fb4",
     "protocoloFormsUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfLEx2SPGF76TRT7I31dQ8ZR3N8k038rKTqti36rOpWCVjynQ/viewform?pli=1"
   },
   "cases": [
@@ -451,8 +452,16 @@
           "expect": {
             "intent": "humor",
             "cardId": "calculo-humor",
-            "mustInclude": ["Depende da sua religião", "santos", "ateu"],
+            "mustInclude": [
+              "Depende da sua religião",
+              "santos",
+              "ateu",
+              "Mas se estiver sério, acesse o repositório abaixo para dicas e provas anteriores"
+            ],
             "mustNotInclude": ["MATV01", "MATV15"],
+            "mustIncludeUrls": [
+              "https://app.notion.com/p/felipejuan/Reposit-rio-BSI-2-0-2d71fedecab280bfb1d6e2a466724fb4"
+            ],
             "mustIncludeMedia": [{ "kind": "gif", "urlIncludes": "d9luxe-cry.gif" }]
           }
         }

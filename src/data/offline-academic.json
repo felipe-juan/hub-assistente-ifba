@@ -16,7 +16,9 @@
     "sha256": "c24d90968e7fd46a38f07ad8875530e56267c9f51b2618359060a7f22f89bfb1",
     "professor_cards": 30,
     "class_professor_records": 60,
-    "unique_offerings": 54
+    "unique_offerings": 54,
+    "title": "Quadro de Horários BSI 2027.1",
+    "url": "https://ifbaedubr-my.sharepoint.com/:x:/g/personal/rodrigobonfim_ifba_edu_br/cQrc5EAKSjEqTohwO5S8ToSiEgUD14pGiVmOs8YInZq8QwJQdQ?rtime=zEjXM4Bc30g"
   },
   "professors": [
     {
@@ -3427,11 +3429,8 @@
       "SISV20 - 1288 - 2027.1"
     ],
     "Estágio Supervisionado": [
-      "Estágio",
-      "Estagio",
       "Estágio Curricular",
-      "estágio",
-      "estagio",
+      "estagio curricular",
       "SISV80",
       "SISV80 - 246 - 2027.1"
     ],
@@ -3862,7 +3861,9 @@
     "text": "💰 **PAAE — Auxílios e Bolsas (IFBA Vitória da Conquista)**\n\nO Programa de Assistência e Apoio ao Estudante atende estudantes regularmente matriculados em situação de vulnerabilidade socioeconômica. A seleção considera renda, composição familiar, moradia, saúde, participação em programas sociais e histórico acadêmico.\n\n**Modalidades e valores de referência (edital 2025)**\n- **Bolsa Estudo:** R$ 759,00/mês\n- **Auxílio Transporte:** R$ 240,00/mês (Vitória da Conquista) ou R$ 300,00/mês (outros municípios, distritos ou zona rural)\n- **Auxílio Moradia:** R$ 450,00/mês\n- **Auxílio Cópia e Impressão:** R$ 80,00/mês\n- **Auxílio Alimentação:** uma refeição diária no refeitório (não é pagamento em dinheiro)\n- **Auxílio para Aquisições / Almoxarifado Social:** materiais escolares, fardamento e necessidades acadêmicas, com valor definido após análise\n- **Auxílio para Óculos:** custeio de óculos de grau ou lentes (em 2025, sem valor fixo; exigiu relatório oftalmológico, receita válida e três orçamentos, sujeito ao orçamento disponível)\n- **Bolsa PINA:** vinculada a Projeto de Incentivo à Aprendizagem, conforme seleção e edital específicos\n\n⚠️ **Atenção:** os valores acima são referências de 2025 e podem mudar. A concessão depende da avaliação social, das vagas e do orçamento; o resultado individual sai no SUAP.\n\n**Como solicitar**\n1. Acompanhe a publicação do edital do PAAE\n2. Faça ou atualize a caracterização socioeconômica no SUAP\n3. Inscreva-se no edital e envie toda a documentação exigida\n4. Acompanhe homologação, resultado preliminar, recursos e resultado final pelo SUAP\n\n**Contato do Serviço Social**\n- E-mail: servicosocial.ifba@gmail.com\n- WhatsApp: (71) 3190-9279 (apenas mensagens)\n- Instagram: `@servicosocial.ifba.vdc`\n- Página oficial: https://portal.ifba.edu.br/conquista/ensino/servico-social-1\n- Inscrição e resultados: https://suap.ifba.edu.br/",
     "sourceUrl": "https://portal.ifba.edu.br/conquista/ensino/servico-social-1",
     "sourceTitle": "Serviço Social do IFBA Vitória da Conquista",
-    "verifiedAt": "2026-08-04"
+    "verifiedAt": "2026-08-04",
+    "extraSourceTitle": "Resolução CONSUP nº 090/2023 — Política de Assistência Estudantil (PDF)",
+    "extraSourceUrl": "documents/05_normas_ifba/ifba_consup_resolucao-090-2023_politica-assistencia-estudantil.pdf"
   },
   "shortcuts": {
     "calendar": {
@@ -3889,6 +3890,12 @@
       "title": "SUAP",
       "url": "https://suap.ifba.edu.br/",
       "prompt": "abrir SUAP"
+    },
+    "schedule": {
+      "title": "Quadro de Horários BSI 2027.1",
+      "url": "https://ifbaedubr-my.sharepoint.com/:x:/g/personal/rodrigobonfim_ifba_edu_br/cQrc5EAKSjEqTohwO5S8ToSiEgUD14pGiVmOs8YInZq8QwJQdQ?rtime=zEjXM4Bc30g",
+      "prompt": "Quero consultar salas e horários 2027.1",
+      "verifiedAt": "2026-12-20"
     }
   },
   "calendar2027": {
@@ -4003,7 +4010,14 @@
       "source": {
         "title": "IN PROEN nº 003/2025 — Guarda Religiosa e Prestação Alternativa",
         "url": "documents/05_normas_ifba/ifba_proen_instrucao-normativa-003-2025_guarda-religiosa-prestacao-alternativa.pdf"
-      }
+      },
+      "extraSources": [
+        {
+          "title": "App Calendário Acadêmico 2027",
+          "url": "apps/calendario/",
+          "kind": "app"
+        }
+      ]
     },
     {
       "id": "segunda-chamada-atestado",
@@ -4062,7 +4076,14 @@
       "source": {
         "title": "TCCs BSI — Repositório Institucional do IFBA (Vitória da Conquista)",
         "url": "apps/tccs/"
-      }
+      },
+      "extraSources": [
+        {
+          "title": "Coleção RI-IFBA — Vitória da Conquista",
+          "url": "https://repositorio.ifba.edu.br/jspui/handle/120/114",
+          "kind": "link"
+        }
+      ]
     },
     {
       "id": "aproveitamento-conhecimentos-previos",
@@ -4099,7 +4120,14 @@
       "source": {
         "title": "CONCAM Res. 004/2025 (ACP) + Despacho SEI 4432283 + CONSEPE Res. 23/2019",
         "url": "documents/05_normas_ifba/ifba-vca_concam_resolucao-004-2025_avaliacao-conhecimentos-previos.pdf"
-      }
+      },
+      "extraSources": [
+        {
+          "title": "Lista de Disciplinas Aptas ACP — BSI (PDF)",
+          "url": "documents/07_atos_institucionais_do_curso/ifba-vca_bsi_lista-componentes-avaliacao-conhecimentos-previos_2025.pdf",
+          "kind": "document"
+        }
+      ]
     },
     {
       "id": "barema-atividades-complementares",
@@ -4142,7 +4170,14 @@
       "source": {
         "title": "Regulamento de Atividades Complementares — BSI (PPC 2024 e 2010–2017)",
         "url": "documents/03_regulamentos_do_curso/ifba-vca_bsi_regulamento-atividades-complementares_ppc-2024_2024.pdf"
-      }
+      },
+      "extraSources": [
+        {
+          "title": "App Barema de Atividades Complementares",
+          "url": "apps/barema/",
+          "kind": "app"
+        }
+      ]
     },
     {
       "id": "trancamento-jubilamento-reintegracao",
@@ -4175,7 +4210,14 @@
       "source": {
         "title": "Resolução IFBA/CONSEPE nº 23/2019 + PPC BSI 2024",
         "url": "documents/05_normas_ifba/ifba_consepe_resolucao-023-2019_normas-academicas-ensino-superior.pdf"
-      }
+      },
+      "extraSources": [
+        {
+          "title": "App Calendário Acadêmico 2027",
+          "url": "apps/calendario/",
+          "kind": "app"
+        }
+      ]
     },
     {
       "id": "provas-atividades-ementas",
@@ -4189,11 +4231,15 @@
       "exclude": [
         "\\b(?:prova\\s+final|provas\\s+finais|segunda\\s+chamada|2a\\s+chamada|revisao\\s+de\\s+prova|conhecimentos?\\s+previos?|aproveitamento\\s+de\\s+estudos?)\\b"
       ],
-      "text": "📂 **Provas Passadas, Atividades e Ementas — BSI**\n\n- **Provas e atividades passadas:** acesse provas, listas e exercícios antigos compartilhados por estudantes na pasta **Provas e Atividades Passadas (Google Drive)**\n- **Ementas e bibliografias oficiais:** disponíveis nos Projetos Pedagógicos do curso (**PPC 2024** para a matriz atual e **PPC 2017** para a matriz anterior)\n- **Ementa assinada/carimbada** (para aproveitamento em outra instituição): solicite via **Protocolo / CORES**",
+      "text": "📂 **Provas Passadas, Atividades e Ementas — BSI**\n\n**Pastas de provas e atividades passadas (Google Drive)**\n- **Repositório Geral do BSI (todos os semestres — veteranos):** https://drive.google.com/drive/folders/1WC7rQ6et4OiSq_4eZ9rLbKqGNeUm37dA\n  - Atenção: algumas disciplinas mais antigas podem ter mudado de professor ou matriz\n- **Avaliações Turma 2025.2 (PPC 2024 — em andamento):** https://drive.google.com/drive/folders/1d7RuJsK8dhAFFu1z45nC6nYTscY8aqSl?usp=sharing\n  - Reúne provas e atividades mais recentes dos primeiros semestres na matriz atual\n\n**Ementas e bibliografias oficiais**\n- Disponíveis nos Projetos Pedagógicos do curso (**PPC 2024** para a matriz atual e **PPC 2017** para a matriz anterior)\n- **Ementa assinada/carimbada** (para aproveitamento em outra instituição): solicite via **Protocolo / CORES**",
       "actions": [
         {
-          "label": "Provas e Atividades Passadas (Drive)",
+          "label": "Provas Passadas — Geral (Drive)",
           "url": "https://drive.google.com/drive/folders/1WC7rQ6et4OiSq_4eZ9rLbKqGNeUm37dA"
+        },
+        {
+          "label": "Avaliações Turma 2025.2 (Drive)",
+          "url": "https://drive.google.com/drive/folders/1d7RuJsK8dhAFFu1z45nC6nYTscY8aqSl?usp=sharing"
         },
         {
           "label": "PPC 2024 — Ementas (PDF)",
@@ -4211,7 +4257,14 @@
       "source": {
         "title": "Acervo de Provas Passadas + PPCs oficiais do BSI",
         "url": "https://drive.google.com/drive/folders/1WC7rQ6et4OiSq_4eZ9rLbKqGNeUm37dA"
-      }
+      },
+      "extraSources": [
+        {
+          "title": "PPC BSI 2024 — Ementas (PDF)",
+          "url": "documents/01_ppc/ifba-vca_bsi_ppc_2024.pdf",
+          "kind": "document"
+        }
+      ]
     },
     {
       "id": "certificados-eventos",
@@ -4277,18 +4330,19 @@
     {
       "id": "estagio-caens",
       "priority": 85,
-      "title": "Estágio Curricular Supervisionado, Convalidação e CAENS",
-      "subject": "Estágio supervisionado e CAENS",
+      "title": "Estágio — Regras, Documentos e Onde Encontrar Vagas",
+      "subject": "Estágio — regras, documentos e vagas",
       "patterns": [
-        "\\b(?:como\\s+funciona|regras?|requisitos?|quero\\s+fazer|duvida|documentos?|tce|termo\\s+de\\s+compromisso|convalida\\w*|obrigatorio|nao\\s+obrigatorio|clt|mei|pj|trabalho|emprego|autonomo|orientador|supervisor|convenio|termo\\s+aditivo|prorrogacao)\\b.*\\bestagio\\b",
-        "\\bestagio\\b.*\\b(?:caens|tce|termo|plano|relatorio|60|obrigatorio|nao\\s+obrigatorio|matricula|regulamento|como|clt|mei|pj|trabalho|emprego|autonomo|orientador|supervisor|convenio|prorrogacao|2024)\\b",
-        "\\b(?:caracterizacao\\s+de\\s+experiencia|aproveitamento\\s+profissional)\\b",
-        "^(?:estagio|estagio\\s+supervisionado|estagio\\s+obrigatorio|caens)$"
+        "\\b(?:quero|procurando|procurar|buscar|encontrar|achar|conseguir|vaga|vagas|oportunidade|oportunidades|grupo|grupos|canal|canais|site|sites|plataforma|plataformas|onde)\\b.*\\bestagio\\b",
+        "\\bestagio\\b.*\\b(?:vaga|vagas|oportunidade|oportunidades|grupo|grupos|whatsapp|iel|ciee|nube|solides|caens|tce|termo|plano|relatorio|60|obrigatorio|nao\\s+obrigatorio|matricula|regulamento|regras?|documentos?|como|clt|mei|pj|trabalho|emprego|autonomo|orientador|supervisor|convenio|prorrogacao|2024|onde|achar|encontrar)\\b",
+        "\\b(?:como\\s+(?:funciona|fazer|conseguir|arrumar|achar|encontrar)|regras?|requisitos?|duvida|documentos?|tce|termo\\s+de\\s+compromisso|convalida\\w*|obrigatorio|nao\\s+obrigatorio|clt|mei|pj|trabalho|emprego|autonomo|orientador|supervisor|convenio|termo\\s+aditivo|prorrogacao)\\b.*\\bestagio\\b",
+        "\\b(?:termo\\s+de\\s+compromisso(?:\\s+de\\s+estagio)?|caracterizacao\\s+de\\s+experiencia|aproveitamento\\s+profissional|grupos?\\s+de\\s+estagio|vagas?\\s+de\\s+estagio)\\b",
+        "^(?:caens|tce|estagio\\s+obrigatorio|estagio\\s+nao\\s+obrigatorio)$"
       ],
       "exclude": [
-        "\\b(?:barema|hora\\s+complementar|horas\\s+complementares|atividade\\s+complementar|atividades\\s+complementares|horario\\s+de\\s+estagio|sala\\s+de\\s+estagio|sisv80)\\b"
+        "\\b(?:barema|hora\\s+complementar|horas\\s+complementares|atividade\\s+complementar|atividades\\s+complementares|horario\\s+(?:de|da|do)\\s+estagio|horarios?\\s+estagio|sala\\s+(?:de|da|do)\\s+estagio|professor\\s+(?:de|da|do)?\\s*estagio|aula\\s+(?:de|da|do)?\\s*estagio|sisv80)\\b"
       ],
-      "text": "💼 **Estágio Curricular Supervisionado e CAENS — BSI**\nRegulamento de Estágio 2023 e PPC 2024\n\n**Obrigatoriedade por matriz**\n- **PPC 2024:** **não obrigatório** (Seção 3.4); pode pontuar como Atividade Complementar no Barema\n- **Matrizes anteriores (ex.: PPC 2017):** continua obrigatório\n\n**Requisitos e fluxo de matrícula (Art. 5º e 14)**\n1. Ter integralizado ao menos **60% da carga horária** do curso (excluindo atividades complementares e o próprio estágio)\n2. Confirmar ou regularizar o convênio da empresa na **CAENS**\n3. Preencher o **Plano de Estágio** (Apêndice A) com assinaturas do Supervisor, Professor Orientador e Professor da Disciplina\n4. Solicitar a matrícula via **Protocolo**\n\n**Jornada:** máximo de **6h/dia** e **30h/semana** (mínimo de 10 semanas a 30h/sem.; horas só contam após a matrícula).\n\n**Aproveitamento Profissional / Trabalho (Art. 13)**\n- Quem atua ou atuou durante o vínculo no BSI em Desenvolvimento de Sistemas, Infraestrutura/TI ou Gestão/Governança de TI (CLT com CTPS, servidor público, autônomo ou prestador com comprovação legal) pode requerer **Caracterização de Experiência**\n- O deferimento dispensa relatórios parciais e assinatura de supervisor da empresa\n\n**Relatórios e avaliação (Art. 15–16)**\n- 2 relatórios parciais + relatório final ao Professor Orientador e formulários da CAENS (que encaminha a nota à CORES)\n\n**Estágio Supervisionado — 2027.1 (Prévia 16/12/2026)**\n- Oferta: `SISV80 - 246 - 2027.1` · 2 créditos\n- Professor: Stênio Longo Araújo\n- Horário: Quinta-feira, 16h40–18h20\n- Sala: Não informada",
+      "text": "💼 **Estágio — Regras, Documentos e Onde Encontrar Vagas (BSI)**\nRegulamento de Estágio 2023, PPC 2024 e canais de oportunidades\n\n**Onde encontrar vagas e grupos de estágio**\n- **Grupos de WhatsApp (vagas de estágio):**\n  - Grupo de Vagas 1: https://chat.whatsapp.com/IvQ2I6TAmdtLBzPnKUL6Jh\n  - Grupo de Vagas 2: https://chat.whatsapp.com/IpbibLVw00pC8CuHSRhnFD\n  - Grupo de Vagas 3: https://chat.whatsapp.com/LrCkEleE2yV8eo2tZHRqil\n- **Plataformas e agentes de integração:**\n  - IEL Bahia (Vagas): https://candidato.ielbahia.com.br/Vaga\n  - CIEE: https://web.ciee.org.br/\n  - Nube (Vagas): https://www.nube.com.br/estudantes/vagas/\n  - Sólides Vagas: https://vagas.solides.com.br/\n- **Divulgações do campus:** acompanhe também a página de estágios da **CAENS**\n\n**Obrigatoriedade por matriz**\n- **PPC 2024:** estágio **não obrigatório** (Seção 3.4); pode pontuar como Atividade Complementar no Barema\n- **Matrizes anteriores (ex.: PPC 2017):** continua obrigatório\n\n**Requisitos, documentos e fluxo na CAENS (Art. 5º e 14)**\n1. Ter integralizado ao menos **60% da carga horária** do curso (sem contar atividades complementares nem o próprio estágio)\n2. Confirmar ou regularizar o **convênio** da empresa na **CAENS**\n3. Preencher e registrar o **Termo de Compromisso de Estágio (TCE)** e o **Plano de Estágio** (Apêndice A) com assinaturas do Supervisor, Professor Orientador e Professor da Disciplina\n4. Solicitar a matrícula via **Protocolo** (jornada máxima de **6h/dia** e **30h/semana**, mínimo de 10 semanas a 30h/sem.; horas só contam após a matrícula)\n\n**Aproveitamento Profissional / Trabalho (Art. 13)**\n- Quem atua ou atuou durante o vínculo no BSI em Desenvolvimento de Sistemas, Infraestrutura/TI ou Gestão/Governança de TI (CLT com CTPS, servidor público, autônomo ou prestador com comprovação legal) pode requerer **Caracterização de Experiência**\n- O deferimento dispensa relatórios parciais e assinatura de supervisor da empresa\n\n**Relatórios e contato da CAENS (Art. 15–16)**\n- 2 relatórios parciais + relatório final ao Professor Orientador e formulários da **CAENS** (que encaminha a nota à CORES)\n- Para consultar a turma de **Estágio Supervisionado** (`SISV80`, 7º sem. / 2027.1), use o botão abaixo",
       "actions": [
         {
           "label": "CAENS — Estágios",
@@ -4305,12 +4359,35 @@
         {
           "label": "Regulamento de Estágio (PDF)",
           "url": "documents/03_regulamentos_do_curso/ifba-vca_bsi_regulamento-estagio-curricular-supervisionado_2023.pdf"
+        },
+        {
+          "label": "IEL Bahia — Vagas",
+          "url": "https://candidato.ielbahia.com.br/Vaga"
+        },
+        {
+          "label": "CIEE — Estágios",
+          "url": "https://web.ciee.org.br/"
         }
       ],
       "source": {
-        "title": "Regulamento de Estágio Curricular Supervisionado — BSI (2023) + PPC 2024",
+        "title": "Regulamento de Estágio Curricular Supervisionado — BSI (2023)",
         "url": "documents/03_regulamentos_do_curso/ifba-vca_bsi_regulamento-estagio-curricular-supervisionado_2023.pdf"
-      }
+      },
+      "options": [
+        {
+          "id": "estagio-ver-horario",
+          "label": "🕒 Ver horário de Estágio Supervisionado (7º sem. / 2027.1)",
+          "value": "Horário da disciplina Estágio Supervisionado",
+          "kind": "choice"
+        }
+      ],
+      "extraSources": [
+        {
+          "title": "CAENS — Estágios (IFBA VCA)",
+          "url": "https://ifbaconquista.blogspot.com/?m=1",
+          "kind": "link"
+        }
+      ]
     },
     {
       "id": "tcc-pfc",
@@ -4318,13 +4395,13 @@
       "title": "TCC I, TCC II — matrícula, orientação, banca e prazos",
       "subject": "TCC / PFC — regras e prazos",
       "patterns": [
-        "\\b(?:como\\s+funciona|regras?|regulamento|etapas?|banca|defesa|deposito|orientador|matricula\\w*|rematricula\\w*|termo\\s+de\\s+aceite|sumula|pre\\s*projeto|artigo|monografia|cep)\\b.*\\b(?:tcc|pfc|trabalho\\s+de\\s+conclusao)\\b",
-        "\\b(?:tcc|pfc|trabalho\\s+de\\s+conclusao)\\b.*\\b(?:regras?|regulamento|banca|defesa|como|etapas?|matricula\\w*|rematricula\\w*|orientador|formato|artigo|monografia|nota|cep|requisitos?)\\b",
+        "\\b(?:como\\s+(?:funciona|fazer)|quero\\s+fazer|preciso\\s+fazer|regras?|regulamento|etapas?|prazos?|banca|defesa|deposito|orientador|matricula\\w*|rematricula\\w*|termo\\s+de\\s+aceite|sumula|pre\\s*projeto|artigo|monografia|cep)\\b.*\\b(?:tcc|pfc|trabalho\\s+de\\s+conclusao)\\b",
+        "\\b(?:tcc|pfc|trabalho\\s+de\\s+conclusao)\\b.*\\b(?:regras?|regulamento|banca|defesa|como|etapas?|prazos?|matricula\\w*|rematricula\\w*|orientador|formato|artigo|monografia|nota|cep|requisitos?)\\b",
         "\\b(?:termo\\s+de\\s+aceite|sumula\\s+de\\s+projeto|trocar\\s+(?:de\\s+)?orientador)\\b",
-        "^(?:tcc|pfc|tcc\\s+e\\s+pfc|trabalho\\s+de\\s+conclusao)$"
+        "^tcc\\s+e\\s+pfc$"
       ],
       "exclude": [
-        "\\b(?:ver|buscar|pesquisar|publicados?|defendidos?|sobre|horario|horarios|sala|sup42|sisv34|sisv35)\\b"
+        "\\b(?:ver|buscar|pesquisar|publicados?|defendidos?|sobre|horario|horarios|sala|salas|sup42|sisv34|sisv35)\\b"
       ],
       "text": "📜 **TCC / PFC — BSI**\nRegulamento 2024 e Calendário 2027\n\n**Matrícula e etapas (Art. 4º–8º)**\n- **TCC I:** exige **Termo de Aceite de Orientação** assinado (resumo de 250–500 palavras) e **Súmula do Projeto de Pesquisa** (3 a 5 páginas), homologados pelo Colegiado; ao final, apresenta-se o projeto com referencial teórico completo\n- **TCC II:** exige aprovação em TCC I, Termo de Aceite e projeto; trabalho **individual** (teórico + prático) em formato de **monografia (ABNT)** ou **artigo científico** (template SBC ou da conferência/periódico)\n- **Troca de orientador ou tema:** exige novo Termo de Aceite (e novo projeto, se mudar o tema) submetido ao Colegiado\n\n**Banca, nota e ética (Art. 17–33)**\n- Entrega escrita à banca (orientador + 2 docentes, mínimo 1 interno): **10 dias corridos** antes da defesa\n- Defesa: **40 min** de apresentação + 20 min por avaliador\n- Aprovação: **NF ≥ 7,0**, calculada por `0,4 × NTE + 0,2 × NAO + 0,4 × NR` (**sem exame final**)\n- Versão definitiva corrigida: entrega em até **15 dias** após a defesa\n- **Ética:** pesquisas com **seres humanos** exigem aprovação prévia do **CEP** (Plataforma Brasil), sob pena de reprovação sumária\n\n**Ofertas — 2027.1 (Prévia 16/12/2026)**\n\n**TCC I**\n- Ofertas: `SUP42` / `SISV34`\n- Professor: Djan Almeida Santos\n- Horário: Quarta-feira, 16h40–18h20\n- Sala: Não informada\n\n**TCC II**\n- Oferta: `SISV35`\n- Professor: Leonardo Barreto Campos\n- Horário: Terça-feira, 16h40–18h20\n- Sala: Não informada\n\n**Limites de registro de notas de PFC / TCC**\n- 2026.2: até **12/02/2027**\n- 2027.1: até **23/08/2027**\n- 2027.2: até **04/02/2028**",
       "actions": [
@@ -4340,7 +4417,28 @@
       "source": {
         "title": "Regulamento de Trabalho de Conclusão de Curso — BSI (2024)",
         "url": "documents/03_regulamentos_do_curso/ifba-vca_bsi_regulamento-trabalho-conclusao-curso_2024.pdf"
-      }
+      },
+      "options": [
+        {
+          "id": "tcc-ver-horarios",
+          "label": "🕒 Ver horários de TCC I e TCC II (2027.1)",
+          "value": "Horário de TCC I e TCC II",
+          "kind": "choice"
+        },
+        {
+          "id": "tcc-buscar-ri",
+          "label": "🔎 Buscar TCCs publicados (RI-IFBA)",
+          "value": "Ver TCCs publicados",
+          "kind": "choice"
+        }
+      ],
+      "extraSources": [
+        {
+          "title": "App TCCs BSI — RI-IFBA",
+          "url": "apps/tccs/",
+          "kind": "app"
+        }
+      ]
     },
     {
       "id": "notas-prova-final-frequencia",
@@ -4369,7 +4467,14 @@
       "source": {
         "title": "Resolução IFBA/CONSEPE nº 23/2019 — Normas Acadêmicas do Ensino Superior",
         "url": "documents/05_normas_ifba/ifba_consepe_resolucao-023-2019_normas-academicas-ensino-superior.pdf"
-      }
+      },
+      "extraSources": [
+        {
+          "title": "Calculadora Média e Prova Final",
+          "url": "#media-final",
+          "kind": "app"
+        }
+      ]
     },
     {
       "id": "capne-inclusao-nome-social",
@@ -4403,7 +4508,14 @@
       "source": {
         "title": "CONSUP Res. 30/2017 (Inclusão) e Res. 22/2017 (Nome Social) — IFBA",
         "url": "documents/05_normas_ifba/ifba_consup_resolucao-030-2017_politica-inclusao-pessoas-deficiencia-necessidades-especificas.pdf"
-      }
+      },
+      "extraSources": [
+        {
+          "title": "Norma de Nome Social — CONSUP Res. 22/2017 (PDF)",
+          "url": "documents/05_normas_ifba/ifba_consup_resolucao-022-2017_uso-nome-social.pdf",
+          "kind": "document"
+        }
+      ]
     },
     {
       "id": "matricula-reajuste",
@@ -4441,7 +4553,14 @@
       "source": {
         "title": "Calendário Acadêmico 2027 + CONSEPE Res. 23/2019",
         "url": "apps/calendario/"
-      }
+      },
+      "extraSources": [
+        {
+          "title": "Normas Acadêmicas — CONSEPE Res. 23/2019 (PDF)",
+          "url": "documents/05_normas_ifba/ifba_consepe_resolucao-023-2019_normas-academicas-ensino-superior.pdf",
+          "kind": "document"
+        }
+      ]
     },
     {
       "id": "rotina-onibus-campus",
@@ -4488,7 +4607,7 @@
         "\\b(?:quem\\s+e\\s+o\\s+coordenador|coordenador\\s+do\\s+curso|contato\\s+d[ao]\\s+secretaria|secretaria\\s+academica|diretorio\\s+academico|dasi)\\b"
       ],
       "exclude": [
-        "\\b(?:segunda\\s+chamada|guarda\\s+religiosa|trancamento|estagio\\s+obrigatorio|estatuto\\s+do\\s+dasi|o\\s+que\\s+e\\s+(?:o\\s+)?dasi)\\b"
+        "\\b(?:segunda\\s+chamada|guarda\\s+religiosa|trancamento|estagio\\s+obrigatorio|estatuto\\s+do\\s+dasi|o\\s+que\\s+e\\s+(?:o\\s+)?dasi|manual\\s+(?:de\\s+)?sobrevivencia|manual\\s+do\\s+dasi|guia\\s+do\\s+dasi)\\b"
       ],
       "text": "🏛️ **Protocolo, SEI, Coordenação, CORES e Setores — IFBA VCA**\n\n**Protocolo e acompanhamento no SEI**\n- **Abrir Protocolo (Formulário oficial):** clique no botão **Abrir Protocolo** abaixo ou acesse https://docs.google.com/forms/d/e/1FAIpQLSfLEx2SPGF76TRT7I31dQ8ZR3N8k038rKTqti36rOpWCVjynQ/viewform?pli=1\n- Anexe comprovantes em PDF quando necessário e guarde o comprovante de envio\n- **Acompanhar processo no SEI:** peça o número do processo ao Setor de Protocolo e consulte na **Pesquisa Pública do SEI**\n\n**Coordenação do BSI**\n- Coordenador: Prof. **Leonardo Barreto Campos**\n- E-mail: csi.vdc@ifba.edu.br\n- Ramal: `1261`\n- Instagram do curso: `@bsi.vdc`\n\n**Demais setores e representação**\n- **CORES** (Secretaria / Registros Escolares — matrícula, histórico, diplomas): WhatsApp abaixo\n- **CAENS** (Estágios e apoio ao ensino): WhatsApp e página de estágios abaixo\n- **CAPNE** (Acessibilidade / necessidades específicas): https://wa.me/5577998447168\n- **CAAC** (Atividades Complementares): caac.bsi.vdc@ifba.edu.br\n- **Serviço Social** (PAAE / auxílios): servicosocial.ifba@gmail.com\n- **DASI** (Diretório Acadêmico de SI): Instagram `@dasi.ifba` e Linktree no HUB",
       "actions": [
@@ -4524,6 +4643,48 @@
       "source": {
         "title": "Protocolo, SEI e canais oficiais do HUB SI",
         "url": "https://portal.ifba.edu.br/conquista/capas-e-paginas-administrativo/protocolo"
+      },
+      "extraSources": [
+        {
+          "title": "Formulário Oficial de Protocolo",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfLEx2SPGF76TRT7I31dQ8ZR3N8k038rKTqti36rOpWCVjynQ/viewform?pli=1",
+          "kind": "link"
+        }
+      ]
+    },
+    {
+      "id": "manual-calouros-dasi",
+      "priority": 83,
+      "title": "Manual de Sobrevivência Universitária do DASI (Calouros)",
+      "subject": "Manual de Sobrevivência do DASI",
+      "patterns": [
+        "\\b(?:manual\\s+(?:de\\s+)?sobrevivencia|guia\\s+d[eo]s?\\s+calouros?|dicas?\\s+(?:para|pra)\\s+calouros?|manual\\s+do\\s+dasi|guia\\s+do\\s+dasi|sou\\s+calour[oa]|calour[oa]\\s+(?:bsi|ifba|sistemas))\\b"
+      ],
+      "exclude": [
+        "\\b(?:acolhimento|calendario|quando|data|datas)\\b"
+      ],
+      "text": "🧭 **Manual de Sobrevivência Universitária do DASI — BSI**\n\nGuia produzido por veteranos do Diretório Acadêmico de Sistemas de Informação (DASI) para ajudar calouros nos primeiros passos no IFBA Vitória da Conquista:\n- **Acessar o manual (Notion):** https://enchanting-jackfruit-c87.notion.site/Manual-de-sobreviv-ncia-universit-ria-do-DASI-1ae70489ece280a88192e254a978fad7\n- **Conteúdo:** orientações práticas de chegada ao curso, rotina acadêmica e informações básicas sobre a instituição\n- **Complemente pelo HUB:** confira também o **Fluxograma atual (PPC 2024)**, o **Calendário Acadêmico 2027** e os contatos dos setores",
+      "actions": [
+        {
+          "label": "Abrir Manual do DASI (Notion)",
+          "url": "https://enchanting-jackfruit-c87.notion.site/Manual-de-sobreviv-ncia-universit-ria-do-DASI-1ae70489ece280a88192e254a978fad7"
+        },
+        {
+          "label": "Fluxograma atual (PPC 2024)",
+          "url": "apps/fluxogramas/#sistemas-de-informacao/matriz-2024"
+        },
+        {
+          "label": "Calendário 2027",
+          "url": "apps/calendario/"
+        },
+        {
+          "label": "Instagram DASI (@dasi.ifba)",
+          "url": "https://www.instagram.com/dasi.ifba/"
+        }
+      ],
+      "source": {
+        "title": "Manual de Sobrevivência Universitária do DASI (Notion)",
+        "url": "https://enchanting-jackfruit-c87.notion.site/Manual-de-sobreviv-ncia-universit-ria-do-DASI-1ae70489ece280a88192e254a978fad7"
       }
     },
     {
@@ -4538,7 +4699,7 @@
       "exclude": [
         "\\b(?:instagram\\s+do\\s+dasi|contato\\s+do\\s+dasi|email\\s+do\\s+dasi)\\b"
       ],
-      "text": "🤝 **Entidades Estudantis, Comunidades Tech e Instâncias do BSI**\n\n**Entidades estudantis**\n- **DASI** (Diretório Acadêmico de SI): representação discente oficial (`@dasi.ifba`, Linktree e Estatuto 2026 no HUB)\n- **BTECH Jr.:** Empresa Júnior de Sistemas de Informação (`@btechjr`, Linktree no HUB)\n- **SINISTRA:** Atlética Acadêmica do curso (`@sinistraifba`, LinkMe no HUB)\n\n**Comunidades tech ligadas ao curso e campus**\n- **GruPy-VCA** (`@grupy_vca`): comunidade **Python** de Vitória da Conquista com encontros, minicursos e eventos (certificados no portal do campus)\n- **Coletivo Lovelace:** iniciativa voltada às mulheres na computação — https://linktr.ee/coletivo.lovelace\n- **ENAC IFBA:** `@enac.ifba`\n\n**Instâncias do curso**\n- **Colegiado do Curso** (Portaria 184/2025-DG + Regimento 2024): órgão consultivo e deliberativo presidido pela Coordenação, com docentes, área técnico-pedagógica e **2 representantes discentes** eleitos (mandato de 2 anos; delibera sobre quebra de pré-requisito, reintegração, ACP, TCC e regulamentos)\n- **NDE** (Portaria 083/2025-DG): **Núcleo Docente Estruturante**, responsável pelo acompanhamento e atualização do PPC\n\n**Pontuação no Barema (PPC 2024)**\n- DASI, Colegiado e BTECH Jr.: **15h/sem.** cada\n- Atlética SINISTRA: **3h/sem.**",
+      "text": "🤝 **Entidades Estudantis, Comunidades Tech e Instâncias do BSI**\n\n**Entidades estudantis**\n- **DASI** (Diretório Acadêmico de SI): representação discente oficial (`@dasi.ifba`, Linktree, Estatuto 2026 no HUB e **Manual de Sobrevivência Universitária do DASI** para calouros)\n- **BTECH Jr.:** Empresa Júnior de Sistemas de Informação (`@btechjr`, Linktree no HUB)\n- **SINISTRA:** Atlética Acadêmica do curso (`@sinistraifba`, LinkMe no HUB)\n\n**Comunidades tech ligadas ao curso e campus**\n- **GruPy-VCA** (`@grupy_vca`): comunidade **Python** de Vitória da Conquista com encontros, minicursos e eventos (certificados no portal do campus)\n- **Coletivo Lovelace:** iniciativa voltada às mulheres na computação — https://linktr.ee/coletivo.lovelace\n- **ENAC IFBA:** `@enac.ifba`\n\n**Instâncias do curso**\n- **Colegiado do Curso** (Portaria 184/2025-DG + Regimento 2024): órgão consultivo e deliberativo presidido pela Coordenação, com docentes, área técnico-pedagógica e **2 representantes discentes** eleitos (mandato de 2 anos; delibera sobre quebra de pré-requisito, reintegração, ACP, TCC e regulamentos)\n- **NDE** (Portaria 083/2025-DG): **Núcleo Docente Estruturante**, responsável pelo acompanhamento e atualização do PPC\n\n**Pontuação no Barema (PPC 2024)**\n- DASI, Colegiado e BTECH Jr.: **15h/sem.** cada\n- Atlética SINISTRA: **3h/sem.**",
       "actions": [
         {
           "label": "Instagram BTECH (@btechjr)",
@@ -4555,6 +4716,10 @@
         {
           "label": "Coletivo Lovelace",
           "url": "https://linktr.ee/coletivo.lovelace"
+        },
+        {
+          "label": "Manual de Sobrevivência — DASI",
+          "url": "https://enchanting-jackfruit-c87.notion.site/Manual-de-sobreviv-ncia-universit-ria-do-DASI-1ae70489ece280a88192e254a978fad7"
         },
         {
           "label": "Linktree DASI",
@@ -4600,6 +4765,55 @@
       }
     },
     {
+      "id": "materiais-estudo-matematica",
+      "priority": 76,
+      "title": "Materiais de Estudo — Matemática Discreta e Cálculo",
+      "subject": "Materiais de estudo — Matemática e Cálculo",
+      "patterns": [
+        "\\b(?:matematica\\s+para\\s+gente\\s+grande|videoaulas?\\s+(?:do\\s+)?(?:prof(?:essor)?\\s+)?allan|canal\\s+(?:do\\s+)?(?:prof(?:essor)?\\s+)?allan|youtube\\s+(?:do\\s+)?(?:prof(?:essor)?\\s+)?allan)\\b",
+        "\\b(?:onde\\s+estudar|materiais?\\s+de\\s+estudo|dicas?\\s+de\\s+estudo|revisar|revisao\\s+de|videoaulas?\\s+(?:de|para))\\b.*\\b(?:matematica\\s+basica|pre\\s*calculo|calculo|matematica\\s+discreta|mdi|mdii)\\b",
+        "\\b(?:khan\\s+academy|professor\\s+ferretto|ferretto)\\b"
+      ],
+      "exclude": [
+        "\\b(?:como\\s+passar|passar\\s+em\\s+calculo|horario|horarios|sala|salas|email|provas?\\s+(?:passadas?|antigas?|anteriores?)|segunda\\s+chamada|trancar|trancamento|aproveitamento|reaproveitamento)\\b"
+      ],
+      "text": "📐 **Materiais Gratuitos de Estudo — Matemática Discreta e Cálculo**\n\n**Matemática Discreta I e II (MDI / MDII)**\n- **Matemática Para Gente Grande (YouTube):** canal de videoaulas do Prof. Allan de Sousa Soares — https://youtube.com/c/matematicaparagentegrande\n\n**Revisão de Matemática Básica para Cálculo**\n- Tópicos-base mais usados: álgebra, funções, geometria analítica e trigonometria\n- **Khan Academy** (videoaulas, resumos e exercícios interativos gratuitos): https://www.khanacademy.org/\n- **Professor Ferretto (YouTube)** (playlists gratuitas de matemática básica e pré-cálculo): https://www.youtube.com/@professorferretto\n\n**Prática com avaliações anteriores**\n- Use também as pastas de **Provas e Atividades Passadas (Google Drive)** disponíveis no HUB",
+      "actions": [
+        {
+          "label": "Matemática Para Gente Grande (YouTube)",
+          "url": "https://youtube.com/c/matematicaparagentegrande"
+        },
+        {
+          "label": "Khan Academy",
+          "url": "https://www.khanacademy.org/"
+        },
+        {
+          "label": "Professor Ferretto (YouTube)",
+          "url": "https://www.youtube.com/@professorferretto"
+        },
+        {
+          "label": "Provas e Atividades Passadas (Drive)",
+          "url": "https://drive.google.com/drive/folders/1WC7rQ6et4OiSq_4eZ9rLbKqGNeUm37dA"
+        }
+      ],
+      "source": {
+        "title": "Matemática Para Gente Grande — Prof. Allan (YouTube)",
+        "url": "https://youtube.com/c/matematicaparagentegrande"
+      },
+      "extraSources": [
+        {
+          "title": "Khan Academy — Matemática",
+          "url": "https://www.khanacademy.org/",
+          "kind": "link"
+        },
+        {
+          "title": "Professor Ferretto — YouTube",
+          "url": "https://www.youtube.com/@professorferretto",
+          "kind": "link"
+        }
+      ]
+    },
+    {
       "id": "matriz-optativas-migracao",
       "priority": 75,
       "title": "Fluxograma, optativas, migração e equivalência",
@@ -4633,7 +4847,14 @@
       "source": {
         "title": "Matrizes Curriculares, PPC 2024 e Regulamento de Migração — BSI",
         "url": "apps/fluxogramas/#sistemas-de-informacao/matriz-2024"
-      }
+      },
+      "extraSources": [
+        {
+          "title": "Quadro de Equivalência Curricular (PDF)",
+          "url": "documents/02_matrizes_curriculares/ifba-vca_bsi_quadro-equivalencia_matrizes-2010-2017_2024.pdf",
+          "kind": "document"
+        }
+      ]
     },
     {
       "id": "suap-acessos",
@@ -4667,12 +4888,12 @@
       "title": "ACEX — Atividades Curriculares de Extensão",
       "subject": "ACEX / Curricularização da Extensão",
       "patterns": [
-        "\\b(?:como\\s+funciona|regras?|regulamento|o\\s+que\\s+e|horas?\\s+de)\\b.*\\b(?:acex|extensao|curricularizacao)\\b",
-        "\\b(?:acex|curricularizacao\\s+da\\s+extensao)\\b.*\\b(?:como|regras?|regulamento|horas?|funciona|duvida)\\b",
-        "^(?:acex|extensao|curricularizacao)$"
+        "\\b(?:como\\s+(?:funciona|fazer)|quero\\s+fazer|preciso\\s+fazer|regras?|regulamento|o\\s+que\\s+e|horas?\\s+de)\\b.*\\b(?:acex|extensao|curricularizacao)\\b",
+        "\\b(?:acex|curricularizacao\\s+da\\s+extensao|extensao)\\b.*\\b(?:como|regras?|regulamento|horas?|funciona|duvida|obrigatori\\w*|comunidade\\s+externa)\\b",
+        "\\bcurricularizacao\\s+da\\s+extensao\\b"
       ],
       "exclude": [
-        "\\b(?:horario|horarios|sala|salas|professor|prof)\\b.*\\bacex\\b"
+        "\\b(?:horario|horarios|sala|salas|professor|prof|aula|aulas|ext25|ext32|ext39|ext45)\\b"
       ],
       "text": "🤝 **ACEX — Atividades Curriculares de Extensão**\nRegulamento BSI 2023\n\n**Como funcionam**\n- Componentes curriculares obrigatórios de extensão (`ACEX I`, `II`, `III` e `IV`), envolvendo obrigatoriamente a **comunidade externa**\n- Cada atividade de extensão pode ser contabilizada **uma única vez** para integralização das ACEX\n- Atividades feitas nas disciplinas de ACEX **não contam** como Atividades Complementares no Barema\n\n**Ofertas — 2027.1 (Prévia 16/12/2026)**\n_(Todas com 4 créditos, horário 16h40–18h20 e Sala: Não informada)_\n- **ACEX I** (`EXT25`): Prof. Andrique — Quarta e quinta-feira\n- **ACEX II** (`EXT32`): Prof. Cláudio — Quarta e quinta-feira\n- **ACEX III** (`EXT39`): Profa. Amanda — Segunda e terça-feira\n- **ACEX IV** (`EXT45`): Profa. Marcela e Prof. Pablo — Terça e sexta-feira",
       "actions": [
@@ -4688,7 +4909,22 @@
       "source": {
         "title": "Regulamento de Atividades Curriculares de Extensão — BSI (2023)",
         "url": "documents/03_regulamentos_do_curso/ifba-vca_bsi_regulamento-atividades-curriculares-extensao_2023.pdf"
-      }
+      },
+      "options": [
+        {
+          "id": "acex-ver-horarios",
+          "label": "🕒 Ver horários de ACEX I–IV (2027.1)",
+          "value": "Horários de ACEX I a IV",
+          "kind": "choice"
+        }
+      ],
+      "extraSources": [
+        {
+          "title": "Resolução CONSEPE nº 24/2021 — Curricularização da Extensão",
+          "url": "documents/05_normas_ifba/ifba_consepe_resolucao-024-2021_curricularizacao-extensao.pdf",
+          "kind": "document"
+        }
+      ]
     },
     {
       "id": "biblioteca-pergamum",
@@ -4726,6 +4962,10 @@
       "text": "🕒 **Salas e Horários — BSI 2027.1 (Prévia 16/12/2026)**\n\nEstão carregadas **54 ofertas** (60 registros de aula) do **1º ao 8º semestre**. Todas as salas constam como **Não informada** nesta prévia.\n\n**Como consultar aqui**\n- Por semestre: _\"horários do 1º semestre 2027.1\"_, _\"horários do 7º semestre\"_\n- Por dia da semana: _\"aulas de sábado\"_, _\"aulas de segunda-feira\"_\n- Por disciplina ou código: _\"horário de IHM\"_, _\"horário de TCC I\"_, `SUP42`, `SISV34`\n- Por docente: _\"horários do professor Allan\"_, _\"professora Aline\"_\n\n⚠️ **Prévia 16/12/2026:** salas ainda não informadas; horários e salas podem sofrer ajustes antes do início das aulas.",
       "actions": [
         {
+          "label": "Quadro de Horários BSI 2027.1 (Planilha)",
+          "url": "https://ifbaedubr-my.sharepoint.com/:x:/g/personal/rodrigobonfim_ifba_edu_br/cQrc5EAKSjEqTohwO5S8ToSiEgUD14pGiVmOs8YInZq8QwJQdQ?rtime=zEjXM4Bc30g"
+        },
+        {
           "label": "Painel de ensalamento",
           "url": "https://app.powerbi.com/view?r=eyJrIjoiN2JhMWNmYjMtOWRiNy00OTFlLTg5ODItMWU1ZWZhYzVhNWFjIiwidCI6IjZmZjM3NGY1LWUzZWItNGM2Zi1iN2I1LTUwOTE2NDA5MzdmOCJ9"
         },
@@ -4735,8 +4975,8 @@
         }
       ],
       "source": {
-        "title": "Prévia do quadro de horários BSI 2027.1 (16/12/2026)",
-        "url": "apps/assistente/"
+        "title": "Quadro de Horários BSI 2027.1",
+        "url": "https://ifbaedubr-my.sharepoint.com/:x:/g/personal/rodrigobonfim_ifba_edu_br/cQrc5EAKSjEqTohwO5S8ToSiEgUD14pGiVmOs8YInZq8QwJQdQ?rtime=zEjXM4Bc30g"
       }
     }
   ]

@@ -100,21 +100,74 @@ const norm = (s = '') =>
     .replace(/\s+/g, ' ')
     .trim();
 
-const tokens = (s = '') =>
-  norm(s)
-    .split(' ')
-    .filter((t) => t.length >= 2 && !['de', 'da', 'do', 'das', 'dos', 'em', 'na', 'no', 'para', 'com', 'que', 'qual', 'quais', 'como', 'onde', 'sobre', 'uma', 'uns', 'por'].includes(t));
+const WORKER_STOP = new Set(['a','o','as','os','e','em','de','da','do','das','dos','na','no','nas','nos','ao','aos','um','uma','uns','umas','para','por','com','que','se','qual','quais','como','onde','sobre']);
+const WORKER_PREFIX = new Set(['pre','pos','co','sub','semi','anti','auto','inter','vice','e']);
+
+const tokens = (s = '') => {
+  const raw = String(s || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/\btranacamento\b/g, 'trancamento')
+    .replace(/\btrancamneto\b/g, 'trancamento')
+    .replace(/\bmatricual\b/g, 'matricula')
+    .replace(/\bmatriucula\b/g, 'matricula')
+    .replace(/\bcauculo\b/g, 'calculo')
+    .replace(/\bcrecencio\b/g, 'crescencio')
+    .replace(/\bcaledario\b/g, 'calendario')
+    .replace(/\bfluxogama\b/g, 'fluxograma')
+    .replace(/[^a-z0-9\s-]/g, ' ')
+    .replace(/-{2,}/g, ' ')
+    .trim();
+  const parts = raw.split(/\s+/).map((t) => t.replace(/^-+|-+$/g, '')).filter(Boolean);
+  const out = [];
+  for (let i = 0; i < parts.length; i += 1) {
+    const t = parts[i];
+    if (t.includes('-')) {
+      const segs = t.split('-').filter(Boolean);
+      if (segs.length >= 2) { out.push(segs.join('-')); continue; }
+    }
+    if (i < parts.length - 1 && WORKER_PREFIX.has(t) && !WORKER_STOP.has(parts[i + 1]) && parts[i + 1].length >= 4) {
+      out.push(`${t}-${parts[i + 1]}`);
+      i += 1;
+      continue;
+    }
+    if (WORKER_STOP.has(t)) continue;
+    if (t.length >= 3 || ['si','ti','ia','ru','bd','lp','so'].includes(t)) out.push(t);
+  }
+  return [...new Set(out)];
+};
 
 const listFrom = (v) => (Array.isArray(v) ? v : v && typeof v === 'object' ? Object.values(v) : []);
 
-function scoreText(queryTokens, haystack) {
-  const h = norm(haystack);
-  if (!h || !queryTokens.length) return 0;
-  let score = 0;
-  for (const t of queryTokens) {
-    if (h.includes(t)) score += t.length >= 4 ? 3 : 1;
+function termMatchesNorm(haystackNorm, term) {
+  const esc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  if (term.includes('-')) {
+    const [p, s] = term.split('-');
+    const stem = s.length >= 5 && s.endsWith('s') ? `${esc(s.slice(0, -1))}s?` : `${esc(s)}s?`;
+    return new RegExp(`(?:^| )(?:${esc(p)} ?${stem}|${esc(p)}${stem})(?: |$)`).test(haystackNorm);
   }
-  return score;
+  const base = term.length >= 5 && term.endsWith('s') ? term.slice(0, -1) : term;
+  return new RegExp(`(?:^| )${esc(base)}s?(?: |$)`).test(haystackNorm);
+}
+
+function scoreText(queryTokens, haystack, phraseNorm = '') {
+  const h = norm(haystack);
+  if (!h || !queryTokens.length) return { score: 0, matched: 0 };
+  let score = 0;
+  let matched = 0;
+  for (const t of queryTokens) {
+    if (termMatchesNorm(h, t)) {
+      matched += 1;
+      score += t.length >= 4 ? 4 : 2;
+    }
+  }
+  if (!matched) return { score: 0, matched: 0 };
+  if (phraseNorm && queryTokens.length >= 2 && new RegExp(`(?:^| )${phraseNorm.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?: |$)`).test(h)) {
+    score += 10;
+  }
+  if (matched === queryTokens.length) score += 6;
+  return { score, matched };
 }
 
 function schedulePeriodLabel() {
@@ -722,27 +775,39 @@ function searchCalendar(query) {
 
 function searchCatalogAndDocs(query) {
   const qTokens = tokens(query);
+  if (!qTokens.length) return null;
+  const phraseNorm = norm(query);
   const catalogItems = listFrom(offlineCatalog?.items);
   const docs = listFrom(manifestSummary?.documents || manifestSummary);
 
-  const combined = [
-    ...catalogItems.map((i) => ({
-      title: i.title || 'Item do HUB',
-      summary: i.summary || '',
-      url: i.url || '',
-      kind: i.kind || 'hub',
-      score: scoreText(qTokens, `${i.title || ''} ${i.summary || ''} ${(i.tags || []).join(' ')} ${i.category || ''}`)
-    })),
-    ...docs.map((d) => ({
-      title: d.title || d.name || d.id || 'Documento oficial',
-      summary: d.summary || d.description || '',
-      url: d.url || d.path || d.file || '',
-      kind: 'document',
-      score: scoreText(qTokens, `${d.title || ''} ${d.summary || ''} ${(d.tags || []).join(' ')} ${d.type || ''} ${d.category || ''}`)
-    }))
-  ]
-    .filter((x) => x.score > 0)
-    .sort((a, b) => b.score - a.score)
+  const rawCombined = [
+    ...catalogItems.map((i) => {
+      const res = scoreText(qTokens, `${i.title || ''} ${i.summary || ''} ${(i.tags || []).join(' ')} ${i.category || ''}`, phraseNorm);
+      return {
+        title: i.title || 'Item do HUB',
+        summary: i.summary || '',
+        url: i.url || '',
+        kind: i.kind || 'hub',
+        score: res.score,
+        matched: res.matched
+      };
+    }),
+    ...docs.map((d) => {
+      const res = scoreText(qTokens, `${d.title || ''} ${d.summary || ''} ${(d.tags || []).join(' ')} ${d.type || ''} ${d.category || ''}`, phraseNorm);
+      return {
+        title: d.title || d.name || d.id || 'Documento oficial',
+        summary: d.summary || d.description || '',
+        url: d.url || d.path || d.file || '',
+        kind: 'document',
+        score: res.score,
+        matched: res.matched
+      };
+    })
+  ].filter((x) => x.score > 0);
+
+  const strict = qTokens.length >= 2 ? rawCombined.filter((x) => x.matched === qTokens.length) : rawCombined;
+  const combined = (strict.length ? strict : rawCombined)
+    .sort((a, b) => (b.matched - a.matched) || (b.score - a.score))
     .slice(0, 5);
 
   if (!combined.length) return null;

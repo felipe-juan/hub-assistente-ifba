@@ -70,6 +70,26 @@ function faqGuideSources(guide) {
   return dedupeSources(list, 3);
 }
 
+const ALLOWED_ORIGINS = new Set([
+  'https://felipe-juan.github.io',
+  'http://localhost:8000',
+  'http://127.0.0.1:8000',
+  'http://localhost:8787',
+  'http://127.0.0.1:8787'
+]);
+
+function corsHeaders(request) {
+  const origin = request?.headers?.get?.('origin') || '';
+  const allowOrigin = origin && ALLOWED_ORIGINS.has(origin) ? origin : '*';
+  return {
+    'access-control-allow-origin': allowOrigin,
+    'access-control-allow-methods': 'GET, POST, OPTIONS',
+    'access-control-allow-headers': 'Content-Type, Accept',
+    'vary': 'Origin',
+    'cache-control': 'no-store'
+  };
+}
+
 const CORS = {
   'access-control-allow-origin': '*',
   'access-control-allow-methods': 'GET, POST, OPTIONS',
@@ -77,11 +97,63 @@ const CORS = {
   'cache-control': 'no-store'
 };
 
-const json = (data, status = 200) =>
+const json = (data, status = 200, request = null) =>
   new Response(JSON.stringify(data), {
     status,
-    headers: { ...CORS, 'content-type': 'application/json; charset=utf-8' }
+    headers: { ...(request ? corsHeaders(request) : CORS), 'content-type': 'application/json; charset=utf-8' }
   });
+
+const MAX_WRITE_BYTES = 4096;
+const RATE_LIMIT_WINDOW_MS = 60_000;
+const RATE_LIMIT_MAX_WRITES = 12;
+const writeBuckets = new Map();
+
+function checkWriteRateLimit(request, bucketKey = 'write', nowMs = Date.now()) {
+  const ip = request?.headers?.get?.('cf-connecting-ip')
+    || request?.headers?.get?.('x-forwarded-for')?.split(',')[0]?.trim()
+    || 'anon';
+  const key = `${bucketKey}:${ip}`;
+  const entry = writeBuckets.get(key);
+  if (!entry || nowMs - entry.start >= RATE_LIMIT_WINDOW_MS) {
+    writeBuckets.set(key, { start: nowMs, count: 1 });
+    if (writeBuckets.size > 2000) {
+      for (const [k, v] of writeBuckets) if (nowMs - v.start >= RATE_LIMIT_WINDOW_MS) writeBuckets.delete(k);
+    }
+    return true;
+  }
+  if (entry.count >= RATE_LIMIT_MAX_WRITES) return false;
+  entry.count += 1;
+  return true;
+}
+
+async function readBoundedJson(request, maxBytes = MAX_WRITE_BYTES) {
+  const cl = Number(request?.headers?.get?.('content-length') || 0);
+  if (cl > maxBytes) return { error: 'Payload muito grande.', status: 413 };
+  const raw = await request.text();
+  if (raw.length > maxBytes) return { error: 'Payload muito grande.', status: 413 };
+  try {
+    const parsed = JSON.parse(raw || '{}');
+    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return { error: 'JSON inválido.', status: 400 };
+    return { body: parsed };
+  } catch {
+    return { error: 'JSON inválido.', status: 400 };
+  }
+}
+
+async function recordRadar(env, { query, matched, source, reason = '' }) {
+  if (!env?.DB) return;
+  const cleanQuery = String(query || '').replace(/\s+/g, ' ').trim().slice(0, 320);
+  if (!cleanQuery) return;
+  const cleanSource = source === 'fallback' ? 'fallback' : (source === 'downvote' ? 'downvote' : '');
+  if (!cleanSource) return;
+  const matchedFlag = matched ? 1 : 0;
+  const cleanReason = String(reason || '').replace(/\s+/g, ' ').trim().slice(0, 120);
+  try {
+    await env.DB.prepare(
+      'INSERT INTO feedback_radar (query, matched_flag, source, reason) VALUES (?, ?, ?, ?)'
+    ).bind(cleanQuery, matchedFlag, cleanSource, cleanReason).run();
+  } catch {}
+}
 
 const norm = (s = '') =>
   String(s || '')
@@ -1787,13 +1859,13 @@ async function handleTccs(url) {
 
 export default {
   async fetch(request, env) {
-    if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
+    if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: corsHeaders(request) });
 
     const url = new URL(request.url);
     const path = url.pathname.replace(/\/+$/, '') || '/';
 
     if (request.method === 'GET' && (path === '/health' || path === '/hub-assistente/health')) {
-      return json({ ok: true, version: VERSION, service: 'hub-assistente-ifba', runtime: 'cloudflare-workers' });
+      return json({ ok: true, version: VERSION, service: 'hub-assistente-ifba', runtime: 'cloudflare-workers' }, 200, request);
     }
 
     if (request.method === 'GET' && path.endsWith('/api/assistant/popular')) {
@@ -1806,27 +1878,96 @@ export default {
 
     if (request.method === 'POST' && path.endsWith('/api/assistant/reset')) {
       const body = await request.json().catch(() => ({}));
-      return json({ ok: true, sessionId: body.sessionId || crypto.randomUUID() });
+      return json({ ok: true, sessionId: body.sessionId || crypto.randomUUID() }, 200, request);
     }
 
     if (request.method === 'POST' && path.endsWith('/api/assistant/context/clear')) {
-      return json({ ok: true });
+      return json({ ok: true }, 200, request);
     }
 
     if (request.method === 'POST' && path.endsWith('/api/assistant/feedback')) {
-      const body = await request.json().catch(() => ({}));
-      if (env.DB) {
-        await env.DB.prepare(
-          'INSERT INTO feedback_logs (session_id, message_id, value, reason_code, comment) VALUES (?, ?, ?, ?, ?)'
-        ).bind(
-          String(body.sessionId || ''),
-          String(body.messageId || ''),
-          String(body.value || ''),
-          String(body.reasonCode || ''),
-          String(body.comment || '').slice(0, 500)
-        ).run();
+      if (!checkWriteRateLimit(request, 'feedback')) {
+        return json({ ok: false, error: 'Muitas tentativas. Aguarde um minuto.' }, 429, request);
       }
-      return json({ ok: true });
+      const parsed = await readBoundedJson(request);
+      if (parsed.error) return json({ ok: false, error: parsed.error }, parsed.status, request);
+      const body = parsed.body;
+      const value = String(body.value || '').trim();
+      const reasonCode = String(body.reasonCode || '').trim().slice(0, 60);
+      const comment = String(body.comment || '').replace(/\s+/g, ' ').trim().slice(0, 500);
+      const queryText = String(body.query || '').replace(/\s+/g, ' ').trim().slice(0, 320);
+      if (env.DB) {
+        if (value === 'not-helpful' && queryText) {
+          await recordRadar(env, {
+            query: queryText,
+            matched: body.matched !== false,
+            source: 'downvote',
+            reason: comment || reasonCode || 'not-helpful'
+          });
+        }
+        try {
+          await env.DB.prepare(
+            'INSERT INTO feedback_logs (session_id, message_id, value, reason_code, comment) VALUES (?, ?, ?, ?, ?)'
+          ).bind(
+            String(body.sessionId || '').slice(0, 80),
+            String(body.messageId || '').slice(0, 80),
+            value.slice(0, 30),
+            reasonCode,
+            comment
+          ).run();
+        } catch {}
+      }
+      return json({ ok: true, recordedRadar: value === 'not-helpful' && Boolean(queryText) }, 200, request);
+    }
+
+    if (request.method === 'POST' && path.endsWith('/api/feedback/radar')) {
+      if (!checkWriteRateLimit(request, 'radar')) {
+        return json({ ok: false, error: 'Muitas tentativas. Aguarde um minuto.' }, 429, request);
+      }
+      const parsed = await readBoundedJson(request);
+      if (parsed.error) return json({ ok: false, error: parsed.error }, parsed.status, request);
+      const body = parsed.body;
+      const queryText = String(body.query || '').replace(/\s+/g, ' ').trim();
+      const source = String(body.source || '').trim();
+      if (!queryText || queryText.length > 320) {
+        return json({ ok: false, error: 'Consulta inválida (1–320 caracteres).' }, 400, request);
+      }
+      if (source !== 'fallback' && source !== 'downvote') {
+        return json({ ok: false, error: 'Origem inválida (apenas fallback ou downvote).' }, 400, request);
+      }
+      await recordRadar(env, {
+        query: queryText,
+        matched: Boolean(body.matched),
+        source,
+        reason: String(body.reason || '').slice(0, 120)
+      });
+      return json({ ok: true }, 201, request);
+    }
+
+    if (request.method === 'POST' && path.endsWith('/api/reports')) {
+      if (!checkWriteRateLimit(request, 'report')) {
+        return json({ ok: false, error: 'Muitas tentativas. Aguarde um minuto.' }, 429, request);
+      }
+      const parsed = await readBoundedJson(request);
+      if (parsed.error) return json({ ok: false, error: parsed.error }, parsed.status, request);
+      const body = parsed.body;
+      const item = String(body.item || '').replace(/\s+/g, ' ').trim();
+      const description = String(body.description || '').replace(/\s+/g, ' ').trim();
+      const pagePath = String(body.page || '').replace(/\s+/g, ' ').trim().slice(0, 160);
+      if (item.length < 2 || item.length > 140) {
+        return json({ ok: false, error: 'Informe qual item ou seção (2–140 caracteres).' }, 400, request);
+      }
+      if (description.length < 5 || description.length > 500) {
+        return json({ ok: false, error: 'Descreva o que mudou ou está errado (5–500 caracteres).' }, 400, request);
+      }
+      let reportId = null;
+      if (env.DB) {
+        const res = await env.DB.prepare(
+          'INSERT INTO update_reports (item_section, description, page_path) VALUES (?, ?, ?)'
+        ).bind(item, description, pagePath).run();
+        reportId = res?.meta?.last_row_id ?? null;
+      }
+      return json({ ok: true, id: reportId }, 201, request);
     }
 
     if (request.method === 'POST' && path.endsWith('/api/assistant/message')) {
@@ -1835,7 +1976,7 @@ export default {
       const sessionId = String(body.sessionId || crypto.randomUUID());
       const priorContext = body.context && typeof body.context === 'object' ? body.context : null;
       const nowMs = Number.isFinite(Number(body.now)) ? Number(body.now) : Date.now();
-      if (!message) return json({ error: 'Mensagem vazia.' }, 400);
+      if (!message) return json({ error: 'Mensagem vazia.' }, 400, request);
 
       // 1. Standalone high-confidence topic pivots always win over stale context
       // 2. Concise follow-up resolution uses priorContext before bare fallbacks
@@ -1860,6 +2001,9 @@ export default {
         await env.DB.prepare(
           'INSERT INTO query_logs (session_id, message, normalized_subject, intent) VALUES (?, ?, ?, ?)'
         ).bind(sessionId, message.slice(0, 500), subject.slice(0, 120), intent).run();
+        if (intent === 'fallback') {
+          await recordRadar(env, { query: message, matched: false, source: 'fallback', reason: 'unanswered' });
+        }
       }
 
       return json({
@@ -1871,9 +2015,9 @@ export default {
         context: match?.context || null,
         clearsContext: Boolean(match?.clearsContext),
         meta: { version: VERSION, intent, cardId: match?.cardId || null }
-      });
+      }, 200, request);
     }
 
-    return json({ error: 'Not found' }, 404);
+    return json({ error: 'Not found' }, 404, request);
   }
 };

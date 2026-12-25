@@ -1579,37 +1579,41 @@ function searchCatalogAndDocs(query) {
   };
 }
 
-async function handlePopular(env, period) {
+async function handlePopular(env, period, request = null) {
   const clean = ['today', 'week', 'month'].includes(period) ? period : 'today';
   const hours = clean === 'month' ? 24 * 30 : clean === 'week' ? 24 * 7 : 24;
   const now = Date.now();
   const startIso = new Date(now - hours * 3600_000).toISOString();
   const prevStartIso = new Date(now - hours * 2 * 3600_000).toISOString();
 
-  if (!env.DB) return json({ ok: true, period: clean, startIso, series: 'human_question_v2', items: [] });
+  if (!env?.DB) return json({ ok: true, period: clean, startIso, series: 'human_question_v2', items: [] }, 200, request);
 
-  const curr = await env.DB.prepare(
-    `SELECT normalized_subject AS subject, MIN(message) AS prompt, COUNT(*) AS count
-     FROM query_logs WHERE created_at >= ? GROUP BY normalized_subject ORDER BY count DESC LIMIT 8`
-  ).bind(startIso).all();
+  try {
+    const curr = await env.DB.prepare(
+      `SELECT normalized_subject AS subject, MIN(message) AS prompt, COUNT(*) AS count
+       FROM query_logs WHERE created_at >= ? GROUP BY normalized_subject ORDER BY count DESC LIMIT 8`
+    ).bind(startIso).all();
 
-  const prev = await env.DB.prepare(
-    `SELECT normalized_subject AS subject, COUNT(*) AS count
-     FROM query_logs WHERE created_at >= ? AND created_at < ? GROUP BY normalized_subject`
-  ).bind(prevStartIso, startIso).all();
+    const prev = await env.DB.prepare(
+      `SELECT normalized_subject AS subject, COUNT(*) AS count
+       FROM query_logs WHERE created_at >= ? AND created_at < ? GROUP BY normalized_subject`
+    ).bind(prevStartIso, startIso).all();
 
-  const prevMap = new Map((prev.results || []).map((r) => [r.subject, Number(r.count || 0)]));
-  const items = (curr.results || []).map((r) => {
-    const count = Number(r.count || 0);
-    return {
-      subject: r.subject,
-      prompt: r.prompt || r.subject,
-      count,
-      trend: count - (prevMap.get(r.subject) || 0)
-    };
-  });
+    const prevMap = new Map((prev.results || []).map((r) => [r.subject, Number(r.count || 0)]));
+    const items = (curr.results || []).map((r) => {
+      const count = Number(r.count || 0);
+      return {
+        subject: r.subject,
+        prompt: r.prompt || r.subject,
+        count,
+        trend: count - (prevMap.get(r.subject) || 0)
+      };
+    });
 
-  return json({ ok: true, period: clean, startIso, series: 'human_question_v2', items });
+    return json({ ok: true, period: clean, startIso, series: 'human_question_v2', items }, 200, request);
+  } catch {
+    return json({ ok: true, period: clean, startIso, series: 'human_question_v2', items: [] }, 200, request);
+  }
 }
 
 const RI_UI = 'https://repositorio.ifba.edu.br';
@@ -1786,7 +1790,7 @@ async function fetchPdfUrl(uuid) {
   }
 }
 
-async function handleTccs(url) {
+async function handleTccs(url, request = null) {
   const q = (url.searchParams.get('q') || '').trim();
   const advisor = (url.searchParams.get('advisor') || '').trim();
   const author = (url.searchParams.get('author') || '').trim();
@@ -1858,9 +1862,9 @@ async function handleTccs(url) {
       })
     );
 
-    return json({ ok: true, results, searchUrl, collectionUrl: VCA_COLLECTION_URL, cached: false, stale: false });
+    return json({ ok: true, results, searchUrl, collectionUrl: VCA_COLLECTION_URL, cached: false, stale: false }, 200, request);
   } catch {
-    return json({ ok: true, results: [], searchUrl, collectionUrl: VCA_COLLECTION_URL, cached: false, stale: true, error: 'Consulta temporariamente indisponível.' });
+    return json({ ok: true, results: [], searchUrl, collectionUrl: VCA_COLLECTION_URL, cached: false, stale: true, error: 'Consulta temporariamente indisponível.' }, 200, request);
   }
 }
 
@@ -1884,11 +1888,11 @@ export default {
     }
 
     if (request.method === 'GET' && path.endsWith('/api/assistant/popular')) {
-      return handlePopular(env, url.searchParams.get('period') || 'today');
+      return handlePopular(env, url.searchParams.get('period') || 'today', request);
     }
 
     if (request.method === 'GET' && path.endsWith('/api/assistant/tccs')) {
-      return handleTccs(url);
+      return handleTccs(url, request);
     }
 
     if (request.method === 'POST' && path.endsWith('/api/assistant/reset')) {

@@ -262,7 +262,7 @@
         [
           "Probabilidade e Estatística (T4)",
           "3º semestre",
-          "segunda-feira e quinta-feira",
+          "quinta-feira",
           "18h30–20h10 e 20h20–22h",
           "Sala não informada",
           "MATV06 - 1288 - T4 - 2027.1",
@@ -271,7 +271,7 @@
         [
           "Probabilidade e Estatística (T3)",
           "3º semestre",
-          "segunda-feira e quinta-feira",
+          "segunda-feira",
           "18h30–20h10 e 20h20–22h",
           "Sala não informada",
           "MATV06 - 1288 - T3 - 2027.1",
@@ -1228,28 +1228,6 @@
       "credits": 4,
       "semester": "3º semestre",
       "semesterNumber": 3,
-      "day": "segunda-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
-      "room": "Sala não informada",
-      "professor": "Carlos André Pereira de Jesus Silva",
-      "professors": [
-        "Carlos André Pereira de Jesus Silva"
-      ],
-      "professorIdentifier": "carlos",
-      "professorIdentifiers": [
-        "carlos"
-      ],
-      "professorEmail": "carlos.pereira@ifba.edu.br",
-      "isPreliminary": true
-    },
-    {
-      "discipline": "Probabilidade e Estatística (T4)",
-      "offerCode": "MATV06 - 1288 - T4 - 2027.1",
-      "code": "MATV06",
-      "credits": 4,
-      "semester": "3º semestre",
-      "semesterNumber": 3,
       "day": "quinta-feira",
       "hours": "18h30–20h10 e 20h20–22h",
       "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
@@ -1273,28 +1251,6 @@
       "semester": "3º semestre",
       "semesterNumber": 3,
       "day": "segunda-feira",
-      "hours": "18h30–20h10 e 20h20–22h",
-      "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
-      "room": "Sala não informada",
-      "professor": "Carlos André Pereira de Jesus Silva",
-      "professors": [
-        "Carlos André Pereira de Jesus Silva"
-      ],
-      "professorIdentifier": "carlos",
-      "professorIdentifiers": [
-        "carlos"
-      ],
-      "professorEmail": "carlos.pereira@ifba.edu.br",
-      "isPreliminary": true
-    },
-    {
-      "discipline": "Probabilidade e Estatística (T3)",
-      "offerCode": "MATV06 - 1288 - T3 - 2027.1",
-      "code": "MATV06",
-      "credits": 4,
-      "semester": "3º semestre",
-      "semesterNumber": 3,
-      "day": "quinta-feira",
       "hours": "18h30–20h10 e 20h20–22h",
       "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
       "room": "Sala não informada",
@@ -2529,10 +2485,9 @@
       "semester": "3º semestre",
       "semesterNumber": 3,
       "days": [
-        "segunda-feira",
         "quinta-feira"
       ],
-      "day": "segunda-feira e quinta-feira",
+      "day": "quinta-feira",
       "hours": "18h30–20h10 e 20h20–22h",
       "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
       "room": "Sala não informada",
@@ -2550,10 +2505,9 @@
       "semester": "3º semestre",
       "semesterNumber": 3,
       "days": [
-        "segunda-feira",
-        "quinta-feira"
+        "segunda-feira"
       ],
-      "day": "segunda-feira e quinta-feira",
+      "day": "segunda-feira",
       "hours": "18h30–20h10 e 20h20–22h",
       "timeSlots": "1º Horário (18:30-19:20); 2º Horário (19:20-20:10); 5º Horário (20:20-21:10); 6º Horário (21:10-22:00)",
       "room": "Sala não informada",
@@ -3859,7 +3813,7 @@
   },
   "assistance": {
     "title": "PAAE — Guia de Auxílios e Bolsas",
-    "text": "**PAAE — Auxílios e Bolsas (IFBA Vitória da Conquista)**\n\nO Programa de Assistência e Apoio ao Estudante atende estudantes regularmente matriculados em situação de vulnerabilidade socioeconômica. A seleção considera renda, composição familiar, moradia, saúde, participação em programas sociais e histórico acadêmico.\n\n**Modalidades e valores de referência (edital 2025)**\n- **Bolsa Estudo:** R$ 759,00/mês\n- **Auxílio Transporte:** R$ 240,00/mês (Vitória da Conquista) ou R$ 300,00/mês (outros municípios, distritos ou zona rural)\n- **Auxílio Moradia:** R$ 450,00/mês\n- **Auxílio Cópia e Impressão:** R$ 80,00/mês\n- **Auxílio Alimentação:** uma refeição diária no refeitório (não é pagamento em dinheiro)\n- **Auxílio para Aquisições / Almoxarifado Social:** materiais escolares, fardamento e necessidades acadêmicas, com valor definido após análise\n- **Auxílio para Óculos:** custeio de óculos de grau ou lentes (em 2025, sem valor fixo; exigiu relatório oftalmológico, receita válida e três orçamentos, sujeito ao orçamento disponível)\n- **Bolsa PINA:** vinculada a Projeto de Incentivo à Aprendizagem, conforme seleção e edital específicos\n\n⚠️ **Atenção:** os valores acima são referências de 2025 e podem mudar. A concessão depende da avaliação social, das vagas e do orçamento; o resultado individual sai no SUAP.\n\n**Como solicitar**\n1. Acompanhe a publicação do edital do PAAE\n2. Faça ou atualize a caracterização socioeconômica no SUAP\n3. Inscreva-se no edital e envie toda a documentação exigida\n4. Acompanhe homologação, resultado preliminar, recursos e resultado final pelo SUAP\n\n**Contato do Serviço Social**\n- E-mail: servicosocial.ifba@gmail.com\n- WhatsApp: (71) 3190-9279 (apenas mensagens)\n- Instagram: `@servicosocial.ifba.vdc`\n- Página oficial: https://portal.ifba.edu.br/conquista/ensino/servico-social-1\n- Inscrição e resultados: https://suap.ifba.edu.br/",
+    "text": "**PAAE — Auxílios e Bolsas (IFBA Vitória da Conquista)**\n\nO Programa de Assistência e Apoio ao Estudante atende estudantes regularmente matriculados em situação de vulnerabilidade socioeconômica. A seleção considera renda, composição familiar, moradia, saúde, participação em programas sociais e histórico acadêmico.\n\n**Modalidades e valores de referência (edital 2025)**\n- **Bolsa Estudo:** R$ 759,00/mês\n- **Auxílio Transporte:** R$ 240,00/mês (Vitória da Conquista) ou R$ 300,00/mês (outros municípios, distritos ou zona rural)\n- **Auxílio Moradia:** R$ 450,00/mês\n- **Auxílio Cópia e Impressão:** R$ 80,00/mês\n- **Auxílio Alimentação:** uma refeição diária no refeitório (não é pagamento em dinheiro)\n- **Auxílio para Aquisições / Almoxarifado Social:** materiais escolares, fardamento e necessidades acadêmicas, com valor definido após análise\n- **Auxílio para Óculos:** custeio de óculos de grau ou lentes (em 2025, sem valor fixo; exigiu relatório oftalmológico, receita válida e três orçamentos, sujeito ao orçamento disponível)\n- **Bolsa PINA:** vinculada a Projeto de Incentivo à Aprendizagem, conforme seleção e edital específicos\n\n⚠️ **Atenção:** os valores acima são referências de 2025 e podem mudar, e **não há auxílio emergencial** no IFBA Campus Vitória da Conquista (os auxílios seguem os editais regulares do PAAE). A concessão depende da avaliação social, das vagas e do orçamento; o resultado individual sai no SUAP.\n\n**Como solicitar**\n1. Acompanhe a publicação do edital do PAAE\n2. Faça ou atualize a caracterização socioeconômica no SUAP\n3. Inscreva-se no edital e envie toda a documentação exigida\n4. Acompanhe homologação, resultado preliminar, recursos e resultado final pelo SUAP\n\n**GAE / Serviço Social (Atendimento presencial e contatos)**\n- Localização: **Bloco C, salas 01 e 02** (Gerência de Assistência Estudantil — GAE)\n- E-mail: servicosocial.ifba@gmail.com\n- WhatsApp: (71) 3190-9279 (apenas mensagens)\n- Instagram: `@servicosocial.ifba.vdc`\n- Página oficial: https://portal.ifba.edu.br/conquista/ensino/servico-social-1\n- Inscrição e resultados: https://suap.ifba.edu.br/",
     "sourceUrl": "https://portal.ifba.edu.br/conquista/ensino/servico-social-1",
     "sourceTitle": "Serviço Social do IFBA Vitória da Conquista",
     "verifiedAt": "2026-08-04",
@@ -4035,12 +3989,13 @@
         "\\b(?:segunda\\s+chamada|2a\\s+chamada|2\\s+chamada|perdi\\s+(?:a|uma)\\s+prova|faltei\\s+(?:a|na)\\s+prova)\\b",
         "\\b(?:revisao\\s+de\\s+(?:prova|exame|nota)|pedir\\s+revisao\\s+(?:da|de)\\s+(?:prova|nota|exame))\\b",
         "\\b(?:atestado\\s+medico|atestado\\s+abona|abono\\s+de\\s+faltas?|justificar\\s+faltas?|exercicios?\\s+domiciliares?|atendimento\\s+domiciliar|regime\\s+domiciliar)\\b",
-        "\\batestado\\b.*\\b(?:prova\\s+final|final|falta|faltas|protocolo|enviar|mandar)\\b"
+        "\\batestado\\b.*\\b(?:prova\\s+final|final|falta|faltas|protocolo|enviar|mandar)\\b",
+        "\\b(?:revisao\\s+de\\s+nota|pedir\\s+revisao\\s+da\\s+nota|contestar\\s+nota)\\b"
       ],
       "exclude": [
         "\\b(?:guarda\\s+religiosa|crenca|religiao|adventista|sabatista)\\b"
       ],
-      "text": "**Segunda Chamada, Revisão, Atestado e Exercício Domiciliar**\nNormas Acadêmicas — CONSEPE Res. 23/2019\n\n**Segunda chamada (Art. 114)**\n- Vale para qualquer atividade avaliativa mediante requerimento via **Protocolo** em até **2 dias úteis** após o término do afastamento\n- Exige comprovação documental (saúde, serviço militar, voto, convocação judicial/eleitoral etc.)\n- A Coordenação emite parecer e comunica o docente\n- Faltas por participação em reuniões do Colegiado também garantem justificativa e segunda chamada (Art. 8º)\n\n**Revisão de exame final (Art. 122)**\n- Prazo: até **48 horas** após a publicação do resultado, via Protocolo/CORES dirigido à Coordenação\n- 1ª instância: reavaliação pelo docente; persistindo divergência, recurso em 2ª instância para banca de **3 docentes** nomeada pelo Colegiado\n\n**Atestado e Atendimento Domiciliar (Art. 105–110)**\n- Atestados isolados fundamentam segunda chamada, mas **não eliminam** a exigência mínima de **75% de frequência**\n- Para afastamentos **superiores a 15 dias** (doença infectocontagiosa, tratamento de saúde, cuidado de familiar de 1º grau com parecer do Serviço Social ou licença-gestante de até 6 meses), é possível requerer **Atendimento Domiciliar** via Protocolo\n- Duração: até **60 dias** (prorrogável por igual período), com frequência computada; não se aplica a estágios nem a atividades práticas que exijam presença física",
+      "text": "**Segunda Chamada, Revisão, Atestado e Exercício Domiciliar**\nNormas Acadêmicas — CONSEPE Res. 23/2019\n\n**Segunda chamada (Art. 114)**\n- Vale para qualquer atividade avaliativa mediante requerimento via **Protocolo** em até **2 dias úteis** após o término do afastamento\n- Exige comprovação documental (saúde, serviço militar, voto, convocação judicial/eleitoral etc.)\n- A Coordenação emite parecer e comunica o docente\n- Faltas por participação em reuniões do Colegiado também garantem justificativa e segunda chamada (Art. 8º)\n\n**Revisão de nota e de exame final (Art. 122)**\n- Prazo: até **48 horas** após a publicação do resultado, via Protocolo/CORES dirigido à Coordenação\n- 1ª instância: reavaliação pelo docente; persistindo divergência, recurso em 2ª instância para banca de **3 docentes** nomeada pelo Colegiado\n\n**Atestado e Atendimento Domiciliar (Art. 105–110)**\n- Atestados isolados fundamentam segunda chamada, mas **não eliminam** a exigência mínima de **75% de frequência**\n- Para afastamentos **superiores a 15 dias** (doença infectocontagiosa, tratamento de saúde, cuidado de familiar de 1º grau com parecer do Serviço Social ou licença-gestante de até 6 meses), é possível requerer **Atendimento Domiciliar** via Protocolo\n- Duração: até **60 dias** (prorrogável por igual período), com frequência computada; não se aplica a estágios nem a atividades práticas que exijam presença física",
       "actions": [
         {
           "label": "Abrir Protocolo",
@@ -4147,7 +4102,7 @@
         "\\b(?:doacao\\s+de\\s+sangue|alura|udemy|dio|curso\\s+online|optativa\\s+extra)\\b.*\\b(?:horas?\\s+complementares?|atividades?\\s+complementares?|barema|conta\\s+como\\s+hora)\\b"
       ],
       "exclude": [],
-      "text": "**Barema e Atividades Complementares — BSI**\nRegulamentos 2024\n\n**Carga horária obrigatória**\n- **PPC 2024:** **110 horas**, distribuídas em no mínimo **3 das 7 categorias** (atividades das disciplinas de **ACEX I–IV não contam**, Art. 11 §2º)\n- **Matrizes 2010–2017:** **200 horas**, também em no mínimo **3 das 7 categorias**\n\n**Como e quando solicitar validação**\n- Pré-requisito: ter concluído com aprovação ao menos **60% da carga horária total do curso** (Art. 3º §2º)\n- Envio: encaminhe a **planilha do Barema preenchida** e os comprovantes para a **CAAC** em caac.bsi.vdc@ifba.edu.br (mesmo canal para dúvidas; prazo de recurso de **15 dias letivos**, Art. 18–19)\n- Certificados do campus (Week-IT, SACTEC, GruPy-VCA e minicursos): emita em http://certificados.conquista.ifba.edu.br/\n\n**Exemplos que pontuam (PPC 2024)**\n- Estágio não obrigatório, monitoria e pesquisa\n- Cursos de capacitação (inclusive Alura, DIO e Udemy — até 30h)\n- Atuação em BTECH Jr., DASI, Colegiado e Atlética\n- Doação de sangue e optativas extras (comprovadas no histórico do SUAP)\n\nUse o simulador **Barema** no HUB para conferir tetos e documentos exigidos em cada item.",
+      "text": "**Barema e Atividades Complementares — BSI**\nRegulamentos 2024\n\n**Carga horária obrigatória**\n- **PPC 2024:** **110 horas**, distribuídas em no mínimo **3 das 7 categorias** (atividades das disciplinas de **ACEX I–IV não contam**, Art. 11 §2º)\n- **Matrizes 2010–2017:** **200 horas**, também em no mínimo **3 das 7 categorias**\n\n**Como e quando solicitar validação**\n- Pré-requisito: ter concluído com aprovação ao menos **60% da carga horária total do curso** (Art. 3º §2º)\n- Envio: encaminhe a **planilha do Barema preenchida** e os comprovantes para a **CAAC** em caac.bsi.vdc@ifba.edu.br (mesmo canal para dúvidas; prazo de recurso de **15 dias letivos**, Art. 18–19)\n- Certificados do campus (Week-IT, SACTEC, GruPy-VCA e minicursos): emita em http://certificados.conquista.ifba.edu.br/\n\n**Exemplos que pontuam (PPC 2024)**\n- Estágio não obrigatório, monitoria e pesquisa\n- Cursos de capacitação (inclusive Alura, DIO e Udemy — até 30h)\n- Atuação em BTECH Jr., DASI, Colegiado e Atlética\n- Doação de sangue e optativas extras (comprovadas no histórico do SUAP)\n\nUse o simulador **Barema** no HUB para conferir tetos e documentos exigidos em cada item.\n\n**Tetos por categoria no Barema (PPC 2024 — total 110h em ≥ 3 categorias)**\n- **Ensino:** até **50h** · **Pesquisa:** até **50h** · **Extensão:** até **100h** · **Profissionais:** até **50h**\n- **Empreendedorismo e Inovação:** até **25h** · **Sociais, Esportivas e Culturais:** até **25h** · **Políticas:** até **25h**",
       "actions": [
         {
           "label": "Abrir Barema (Simulador)",
@@ -4183,6 +4138,20 @@
           "title": "App Barema de Atividades Complementares",
           "url": "apps/barema/",
           "kind": "app"
+        }
+      ],
+      "options": [
+        {
+          "id": "brm-acex",
+          "label": "Diferença ACEX (330h) vs. ACC",
+          "value": "Como funciona ACEX / extensão?",
+          "kind": "choice"
+        },
+        {
+          "id": "brm-cert",
+          "label": "Emitir certificados de eventos",
+          "value": "Onde emitir certificados de eventos do IFBA?",
+          "kind": "choice"
         }
       ]
     },
@@ -4344,12 +4313,13 @@
         "\\bestagio\\b.*\\b(?:vaga|vagas|oportunidade|oportunidades|grupo|grupos|whatsapp|iel|ciee|nube|solides|caens|tce|termo|plano|relatorio|60|obrigatorio|nao\\s+obrigatorio|matricula|regulamento|regras?|documentos?|como|clt|mei|pj|trabalho|emprego|autonomo|orientador|supervisor|convenio|prorrogacao|2024|onde|achar|encontrar)\\b",
         "\\b(?:como\\s+(?:funciona|fazer|conseguir|arrumar|achar|encontrar)|regras?|requisitos?|duvida|documentos?|tce|termo\\s+de\\s+compromisso|convalida\\w*|obrigatorio|nao\\s+obrigatorio|clt|mei|pj|trabalho|emprego|autonomo|orientador|supervisor|convenio|termo\\s+aditivo|prorrogacao)\\b.*\\bestagio\\b",
         "\\b(?:termo\\s+de\\s+compromisso(?:\\s+de\\s+estagio)?|caracterizacao\\s+de\\s+experiencia|aproveitamento\\s+profissional|grupos?\\s+de\\s+estagio|vagas?\\s+de\\s+estagio)\\b",
-        "^(?:caens|tce|estagio\\s+obrigatorio|estagio\\s+nao\\s+obrigatorio)$"
+        "^(?:caens|tce|estagio\\s+obrigatorio|estagio\\s+nao\\s+obrigatorio)$",
+        "\\b(?:lei\\s+do\\s+estagio|11\\.?788|recesso\\s+(?:remunerado|do\\s+estagio)|reducao\\s+de\\s+carga\\s+horaria|semana\\s+de\\s+provas?\\s+estagio|10\\s+estagiarios|bolsa\\s+auxilio\\s+estagio|auxilio\\s+transporte\\s+estagio)\\b"
       ],
       "exclude": [
         "\\b(?:barema|hora\\s+complementar|horas\\s+complementares|atividade\\s+complementar|atividades\\s+complementares|horario\\s+(?:de|da|do)\\s+estagio|horarios?\\s+estagio|sala\\s+(?:de|da|do)\\s+estagio|professor\\s+(?:de|da|do)?\\s*estagio|aula\\s+(?:de|da|do)?\\s*estagio|sisv80)\\b"
       ],
-      "text": "**Estágio — Regras, Documentos e Onde Encontrar Vagas (BSI)**\nRegulamento de Estágio 2023, PPC 2024 e canais de oportunidades\n\n**Onde encontrar vagas e grupos de estágio**\n- **Grupos de WhatsApp (vagas de estágio):**\n  - Grupo de Vagas 1: https://chat.whatsapp.com/IvQ2I6TAmdtLBzPnKUL6Jh\n  - Grupo de Vagas 2: https://chat.whatsapp.com/IpbibLVw00pC8CuHSRhnFD\n  - Grupo de Vagas 3: https://chat.whatsapp.com/LrCkEleE2yV8eo2tZHRqil\n- **Plataformas e agentes de integração:**\n  - IEL Bahia (Vagas): https://candidato.ielbahia.com.br/Vaga\n  - CIEE: https://web.ciee.org.br/\n  - Nube (Vagas): https://www.nube.com.br/estudantes/vagas/\n  - Sólides Vagas: https://vagas.solides.com.br/\n- **Divulgações do campus:** acompanhe também a página de estágios da **CAENS**\n\n**Obrigatoriedade por matriz**\n- **PPC 2024:** estágio **não obrigatório** (Seção 3.4); pode pontuar como Atividade Complementar no Barema\n- **Matrizes anteriores (ex.: PPC 2017):** continua obrigatório\n\n**Requisitos, documentos e fluxo na CAENS (Art. 5º e 14)**\n1. Ter integralizado ao menos **60% da carga horária** do curso (sem contar atividades complementares nem o próprio estágio)\n2. Confirmar ou regularizar o **convênio** da empresa na **CAENS**\n3. Preencher e registrar o **Termo de Compromisso de Estágio (TCE)** e o **Plano de Estágio** (Apêndice A) com assinaturas do Supervisor, Professor Orientador e Professor da Disciplina\n4. Solicitar a matrícula via **Protocolo** (jornada máxima de **6h/dia** e **30h/semana**, mínimo de 10 semanas a 30h/sem.; horas só contam após a matrícula)\n\n**Aproveitamento Profissional / Trabalho (Art. 13)**\n- Quem atua ou atuou durante o vínculo no BSI em Desenvolvimento de Sistemas, Infraestrutura/TI ou Gestão/Governança de TI (CLT com CTPS, servidor público, autônomo ou prestador com comprovação legal) pode requerer **Caracterização de Experiência**\n- O deferimento dispensa relatórios parciais e assinatura de supervisor da empresa\n\n**Relatórios e contato da CAENS (Art. 15–16)**\n- 2 relatórios parciais + relatório final ao Professor Orientador e formulários da **CAENS** (que encaminha a nota à CORES)\n- Para consultar a turma de **Estágio Supervisionado** (`SISV80`, 7º sem. / 2027.1), use o botão abaixo",
+      "text": "**Estágio — Regras, Documentos e Onde Encontrar Vagas (BSI)**\nRegulamento de Estágio 2023, PPC 2024 e canais de oportunidades\n\n**Onde encontrar vagas e grupos de estágio**\n- **Grupos de WhatsApp (vagas de estágio):**\n  - Grupo de Vagas 1: https://chat.whatsapp.com/IvQ2I6TAmdtLBzPnKUL6Jh\n  - Grupo de Vagas 2: https://chat.whatsapp.com/IpbibLVw00pC8CuHSRhnFD\n  - Grupo de Vagas 3: https://chat.whatsapp.com/LrCkEleE2yV8eo2tZHRqil\n- **Plataformas e agentes de integração:**\n  - IEL Bahia (Vagas): https://candidato.ielbahia.com.br/Vaga\n  - CIEE: https://web.ciee.org.br/\n  - Nube (Vagas): https://www.nube.com.br/estudantes/vagas/\n  - Sólides Vagas: https://vagas.solides.com.br/\n- **Divulgações do campus:** acompanhe também a página de estágios da **CAENS**\n\n**Obrigatoriedade por matriz**\n- **PPC 2024:** estágio **não obrigatório** (Seção 3.4); pode pontuar como Atividade Complementar no Barema\n- **Matrizes anteriores (ex.: PPC 2017):** continua obrigatório\n\n**Requisitos, documentos e fluxo na CAENS (Art. 5º e 14)**\n1. Ter integralizado ao menos **60% da carga horária** do curso (sem contar atividades complementares nem o próprio estágio)\n2. Confirmar ou regularizar o **convênio** da empresa na **CAENS**\n3. Preencher e registrar o **Termo de Compromisso de Estágio (TCE)** e o **Plano de Estágio** (Apêndice A) com assinaturas do Supervisor, Professor Orientador e Professor da Disciplina\n4. Solicitar a matrícula via **Protocolo** (jornada máxima de **6h/dia** e **30h/semana**, mínimo de 10 semanas a 30h/sem.; horas só contam após a matrícula)\n\n**Aproveitamento Profissional / Trabalho (Art. 13)**\n- Quem atua ou atuou durante o vínculo no BSI em Desenvolvimento de Sistemas, Infraestrutura/TI ou Gestão/Governança de TI (CLT com CTPS, servidor público, autônomo ou prestador com comprovação legal) pode requerer **Caracterização de Experiência**\n- O deferimento dispensa relatórios parciais e assinatura de supervisor da empresa\n\n**Relatórios e contato da CAENS (Art. 15–16)**\n- 2 relatórios parciais + relatório final ao Professor Orientador e formulários da **CAENS** (que encaminha a nota à CORES)\n- Para consultar a turma de **Estágio Supervisionado** (`SISV80`, 7º sem. / 2027.1), use o botão abaixo\n\n**Direitos e regras da Lei do Estágio (Lei Federal nº 11.788/2008)**\n- **Jornada máxima:** **6h/dia** e **30h/semana** (Art. 10)\n- **Redução em período de provas:** carga horária reduzida **pelo menos à metade** nos períodos de avaliação acadêmica, mediante comprovação do calendário de provas (Art. 10 §2º)\n- **Bolsa-auxílio e auxílio-transporte:** obrigatórios no estágio **não obrigatório** (Art. 12)\n- **Recesso remunerado:** **30 dias** a cada 12 meses de estágio (ou proporcional em contratos menores), preferencialmente nas férias escolares (Art. 13)\n- **Duração máxima:** até **2 anos** na mesma concedente, exceto para estagiário com deficiência (Art. 11)\n- **Supervisão:** máximo de **10 estagiários** simultâneos por supervisor de campo (Art. 9º, III)\n- **Atendimento CAENS:** **Bloco CVT, sala 5** · blog/portal de estágios (`blogspot` da CAENS) e WhatsApp oficial",
       "actions": [
         {
           "label": "CAENS — Estágios",
@@ -4490,10 +4460,11 @@
       "subject": "CAPNE, acessibilidade e nome social",
       "patterns": [
         "\\b(?:capne|napne|acessibilidade|atendimento\\s+educacional\\s+especializado|necessidades?\\s+(?:educacionais?\\s+)?especificas?|politica\\s+de\\s+inclusao|adaptacao\\s+(?:de\\s+prova|avaliativa|pedagogica)|tempo\\s+extra\\s+(?:na\\s+|de\\s+)?prova|tdah|autismo|tea|pessoa\\s+com\\s+deficiencia|pcd)\\b",
-        "\\b(?:nome\\s+social|identidade\\s+de\\s+genero)\\b"
+        "\\b(?:nome\\s+social|identidade\\s+de\\s+genero)\\b",
+        "\\b(?:neurodivergent\\w*|pcd|pcds|tdah|autismo|tea|dislexia|libras|interprete\\s+de\\s+libras)\\b"
       ],
       "exclude": [],
-      "text": "**CAPNE, Acessibilidade, Inclusão e Nome Social — IFBA**\n\n**CAPNE e Atendimento Educacional Especializado**\nCONSUP Res. 30/2017 e CONSEPE Res. 23/2019 (Art. 121)\n- Assegura AEE e adaptações pedagógicas/avaliativas a estudantes com deficiência, transtornos globais do desenvolvimento, altas habilidades/superdotação e transtornos específicos de aprendizagem\n- Inclui instrumentos adaptados, **ampliação de tempo** em provas, acompanhamento individualizado, LIBRAS e tecnologias assistivas\n- Contato direto: **WhatsApp do CAPNE** (botão abaixo)\n\n**Uso do Nome Social (CONSUP Res. 22/2017)**\n- Garantido em sistemas de notas/frequência, e-mail, crachá, listas de presença, editais e colação de grau\n- Como pedir: solicite por escrito via **Protocolo** à Diretoria Geral a qualquer momento\n- Prazo administrativo máximo: **30 dias** corridos (estudantes adolescentes não precisam de autorização de responsável)",
+      "text": "**CAPNE, Acessibilidade, Inclusão e Nome Social — IFBA**\n\n**CAPNE e Atendimento Educacional Especializado**\nCONSUP Res. 30/2017 e CONSEPE Res. 23/2019 (Art. 121)\n- **CAPNE / NAPNE** assegura AEE e adaptações pedagógicas/avaliativas para **PCDs**, estudantes **neurodivergentes** (TEA, TDAH, dislexia e outros transtornos específicos de aprendizagem), altas habilidades/superdotação e atendimento com intérpretes de **Libras**\n- Inclui instrumentos adaptados, **ampliação de tempo** em provas, acompanhamento individualizado, LIBRAS e tecnologias assistivas\n- Contato direto: **WhatsApp do CAPNE** (botão abaixo)\n\n**Uso do Nome Social (CONSUP Res. 22/2017)**\n- Garantido em sistemas de notas/frequência, e-mail, crachá, listas de presença, editais e colação de grau\n- Como pedir: solicite por escrito via **Protocolo** à Diretoria Geral a qualquer momento\n- Prazo administrativo máximo: **30 dias** corridos (estudantes adolescentes não precisam de autorização de responsável)",
       "actions": [
         {
           "label": "WhatsApp CAPNE",
@@ -4586,12 +4557,13 @@
       "subject": "Ônibus, transporte e rotina do campus",
       "patterns": [
         "\\b(?:onibus|buzu|busao|vodebuzu|integracao\\s+de\\s+onibus|linhas?\\s+de\\s+onibus|transporte\\s+publico|ponto\\s+de\\s+onibus|passe\\s+estudantil|cartao\\s+de\\s+onibus)\\b",
-        "\\b(?:carteirinha(?:\\s+estudantil|\\s+de\\s+estudante)?|\\bdne\\b|meia\\s+entrada|refeitorio|cantina|\\bru\\b|catraca|biometria|digital\\s+na\\s+catraca)\\b"
+        "\\b(?:carteirinha(?:\\s+estudantil|\\s+de\\s+estudante)?|\\bdne\\b|meia\\s+entrada|refeitorio|cantina|\\bru\\b|catraca|biometria|digital\\s+na\\s+catraca)\\b",
+        "\\b(?:cittamobi|atuv|cartao\\s+estudantil|linhas?\\s+r\\s*d\\s*p|radial|diametral|perimetral|\\bcie\\b|12\\.?933|31\\s+de\\s+marco|validade\\s+da\\s+carteirinha)\\b"
       ],
       "exclude": [
         "\\b(?:auxilio\\s+transporte|auxilio\\s+alimentacao|paae|bolsa\\s+estudo)\\b"
       ],
-      "text": "**Ônibus (Vodebuzu) e Rotina no Campus — IFBA VCA**\n\n**Ônibus e transporte público**\n- **Linhas, horários e integração:** consulte o portal oficial **Vodebuzu** em https://vodebuzu.pmvc.ba.gov.br/\n- **Recarga do passe estudantil:** faça com antecedência, pois o crédito pode levar tempo até compensar na catraca do ônibus\n\n⚠️ **Atenção:** utilize sempre o site oficial do Vodebuzu — a Prefeitura já alertou sobre **aplicativos não oficiais** com esse nome.\n\n**Documentos estudantis e rotina do campus**\n- **Passe estudantil, carteirinha/DNE e meia-entrada:** emita sua **Declaração de Matrícula** diretamente no **SUAP**\n- **Refeitório:** beneficiários do **Auxílio Alimentação (PAAE)** têm direito a uma refeição diária\n- **Catraca e cadastro presencial:** para regularização de acesso ou dados cadastrais, procure a **CORES** e acompanhe comunicados no acervo do HUB",
+      "text": "**Ônibus (Vodebuzu) e Rotina no Campus — IFBA VCA**\n\n**Ônibus e transporte público**\n- **Sistema de linhas em Vitória da Conquista:** linhas **R** (Radiais — bairro ↔ centro), **D** (Diametrais — ligam extremos da cidade) e **P** (Perimetrais/Alimentadoras)\n- **Horários e rastreamento:** consulte o portal oficial **VoDeBuzu** (https://vodebuzu.pmvc.ba.gov.br/) e o app **Cittamobi** para acompanhar ônibus em tempo real\n- **Cartão estudantil (ATUV):** o cadastro e a renovação da meia-tarifa estudantil são feitos junto à **ATUV** apresentando documento oficial com foto (RG/CPF), comprovante de residência e **Declaração de Matrícula** emitida no SUAP\n- **Recarga do passe estudantil:** faça com antecedência, pois o crédito pode levar tempo até compensar na catraca do ônibus\n\n⚠️ **Atenção:** utilize sempre o site oficial do Vodebuzu — a Prefeitura já alertou sobre **aplicativos não oficiais** com esse nome.\n\n**Documentos estudantis e rotina do campus**\n- **Carteirinha estudantil / CIE (Lei Federal nº 12.933/2013):** garante meia-entrada em eventos culturais e esportivos com **validade nacional até 31 de março** do ano seguinte ao da emissão; use a **Declaração de Matrícula** do SUAP para solicitar\n- **Refeitório:** beneficiários do **Auxílio Alimentação (PAAE)** têm direito a uma refeição diária\n- **Catraca e cadastro presencial:** para regularização de acesso ou dados cadastrais, procure a **CORES** e acompanhe comunicados no acervo do HUB",
       "actions": [
         {
           "label": "Vodebuzu — Ônibus (PMVC)",
@@ -4621,12 +4593,13 @@
         "\\b(?:link|formulario|forms|qr\\s*code|site|pagina|onde|como|abrir|enviar|mandar|fazer|preciso)\\b.*\\b(?:protocolo|protocolar|requerimento)\\b",
         "\\b(?:acompanhar|consultar|andamento|status|numero)\\b.*\\b(?:processo|protocolo|requerimento)\\b",
         "\\b(?:whatsapp|contato|email|e\\s+mail|telefone|ramal|instagram)\\b.*\\b(?:cores|coordenacao|coordenador|caens|secretaria|dasi|servico\\s+social|curso|bsi\\s+vdc)\\b",
-        "\\b(?:quem\\s+e\\s+o\\s+coordenador|coordenador\\s+do\\s+curso|contato\\s+d[ao]\\s+secretaria|secretaria\\s+academica|diretorio\\s+academico|dasi)\\b"
+        "\\b(?:quem\\s+e\\s+o\\s+coordenador|coordenador\\s+do\\s+curso|contato\\s+d[ao]\\s+secretaria|secretaria\\s+academica|diretorio\\s+academico|dasi)\\b",
+        "\\b(?:gae|bloco\\s+c|bloco\\s+cvt|h408|bloco\\s+h|zabele|sergio\\s+vieira\\s+de\\s+mello|45\\.?078[\\s-]?900|endereco\\s+do\\s+(?:ifba|campus)|onde\\s+fica\\s+(?:o\\s+ifba|a\\s+gae|a\\s+caens|o\\s+bloco))\\b"
       ],
       "exclude": [
         "\\b(?:segunda\\s+chamada|guarda\\s+religiosa|trancamento|estagio\\s+obrigatorio|estatuto\\s+do\\s+dasi|o\\s+que\\s+e\\s+(?:o\\s+)?dasi|manual\\s+(?:de\\s+)?sobrevivencia|manual\\s+do\\s+dasi|guia\\s+do\\s+dasi)\\b"
       ],
-      "text": "**Protocolo, SEI, Coordenação, CORES e Setores — IFBA VCA**\n\n**Protocolo e acompanhamento no SEI**\n- **Abrir Protocolo (Formulário oficial):** clique no botão **Abrir Protocolo** abaixo ou acesse https://docs.google.com/forms/d/e/1FAIpQLSfLEx2SPGF76TRT7I31dQ8ZR3N8k038rKTqti36rOpWCVjynQ/viewform?pli=1\n- **Preparação no HUB vs. envio oficial:** o app **Protocolos e Requerimentos** do HUB ajuda a conferir os documentos exigidos e gerar o texto formal localmente no navegador, mas não envia nem sincroniza nada com o IFBA — o protocolo só é aberto quando você envia os arquivos e o texto diretamente no **Formulário oficial**\n- Anexe comprovantes em PDF quando necessário e guarde o comprovante de envio\n- **Acompanhar processo no SEI:** peça o número do processo ao Setor de Protocolo e consulte na **Pesquisa Pública do SEI**\n\n**Coordenação do BSI**\n- Coordenador: Prof. **Leonardo Barreto Campos**\n- E-mail: csi.vdc@ifba.edu.br\n- Ramal: `1261`\n- Instagram do curso: `@bsi.vdc`\n\n**Demais setores e representação**\n- **CORES** (Secretaria / Registros Escolares — matrícula, histórico, diplomas): WhatsApp abaixo\n- **CAENS** (Estágios e apoio ao ensino): WhatsApp e página de estágios abaixo\n- **CAPNE** (Acessibilidade / necessidades específicas): https://wa.me/5577998447168\n- **CAAC** (Atividades Complementares): caac.bsi.vdc@ifba.edu.br\n- **Serviço Social** (PAAE / auxílios): servicosocial.ifba@gmail.com\n- **DASI** (Diretório Acadêmico de SI): Instagram `@dasi.ifba` e Linktree https://linktr.ee/dasi.ifba",
+      "text": "**Protocolo, SEI, Coordenação, CORES e Setores — IFBA VCA**\n\n**Protocolo e acompanhamento no SEI**\n- **Abrir Protocolo (Formulário oficial):** clique no botão **Abrir Protocolo** abaixo ou acesse https://docs.google.com/forms/d/e/1FAIpQLSfLEx2SPGF76TRT7I31dQ8ZR3N8k038rKTqti36rOpWCVjynQ/viewform?pli=1\n- **Preparação no HUB vs. envio oficial:** o app **Protocolos e Requerimentos** do HUB ajuda a conferir os documentos exigidos e gerar o texto formal localmente no navegador, mas não envia nem sincroniza nada com o IFBA — o protocolo só é aberto quando você envia os arquivos e o texto diretamente no **Formulário oficial**\n- Anexe comprovantes em PDF quando necessário e guarde o comprovante de envio\n- **Acompanhar processo no SEI:** peça o número do processo ao Setor de Protocolo e consulte na **Pesquisa Pública do SEI**\n\n**Coordenação do BSI**\n- Coordenador: Prof. **Leonardo Barreto Campos**\n- E-mail: csi.vdc@ifba.edu.br\n- Ramal: `1261`\n- Instagram do curso: `@bsi.vdc`\n\n**Demais setores e representação**\n- **CORES** (Secretaria / Registros Escolares — matrícula, histórico, diplomas): WhatsApp abaixo\n- **CAENS** (Estágios e apoio ao ensino): WhatsApp e página de estágios abaixo\n- **CAPNE** (Acessibilidade / necessidades específicas): https://wa.me/5577998447168\n- **CAAC** (Atividades Complementares): caac.bsi.vdc@ifba.edu.br\n- **Serviço Social** (PAAE / auxílios): servicosocial.ifba@gmail.com\n- **DASI** (Diretório Acadêmico de SI): Instagram `@dasi.ifba` e Linktree https://linktr.ee/dasi.ifba\n\n**Endereço e localização dos setores no campus**\n- **Endereço:** Av. Sérgio Vieira de Mello, 3.150 — Bairro Zabelê — Vitória da Conquista/BA — CEP `45.078-900`\n- **GAE / Serviço Social:** Bloco C, salas 01 e 02\n- **CAENS (Estágios e Apoio ao Ensino):** Bloco CVT, sala 5\n- **Coordenação / espaço BSI:** Bloco H, sala H408\n- **CAPNE / NAPNE:** atendimento de inclusão e acessibilidade no campus (WhatsApp `(77) 99844-7168`)\n- **Ouvidoria / 0800 institucional:** consulte a central telefônica do campus e o canal 0800 oficial no portal do IFBA",
       "actions": [
         {
           "label": "Montador de Protocolos (HUB)",
@@ -4680,6 +4653,26 @@
         {
           "title": "Montador de Protocolos & Requerimentos (HUB)",
           "url": "apps/protocolos/"
+        }
+      ],
+      "options": [
+        {
+          "id": "prt-tranc",
+          "label": "Regras de trancamento",
+          "value": "Como funciona trancamento total e parcial?",
+          "kind": "choice"
+        },
+        {
+          "id": "prt-2ch",
+          "label": "Segunda chamada / revisão",
+          "value": "Perdi a prova, posso fazer segunda chamada?",
+          "kind": "choice"
+        },
+        {
+          "id": "prt-end",
+          "label": "Endereço e blocos do campus",
+          "value": "Qual o endereço e blocos do IFBA Conquista?",
+          "kind": "choice"
         }
       ]
     },
@@ -4822,17 +4815,18 @@
     {
       "id": "materiais-estudo-matematica",
       "priority": 76,
-      "title": "Materiais de Estudo — Matemática Discreta e Cálculo",
+      "title": "Materiais de Estudo, Canais Gratuitos e Rotina no Turno Noturno",
       "subject": "Materiais de estudo — Matemática e Cálculo",
       "patterns": [
         "\\b(?:matematica\\s+para\\s+gente\\s+grande|videoaulas?\\s+(?:do\\s+)?(?:prof(?:essor)?\\s+)?allan|canal\\s+(?:do\\s+)?(?:prof(?:essor)?\\s+)?allan|youtube\\s+(?:do\\s+)?(?:prof(?:essor)?\\s+)?allan)\\b",
         "\\b(?:onde\\s+estudar|materiais?\\s+de\\s+estudo|dicas?\\s+de\\s+estudo|revisar|revisao\\s+de|videoaulas?\\s+(?:de|para))\\b.*\\b(?:matematica\\s+basica|pre\\s*calculo|calculo|matematica\\s+discreta|mdi|mdii)\\b",
-        "\\b(?:khan\\s+academy|professor\\s+ferretto|ferretto)\\b"
+        "\\b(?:khan\\s+academy|professor\\s+ferretto|ferretto)\\b",
+        "\\b(?:canais?\\s+de\\s+estudo|estudar\\s+a\\s+noite|turno\\s+noturno|estrategias?\\s+de\\s+estudo|dicas?\\s+para\\s+estudar|curso\\s+em\\s+video|guanabara|freecodecamp|univesp|rotina\\s+de\\s+estudos?)\\b"
       ],
       "exclude": [
         "\\b(?:como\\s+passar|passar\\s+em\\s+calculo|horario|horarios|sala|salas|email|provas?\\s+(?:passadas?|antigas?|anteriores?)|segunda\\s+chamada|trancar|trancamento|aproveitamento|reaproveitamento)\\b"
       ],
-      "text": "**Materiais Gratuitos de Estudo — Matemática Discreta e Cálculo**\n\n**Matemática Discreta I e II (MDI / MDII)**\n- **Matemática Para Gente Grande (YouTube):** canal de videoaulas do Prof. Allan de Sousa Soares — https://youtube.com/c/matematicaparagentegrande\n\n**Revisão de Matemática Básica para Cálculo**\n- Tópicos-base mais usados: álgebra, funções, geometria analítica e trigonometria\n- **Khan Academy** (videoaulas, resumos e exercícios interativos gratuitos): https://www.khanacademy.org/\n- **Professor Ferretto (YouTube)** (playlists gratuitas de matemática básica e pré-cálculo): https://www.youtube.com/@professorferretto\n\n**Prática com avaliações anteriores**\n- Use também as pastas de **Provas e Atividades Passadas (Google Drive)** disponíveis no HUB",
+      "text": "**Materiais Gratuitos de Estudo — Matemática Discreta e Cálculo**\n\n**Matemática Discreta I e II (MDI / MDII)**\n- **Matemática Para Gente Grande (YouTube):** canal de videoaulas do Prof. Allan de Sousa Soares — https://youtube.com/c/matematicaparagentegrande\n\n**Revisão de Matemática Básica para Cálculo**\n- Tópicos-base mais usados: álgebra, funções, geometria analítica e trigonometria\n- **Khan Academy** (videoaulas, resumos e exercícios interativos gratuitos): https://www.khanacademy.org/\n- **Professor Ferretto (YouTube)** (playlists gratuitas de matemática básica e pré-cálculo): https://www.youtube.com/@professorferretto\n\n**Prática com avaliações anteriores**\n- Use também as pastas de **Provas e Atividades Passadas (Google Drive)** disponíveis no HUB\n\n**Canais e plataformas gratuitos por área (BSI)**\n- **Programação, Algoritmos e Web:** Curso em Vídeo (Prof. Gustavo Guanabara), freeCodeCamp, MDN Web Docs e documentação oficial das linguagens\n- **Matemática e Cálculo:** Matemática Para Gente Grande (Prof. Allan), Khan Academy, Professor Ferretto e aulas abertas da UNIVESP\n- **Sistemas Operacionais, Redes e Banco de Dados:** playlists da UNIVESP, materiais do Repositório BSI 2.0 (Notion) e listas de exercícios do curso\n\n**Estratégias para estudar no turno noturno (BSI)**\n- Faça revisões curtas e ativas (20–30 min) no dia seguinte à aula para fixar conceitos antes de acumular matéria\n- Concentre listas práticas e projetos nos intervalos ou fins de semana e use as **monitorias** e grupos de estudo desde o início do semestre\n- Proteja o descanso e acompanhe sua margem de **75% de frequência** (no noturno, cada noite equivale a 4 horas-aula)",
       "actions": [
         {
           "label": "Matemática Para Gente Grande (YouTube)",
@@ -4950,7 +4944,7 @@
       "exclude": [
         "\\b(?:horario|horarios|sala|salas|professor|prof|aula|aulas|ext25|ext32|ext39|ext45)\\b"
       ],
-      "text": "**ACEX — Atividades Curriculares de Extensão**\nRegulamento BSI 2023\n\n**Como funcionam**\n- Componentes curriculares obrigatórios de extensão (`ACEX I`, `II`, `III` e `IV`), envolvendo obrigatoriamente a **comunidade externa**\n- Cada atividade de extensão pode ser contabilizada **uma única vez** para integralização das ACEX\n- Atividades feitas nas disciplinas de ACEX **não contam** como Atividades Complementares no Barema\n\n**Ofertas — 2027.1 (Prévia 16/12/2026)**\n_(Todas com 4 créditos, horário 16h40–18h20 e Sala: Não informada)_\n- **ACEX I** (`EXT25`): Prof. Andrique — Quarta e quinta-feira\n- **ACEX II** (`EXT32`): Prof. Cláudio — Quarta e quinta-feira\n- **ACEX III** (`EXT39`): Profa. Amanda — Segunda e terça-feira\n- **ACEX IV** (`EXT45`): Profa. Marcela e Prof. Pablo — Terça e sexta-feira",
+      "text": "**ACEX — Atividades Curriculares de Extensão**\nRegulamento BSI 2023\n\n**Carga horária: ACEX vs. Atividades Complementares (ACC)**\n- **ACEX (PPC 2024):** **330h obrigatórias** (ACEX I a IV, 10% da carga horária do curso, sempre com participação da comunidade externa)\n- **ACC / Barema:** **110h** no PPC 2024 (ou **200h** nas matrizes 2010–2017) — são contabilizadas separadamente e horas de ACEX não valem como ACC\n\n**Como funcionam**\n- Componentes curriculares obrigatórios de extensão (`ACEX I`, `II`, `III` e `IV`), envolvendo obrigatoriamente a **comunidade externa**\n- Cada atividade de extensão pode ser contabilizada **uma única vez** para integralização das ACEX\n- Atividades feitas nas disciplinas de ACEX **não contam** como Atividades Complementares no Barema\n\n**Ofertas — 2027.1 (Prévia 16/12/2026)**\n_(Todas com 4 créditos, horário 16h40–18h20 e Sala: Não informada)_\n- **ACEX I** (`EXT25`): Prof. Andrique — Quarta e quinta-feira\n- **ACEX II** (`EXT32`): Prof. Cláudio — Quarta e quinta-feira\n- **ACEX III** (`EXT39`): Profa. Amanda — Segunda e terça-feira\n- **ACEX IV** (`EXT45`): Profa. Marcela e Prof. Pablo — Terça e sexta-feira",
       "actions": [
         {
           "label": "Regulamento ACEX BSI (PDF)",
@@ -5043,6 +5037,112 @@
           "url": "apps/grade/"
         }
       ]
+    },
+    {
+      "id": "campus-endereco-emergencia",
+      "priority": 79,
+      "title": "Campus IFBA VCA: Endereço, Blocos e Telefones de Emergência",
+      "subject": "Endereço, blocos e telefones úteis",
+      "patterns": [
+        "\\b(?:telefones?\\s+(?:de\\s+)?emergencia|numeros?\\s+(?:de\\s+)?emergencia|emergencia\\s+(?:em\\s+)?vitoria\\s+da\\s+conquista|samu|bombeiros|defesa\\s+civil|policia\\s+militar|policia\\s+civil|disque\\s+100|central\\s+da\\s+mulher|\\b190\\b|\\b192\\b|\\b193\\b|\\b197\\b|\\b199\\b|\\b180\\b|servicos?\\s+publicos?\\s+(?:sac|pmvc))\\b",
+        "\\b(?:endereco\\s+do\\s+(?:ifba|campus)|cep\\s+do\\s+(?:ifba|campus)|qual\\s+o\\s+endereco|mapa\\s+dos?\\s+blocos?|onde\\s+fica\\s+o\\s+bloco\\s+(?:c|cvt|h)|sala\\s+h408|bloco\\s+cvt\\s+sala\\s+5|bloco\\s+c\\s+salas?\\s+0?1)\\b"
+      ],
+      "exclude": [],
+      "text": "**IFBA Campus Vitória da Conquista — Endereço, Blocos e Serviços de Emergência**\n\n**Localização e blocos principais**\n- **Endereço:** Av. Sérgio Vieira de Mello, 3.150 — Bairro Zabelê — Vitória da Conquista/BA — CEP `45.078-900`\n- **Bloco C, salas 01 e 02:** **GAE** (Gerência de Assistência Estudantil / Serviço Social)\n- **Bloco CVT, sala 5:** **CAENS** (Coordenação de Apoio ao Ensino / Estágios)\n- **Bloco H, sala H408:** Coordenação / espaço do curso BSI\n- **CAPNE / NAPNE:** atendimento de inclusão e acessibilidade no campus (WhatsApp `(77) 99844-7168`)\n- **Telefone geral / 0800:** consulte a central telefônica do campus e o canal 0800 institucional no portal do IFBA VCA\n\n**Telefones de emergência e serviços públicos (Vitória da Conquista)**\n- **190** — Polícia Militar · **192** — SAMU · **193** — Corpo de Bombeiros\n- **197** — Polícia Civil · **199** — Defesa Civil\n- **180** — Central de Atendimento à Mulher · **100** — Disque Direitos Humanos · **188** — CVV (apoio emocional 24h)\n- **SAC** (Serviço de Atendimento ao Cidadão — documentos e serviços estaduais) e **PMVC** (Prefeitura Municipal de Vitória da Conquista)",
+      "actions": [
+        {
+          "label": "Portal IFBA Vitória da Conquista",
+          "url": "https://portal.ifba.edu.br/conquista"
+        }
+      ],
+      "source": {
+        "title": "PPC BSI 2024 & Guia Institucional — IFBA Vitória da Conquista",
+        "url": "documents/01_ppc/ifba-vca_bsi_ppc_2024.pdf"
+      }
+    },
+    {
+      "id": "papre-direitos-deveres-discentes",
+      "priority": 80,
+      "title": "PAPRE, Regulamento Discente e Direitos/Deveres (Res. 86/2022 e 23/2019)",
+      "subject": "PAPRE e Regulamento Discente",
+      "patterns": [
+        "\\b(?:papre|processo\\s+administrativo\\s+discente|processo\\s+disciplinar|regulamento\\s+discente|resolucao\\s+(?:n[ºo°]?\\s*)?86\\s*/\\s*2022|86/2022|direitos?\\s+e\\s+deveres?\\s+d[eo]s?\\s+estudantes?|ampla\\s+defesa\\s+ifba|proibicoes?\\s+e\\s+responsabilidades?)\\b"
+      ],
+      "exclude": [],
+      "text": "**PAPRE e Regulamento Discente — Direitos, Deveres e Devido Processo**\nResolução CONSUP nº 86/2022 (Regulamento Discente) e Resolução CONSEPE nº 23/2019 (NAES)\n\n**O que é o PAPRE**\n- É o **Processo de Análise das Proibições e Responsabilidades do/a Estudante** previsto na Resolução CONSUP nº 86/2022\n- A norma prioriza a **orientação educativa** e formas alternativas de mediação/conciliação de conflitos antes da abertura formal do processo\n\n**Garantias do devido processo (Art. 29–30, Res. 86/2022)**\n- Instauração formal por portaria da Direção Geral ou Reitoria, após recomendação do setor competente\n- **Notificação formal** ao/à discente (ou representante legal), com pleno direito à **ampla defesa** e ao **contraditório**\n- Etapas definidas: instauração, comunicação formal, instrução, defesa e parecer — assegurando o acompanhamento presencial pelo estudante sem prejuízo indevido ao seu processo educativo\n\n**Normas acadêmicas complementares (Res. CONSEPE nº 23/2019)**\n- Rege matrícula (mínimo de 3 disciplinas no Art. 73), frequência mínima de **75%**, cálculo do **CAP** (Art. 120), segunda chamada (Art. 114) e revisão de avaliação (Art. 122)",
+      "actions": [
+        {
+          "label": "Resolução 86/2022 — Regulamento Discente (PDF)",
+          "url": "documents/05_normas_ifba/ifba_consup_resolucao-086-2022_regulamento-discente.pdf"
+        },
+        {
+          "label": "Resolução 23/2019 — Normas Acadêmicas (PDF)",
+          "url": "documents/05_normas_ifba/ifba_consepe_resolucao-023-2019_normas-academicas-ensino-superior.pdf"
+        }
+      ],
+      "source": {
+        "title": "Resolução CONSUP nº 086/2022 — Regulamento Discente do IFBA (PDF)",
+        "url": "documents/05_normas_ifba/ifba_consup_resolucao-086-2022_regulamento-discente.pdf"
+      },
+      "extraSources": [
+        {
+          "title": "Resolução CONSEPE nº 023/2019 — Normas Acadêmicas do Ensino Superior (PDF)",
+          "url": "documents/05_normas_ifba/ifba_consepe_resolucao-023-2019_normas-academicas-ensino-superior.pdf",
+          "kind": "document"
+        }
+      ]
+    },
+    {
+      "id": "saude-mental-acolhimento",
+      "priority": 82,
+      "title": "Saúde Mental, Acolhimento Psicológico e Apoio (CVV 188, NUPPSI, CAPS)",
+      "subject": "Saúde mental e acolhimento",
+      "patterns": [
+        "\\b(?:saude\\s+mental|apoio\\s+psicologico|atendimento\\s+psicologico|psicolog[oa]|acolhimento\\s+psicologico|nuppsi|caps\\s*ii|caps[\\s-]*ad|\\bcvv\\b|\\b188\\b|ansiedade|depressao|crise\\s+emocional|preciso\\s+de\\s+ajuda\\s+psicologica)\\b"
+      ],
+      "exclude": [],
+      "text": "**Saúde Mental e Rede de Apoio — Estudantes em Vitória da Conquista**\n\n**Apoio imediato 24 horas**\n- **CVV (Centro de Valorização da Vida):** ligue **188** (ligação gratuita, sigilosa, 24h) ou acesse o chat em https://cvv.org.br/\n- Em situações de urgência médica, acione o **SAMU (192)**\n\n**Rede gratuita e comunitária em Vitória da Conquista**\n- **NUPPSI / UESB:** Núcleo de Práticas Psicológicas da UESB, que oferta atendimento psicológico comunitário mediante inscrição/triagem\n- **CAPS II (SUS / PMVC):** Centro de Atenção Psicossocial voltado ao acompanhamento de sofrimento psíquico e transtornos mentais graves e persistentes\n- **CAPS-AD (SUS / PMVC):** Centro de Atenção Psicossocial especializado em cuidados relacionados a álcool e outras drogas\n\n**Acolhimento no campus IFBA VCA**\n- Procure a **GAE / Serviço Social** (**Bloco C, salas 01 e 02** · `servicosocial.ifba@gmail.com` · WhatsApp `(71) 3190-9279`) para acolhimento, orientação e encaminhamento na rede pública\n- Se precisar de acompanhamento acadêmico ou afastamento por saúde (atestado/atendimento domiciliar), consulte também o **CAPNE** e a Coordenação do BSI",
+      "actions": [
+        {
+          "label": "CVV — Apoio Emocional (188 / Chat)",
+          "url": "https://cvv.org.br/"
+        },
+        {
+          "label": "Serviço Social IFBA VCA",
+          "url": "https://portal.ifba.edu.br/conquista/ensino/servico-social-1"
+        }
+      ],
+      "source": {
+        "title": "Serviço Social do IFBA Vitória da Conquista",
+        "url": "https://portal.ifba.edu.br/conquista/ensino/servico-social-1"
+      }
+    },
+    {
+      "id": "oportunidades-pesquisa-extensao",
+      "priority": 77,
+      "title": "Monitoria, Pesquisa, Extensão e Oportunidades (PIBIC, PIBITI, Polo, ARINTER, Week-IT)",
+      "subject": "Pesquisa, extensão e oportunidades",
+      "patterns": [
+        "\\b(?:pibic|pibiti|iniciacao\\s+cientifica|iniciacao\\s+tecnologica|polo\\s+de\\s+inovacao|residencia\\s+em\\s+tic|arinter|intercambio|mobilidade\\s+internacional|lingoquest|proex|monitoria(?:\\s+academica)?|ser\\s+monitor|week[\\s-]*it|oportunidades?\\s+(?:no\\s+ifba|do\\s+bsi|de\\s+pesquisa|de\\s+extensao|de\\s+bolsa))\\b"
+      ],
+      "exclude": [
+        "\\b(?:certificados?\\s+d[eo]s?\\s+week[\\s-]*it|baixar\\s+certificado|emitir\\s+certificado)\\b"
+      ],
+      "text": "**Oportunidades Acadêmicas no BSI e no IFBA — Pesquisa, Extensão e Inovação**\n\n**Ensino, representação e eventos do curso**\n- **Monitoria acadêmica:** editais semestrais (bolsista ou voluntário) para apoiar disciplinas do curso; pontua no Barema de ACC\n- **Week-IT:** Semana de Tecnologia da Informação do BSI com palestras, minicursos e integração (certificados emitidos no portal do campus)\n- **DASI:** Diretório Acadêmico de Sistemas de Informação (`@dasi.ifba`), representação estudantil e acolhimento de calouros\n\n**Pesquisa, inovação e extensão**\n- **PIBIC e PIBITI:** programas de Iniciação Científica (PIBIC) e Iniciação em Desenvolvimento Tecnológico e Inovação (PIBITI) com editais IFBA/CNPq\n- **Polo de Inovação do IFBA** e **Residência em TIC:** projetos de P&D aplicados em parceria com empresas e setor público, frequentemente com bolsas\n- **PROEX / LingoQuest:** ações e editais da Pró-Reitoria de Extensão, incluindo iniciativas de idiomas e formação complementar\n- **ARINTER:** Assessoria de Relações Internacionais do IFBA — editais de mobilidade acadêmica, cursos e cooperação internacional",
+      "actions": [
+        {
+          "label": "Portal IFBA Vitória da Conquista",
+          "url": "https://portal.ifba.edu.br/conquista"
+        },
+        {
+          "label": "Simulador de Barema (ACC)",
+          "url": "apps/barema/"
+        }
+      ],
+      "source": {
+        "title": "PPC BSI 2024 — IFBA Vitória da Conquista (PDF)",
+        "url": "documents/01_ppc/ifba-vca_bsi_ppc_2024.pdf"
+      }
     }
   ],
   "prerequisites": {

@@ -147,7 +147,7 @@ async function readBoundedJson(request, maxBytes = MAX_WRITE_BYTES) {
   }
 }
 
-async function recordRadar(env, { query, matched, source, reason = '' }) {
+async function recordRadar(env, { query, matched, source, reason = '', route = '', itemRef = '', dataVersion = '', reasonChip = '' }) {
   if (!env?.DB) return;
   const cleanQuery = String(query || '').replace(/\s+/g, ' ').trim().slice(0, 320);
   if (!cleanQuery) return;
@@ -155,11 +155,21 @@ async function recordRadar(env, { query, matched, source, reason = '' }) {
   if (!cleanSource) return;
   const matchedFlag = matched ? 1 : 0;
   const cleanReason = String(reason || '').replace(/\s+/g, ' ').trim().slice(0, 120);
+  const cleanRoute = String(route || '').replace(/\s+/g, ' ').trim().slice(0, 160);
+  const cleanItemRef = String(itemRef || '').replace(/\s+/g, ' ').trim().slice(0, 120);
+  const cleanDataVer = String(dataVersion || '').replace(/\s+/g, ' ').trim().slice(0, 48);
+  const cleanChip = String(reasonChip || '').replace(/\s+/g, ' ').trim().slice(0, 60);
   try {
     await env.DB.prepare(
-      'INSERT INTO feedback_radar (query, matched_flag, source, reason) VALUES (?, ?, ?, ?)'
-    ).bind(cleanQuery, matchedFlag, cleanSource, cleanReason).run();
-  } catch {}
+      'INSERT INTO feedback_radar (query, matched_flag, source, reason, route, item_ref, data_version, reason_chip) VALUES (?, ?, ?, ?, ?, ?, ?, ?)'
+    ).bind(cleanQuery, matchedFlag, cleanSource, cleanReason, cleanRoute, cleanItemRef, cleanDataVer, cleanChip).run();
+  } catch {
+    try {
+      await env.DB.prepare(
+        'INSERT INTO feedback_radar (query, matched_flag, source, reason) VALUES (?, ?, ?, ?)'
+      ).bind(cleanQuery, matchedFlag, cleanSource, cleanReason).run();
+    } catch {}
+  }
 }
 
 const norm = (s = '') =>
@@ -1916,9 +1926,12 @@ export default {
       if (parsed.error) return json({ ok: false, error: parsed.error }, parsed.status, request);
       const body = parsed.body;
       const value = String(body.value || '').trim();
-      const reasonCode = String(body.reasonCode || '').trim().slice(0, 60);
+      const reasonCode = String(body.reasonCode || body.reason_chip || '').trim().slice(0, 60);
       const comment = String(body.comment || '').replace(/\s+/g, ' ').trim().slice(0, 500);
       const queryText = String(body.query || '').replace(/\s+/g, ' ').trim().slice(0, 320);
+      const route = String(body.route || '').replace(/\s+/g, ' ').trim().slice(0, 160);
+      const itemRef = String(body.item_ref || '').replace(/\s+/g, ' ').trim().slice(0, 120);
+      const dataVersion = String(body.data_version || '').replace(/\s+/g, ' ').trim().slice(0, 48);
       if (env.DB) {
         const writeTask = (async () => {
           if (value === 'not-helpful' && queryText) {
@@ -1926,7 +1939,11 @@ export default {
               query: queryText,
               matched: body.matched !== false,
               source: 'downvote',
-              reason: comment || reasonCode || 'not-helpful'
+              reason: comment || reasonCode || 'not-helpful',
+              route,
+              itemRef,
+              dataVersion,
+              reasonChip: reasonCode
             });
           }
           try {
@@ -1995,8 +2012,12 @@ export default {
       if (parsed.error) return json({ ok: false, error: parsed.error }, parsed.status, request);
       const body = parsed.body;
       const item = String(body.item || '').replace(/\s+/g, ' ').trim();
-      const description = String(body.description || '').replace(/\s+/g, ' ').trim();
-      const pagePath = String(body.page || '').replace(/\s+/g, ' ').trim().slice(0, 160);
+      const reasonChip = String(body.reason_chip || '').replace(/\s+/g, ' ').trim().slice(0, 60);
+      const rawDesc = String(body.description || '').replace(/\s+/g, ' ').trim();
+      const description = rawDesc || reasonChip;
+      const pagePath = String(body.route || body.page || '').replace(/\s+/g, ' ').trim().slice(0, 160);
+      const itemRef = String(body.item_ref || item).replace(/\s+/g, ' ').trim().slice(0, 120);
+      const dataVersion = String(body.data_version || '').replace(/\s+/g, ' ').trim().slice(0, 48);
       if (item.length < 2 || item.length > 140) {
         return json({ ok: false, error: 'Informe qual item ou seção (2–140 caracteres).' }, 400, request);
       }
@@ -2007,11 +2028,18 @@ export default {
       if (env.DB) {
         try {
           const res = await env.DB.prepare(
-            'INSERT INTO update_reports (item_section, description, page_path) VALUES (?, ?, ?)'
-          ).bind(item, description, pagePath).run();
+            'INSERT INTO update_reports (item_section, description, page_path, route, item_ref, data_version, reason_chip) VALUES (?, ?, ?, ?, ?, ?, ?)'
+          ).bind(item, description, pagePath, pagePath, itemRef, dataVersion, reasonChip).run();
           reportId = res?.meta?.last_row_id ?? null;
         } catch {
-          return json({ ok: false, error: 'Não foi possível registrar o aviso no momento.' }, 503, request);
+          try {
+            const res = await env.DB.prepare(
+              'INSERT INTO update_reports (item_section, description, page_path) VALUES (?, ?, ?)'
+            ).bind(item, description, pagePath).run();
+            reportId = res?.meta?.last_row_id ?? null;
+          } catch {
+            return json({ ok: false, error: 'Não foi possível registrar o aviso no momento.' }, 503, request);
+          }
         }
       }
       return json({ ok: true, id: reportId }, 201, request);

@@ -78,9 +78,11 @@ const ALLOWED_ORIGINS = new Set([
   'http://127.0.0.1:8787'
 ]);
 
-function corsHeaders(request) {
+function corsHeaders(request, { strict = false } = {}) {
   const origin = request?.headers?.get?.('origin') || '';
-  const allowOrigin = origin && ALLOWED_ORIGINS.has(origin) ? origin : '*';
+  let allowOrigin = 'https://felipe-juan.github.io';
+  if (origin && ALLOWED_ORIGINS.has(origin)) allowOrigin = origin;
+  else if (!origin && !strict) allowOrigin = '*';
   return {
     'access-control-allow-origin': allowOrigin,
     'access-control-allow-methods': 'GET, POST, OPTIONS',
@@ -90,8 +92,13 @@ function corsHeaders(request) {
   };
 }
 
+function isWriteOriginAllowed(request) {
+  const origin = request?.headers?.get?.('origin') || '';
+  return !origin || ALLOWED_ORIGINS.has(origin);
+}
+
 const CORS = {
-  'access-control-allow-origin': '*',
+  'access-control-allow-origin': 'https://felipe-juan.github.io',
   'access-control-allow-methods': 'GET, POST, OPTIONS',
   'access-control-allow-headers': 'Content-Type, Accept',
   'cache-control': 'no-store'
@@ -1852,13 +1859,21 @@ async function handleTccs(url) {
     );
 
     return json({ ok: true, results, searchUrl, collectionUrl: VCA_COLLECTION_URL, cached: false, stale: false });
-  } catch (err) {
-    return json({ ok: true, results: [], searchUrl, collectionUrl: VCA_COLLECTION_URL, cached: false, stale: true, error: String(err) });
+  } catch {
+    return json({ ok: true, results: [], searchUrl, collectionUrl: VCA_COLLECTION_URL, cached: false, stale: true, error: 'Consulta temporariamente indisponível.' });
   }
 }
 
+function scheduleBackground(ctx, promise) {
+  if (ctx && typeof ctx.waitUntil === 'function') {
+    ctx.waitUntil(promise.catch(() => {}));
+    return null;
+  }
+  return promise.catch(() => {});
+}
+
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: corsHeaders(request) });
 
     const url = new URL(request.url);
@@ -1877,7 +1892,8 @@ export default {
     }
 
     if (request.method === 'POST' && path.endsWith('/api/assistant/reset')) {
-      const body = await request.json().catch(() => ({}));
+      const parsed = await readBoundedJson(request, 4096);
+      const body = parsed.body || {};
       return json({ ok: true, sessionId: body.sessionId || crypto.randomUUID() }, 200, request);
     }
 
@@ -1886,6 +1902,9 @@ export default {
     }
 
     if (request.method === 'POST' && path.endsWith('/api/assistant/feedback')) {
+      if (!isWriteOriginAllowed(request)) {
+        return json({ ok: false, error: 'Origem não permitida.' }, 403, request);
+      }
       if (!checkWriteRateLimit(request, 'feedback')) {
         return json({ ok: false, error: 'Muitas tentativas. Aguarde um minuto.' }, 429, request);
       }
@@ -1897,30 +1916,37 @@ export default {
       const comment = String(body.comment || '').replace(/\s+/g, ' ').trim().slice(0, 500);
       const queryText = String(body.query || '').replace(/\s+/g, ' ').trim().slice(0, 320);
       if (env.DB) {
-        if (value === 'not-helpful' && queryText) {
-          await recordRadar(env, {
-            query: queryText,
-            matched: body.matched !== false,
-            source: 'downvote',
-            reason: comment || reasonCode || 'not-helpful'
-          });
-        }
-        try {
-          await env.DB.prepare(
-            'INSERT INTO feedback_logs (session_id, message_id, value, reason_code, comment) VALUES (?, ?, ?, ?, ?)'
-          ).bind(
-            String(body.sessionId || '').slice(0, 80),
-            String(body.messageId || '').slice(0, 80),
-            value.slice(0, 30),
-            reasonCode,
-            comment
-          ).run();
-        } catch {}
+        const writeTask = (async () => {
+          if (value === 'not-helpful' && queryText) {
+            await recordRadar(env, {
+              query: queryText,
+              matched: body.matched !== false,
+              source: 'downvote',
+              reason: comment || reasonCode || 'not-helpful'
+            });
+          }
+          try {
+            await env.DB.prepare(
+              'INSERT INTO feedback_logs (session_id, message_id, value, reason_code, comment) VALUES (?, ?, ?, ?, ?)'
+            ).bind(
+              String(body.sessionId || '').slice(0, 80),
+              String(body.messageId || '').slice(0, 80),
+              value.slice(0, 30),
+              reasonCode,
+              comment
+            ).run();
+          } catch {}
+        })();
+        const pending = scheduleBackground(ctx, writeTask);
+        if (pending) await pending;
       }
       return json({ ok: true, recordedRadar: value === 'not-helpful' && Boolean(queryText) }, 200, request);
     }
 
     if (request.method === 'POST' && path.endsWith('/api/feedback/radar')) {
+      if (!isWriteOriginAllowed(request)) {
+        return json({ ok: false, error: 'Origem não permitida.' }, 403, request);
+      }
       if (!checkWriteRateLimit(request, 'radar')) {
         return json({ ok: false, error: 'Muitas tentativas. Aguarde um minuto.' }, 429, request);
       }
@@ -1935,16 +1961,21 @@ export default {
       if (source !== 'fallback' && source !== 'downvote') {
         return json({ ok: false, error: 'Origem inválida (apenas fallback ou downvote).' }, 400, request);
       }
-      await recordRadar(env, {
+      const radarTask = recordRadar(env, {
         query: queryText,
         matched: Boolean(body.matched),
         source,
         reason: String(body.reason || '').slice(0, 120)
       });
+      const pending = scheduleBackground(ctx, radarTask);
+      if (pending) await pending;
       return json({ ok: true }, 201, request);
     }
 
     if (request.method === 'POST' && path.endsWith('/api/reports')) {
+      if (!isWriteOriginAllowed(request)) {
+        return json({ ok: false, error: 'Origem não permitida.' }, 403, request);
+      }
       if (!checkWriteRateLimit(request, 'report')) {
         return json({ ok: false, error: 'Muitas tentativas. Aguarde um minuto.' }, 429, request);
       }
@@ -1962,18 +1993,24 @@ export default {
       }
       let reportId = null;
       if (env.DB) {
-        const res = await env.DB.prepare(
-          'INSERT INTO update_reports (item_section, description, page_path) VALUES (?, ?, ?)'
-        ).bind(item, description, pagePath).run();
-        reportId = res?.meta?.last_row_id ?? null;
+        try {
+          const res = await env.DB.prepare(
+            'INSERT INTO update_reports (item_section, description, page_path) VALUES (?, ?, ?)'
+          ).bind(item, description, pagePath).run();
+          reportId = res?.meta?.last_row_id ?? null;
+        } catch {
+          return json({ ok: false, error: 'Não foi possível registrar o aviso no momento.' }, 503, request);
+        }
       }
       return json({ ok: true, id: reportId }, 201, request);
     }
 
     if (request.method === 'POST' && path.endsWith('/api/assistant/message')) {
-      const body = await request.json().catch(() => ({}));
+      const parsed = await readBoundedJson(request, 16384);
+      if (parsed.error) return json({ error: parsed.error }, parsed.status, request);
+      const body = parsed.body;
       const message = String(body.message || '').trim();
-      const sessionId = String(body.sessionId || crypto.randomUUID());
+      const sessionId = String(body.sessionId || crypto.randomUUID()).slice(0, 80);
       const priorContext = body.context && typeof body.context === 'object' ? body.context : null;
       const nowMs = Number.isFinite(Number(body.now)) ? Number(body.now) : Date.now();
       if (!message) return json({ error: 'Mensagem vazia.' }, 400, request);
@@ -1998,12 +2035,18 @@ export default {
       if (match?.attachment) replyPayload.attachment = match.attachment;
 
       if (env.DB) {
-        await env.DB.prepare(
-          'INSERT INTO query_logs (session_id, message, normalized_subject, intent) VALUES (?, ?, ?, ?)'
-        ).bind(sessionId, message.slice(0, 500), subject.slice(0, 120), intent).run();
-        if (intent === 'fallback') {
-          await recordRadar(env, { query: message, matched: false, source: 'fallback', reason: 'unanswered' });
-        }
+        const logTask = (async () => {
+          try {
+            await env.DB.prepare(
+              'INSERT INTO query_logs (session_id, message, normalized_subject, intent) VALUES (?, ?, ?, ?)'
+            ).bind(sessionId, message.slice(0, 500), subject.slice(0, 120), intent).run();
+          } catch {}
+          if (intent === 'fallback') {
+            await recordRadar(env, { query: message, matched: false, source: 'fallback', reason: 'unanswered' });
+          }
+        })();
+        const pending = scheduleBackground(ctx, logTask);
+        if (pending) await pending;
       }
 
       return json({

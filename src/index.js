@@ -1940,6 +1940,14 @@ export default {
               comment
             ).run();
           } catch {}
+          const msgId = String(body.messageId || '').slice(0, 80);
+          if (msgId && (value === 'helpful' || value === 'not-helpful')) {
+            try {
+              await env.DB.prepare(
+                'UPDATE query_logs SET feedback = ? WHERE message_id = ?'
+              ).bind(value, msgId).run();
+            } catch {}
+          }
         })();
         const pending = scheduleBackground(ctx, writeTask);
         if (pending) await pending;
@@ -2038,13 +2046,33 @@ export default {
       const replyPayload = { id: crypto.randomUUID(), text: replyText };
       if (match?.attachment) replyPayload.attachment = match.attachment;
 
+      const isFallback = intent === 'fallback' ? 1 : 0;
+      const disambiguated = (intent === 'disambiguation' || String(match?.cardId || '').includes('disambiguation')) ? 1 : 0;
+      const storedResponse = String(replyText || '').slice(0, 3000);
+
       if (env.DB) {
         const logTask = (async () => {
           try {
             await env.DB.prepare(
-              'INSERT INTO query_logs (session_id, message, normalized_subject, intent) VALUES (?, ?, ?, ?)'
-            ).bind(sessionId, message.slice(0, 500), subject.slice(0, 120), intent).run();
-          } catch {}
+              'INSERT INTO query_logs (session_id, message_id, message, normalized_subject, intent, response_text, is_fallback, disambiguated) VALUES (?, ?, ?, ?, ?, ?, ?, ?)'
+            ).bind(
+              sessionId,
+              replyPayload.id,
+              message.slice(0, 500),
+              subject.slice(0, 120),
+              intent,
+              storedResponse,
+              isFallback,
+              disambiguated
+            ).run();
+          } catch {
+            // Backward-compatible fallback if migration 0003 is not yet applied
+            try {
+              await env.DB.prepare(
+                'INSERT INTO query_logs (session_id, message, normalized_subject, intent) VALUES (?, ?, ?, ?)'
+              ).bind(sessionId, message.slice(0, 500), subject.slice(0, 120), intent).run();
+            } catch {}
+          }
           if (intent === 'fallback') {
             await recordRadar(env, { query: message, matched: false, source: 'fallback', reason: 'unanswered' });
           }

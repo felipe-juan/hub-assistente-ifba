@@ -1,14 +1,23 @@
 CREATE TABLE IF NOT EXISTS query_logs (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   session_id TEXT,
+  message_id TEXT,
   message TEXT NOT NULL,
   normalized_subject TEXT NOT NULL,
   intent TEXT,
+  response_text TEXT,
+  is_fallback INTEGER NOT NULL DEFAULT 0,
+  disambiguated INTEGER NOT NULL DEFAULT 0,
+  feedback TEXT,
   created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ', 'now'))
 );
 
 CREATE INDEX IF NOT EXISTS idx_query_logs_created ON query_logs(created_at);
 CREATE INDEX IF NOT EXISTS idx_query_logs_subject ON query_logs(normalized_subject);
+CREATE INDEX IF NOT EXISTS idx_query_logs_fallback ON query_logs(is_fallback);
+CREATE INDEX IF NOT EXISTS idx_query_logs_disambiguated ON query_logs(disambiguated);
+CREATE INDEX IF NOT EXISTS idx_query_logs_feedback ON query_logs(feedback);
+CREATE INDEX IF NOT EXISTS idx_query_logs_message_id ON query_logs(message_id);
 
 CREATE TABLE IF NOT EXISTS feedback_logs (
   id INTEGER PRIMARY KEY AUTOINCREMENT,

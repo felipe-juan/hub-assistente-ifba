@@ -3564,7 +3564,11 @@
     "Projeto e Administração de Redes": [
       "PAR",
       "SISV65",
-      "SISV65 - 1288 - 2027.1"
+      "SISV65 - 1288 - 2027.1",
+      "Redes II",
+      "Redes 2",
+      "Redes de Computadores II",
+      "Redes de Computadores 2"
     ],
     "Qualidade de Software": [
       "QS",
@@ -4060,7 +4064,7 @@
       "exclude": [
         "\\b(?:optativa\\s+alem|atividades?\\s+complementares?|horas?\\s+complementares?|barema|caracterizacao\\s+de\\s+experiencia|aproveitamento\\s+profissional|convalidar\\s+estagio|coeficiente\\s+de\\s+aproveitamento)\\b"
       ],
-      "text": "**Aproveitamento de Estudos, Conhecimentos Prévios (ACP) e Transferência**\n\n**Avaliação de Conhecimentos Prévios — ACP (CONCAM Res. 004/2025)**\n- Permite dispensar disciplinas por experiência profissional ou formação anterior mediante comprovação documental (contrato na área, disciplina cursada em nível técnico/superior/pós etc.)\n- Avaliação de até **4 horas** por banca, com parecer em até **15 dias úteis**\n- Limites: até **10 componentes** no curso, sendo **1 pedido por semestre**\n- Prazos 2027 (até 25% do semestre): **31/03/2027** (2027.1) e **08/09/2027** (2027.2)\n- **Restrições:** não se aplica a Estágio, TCC/PFC nem ACEX; confira na lista oficial homologada pelo Colegiado quais disciplinas estão **aptas** e **inaptas** no BSI (na matriz 2024, por exemplo, BD I/II, ED, IA, PDS, Sistemas Distribuídos e Direito Cibernético são inaptas)\n- Acompanhamento: peça o número do processo ao Setor de Protocolo e consulte na **Pesquisa Pública do SEI**\n\n**Aproveitamento de Estudos de outra IES ou curso (CONSEPE Res. 23/2019, Art. 123–126)**\n- Pode ser solicitado em qualquer época via **Protocolo/CORES**\n- Documentos: **histórico autenticado** e programas/ementas assinados (programas dispensados se cursada no próprio IFBA)\n- Exige compatibilidade mínima de **75% da carga horária e do conteúdo**; a dispensa só vale após deferimento\n\n**Transferência e Portador de Diploma (Art. 39–47)**\n- Ingresso por edital específico, conforme disponibilidade de vagas\n- Transferência exige curso similar e mínimo de **3 semestres** ou **35% da carga horária** cursados com aprovação",
+      "text": "**Aproveitamento de Estudos, Conhecimentos Prévios (ACP) e Transferência**\n\n**Avaliação de Conhecimentos Prévios — ACP (CONCAM Res. 004/2025)**\n- Permite dispensar disciplinas por experiência profissional ou formação anterior mediante comprovação documental (contrato na área, disciplina cursada em nível técnico/superior/pós etc.)\n- Avaliação de até **4 horas** por banca, com parecer em até **15 dias úteis**\n- Limites: até **10 componentes** no curso, sendo **1 pedido por semestre**\n- Períodos 2027 (início das aulas até 25% do semestre): **01/03/2027 a 31/03/2027** (2027.1) e **09/08/2027 a 08/09/2027** (2027.2)\n- **Restrições:** não se aplica a Estágio, TCC/PFC nem ACEX; confira na lista oficial homologada pelo Colegiado quais disciplinas estão **aptas** e **inaptas** no BSI (na matriz 2024, por exemplo, BD I/II, ED, IA, PDS, Sistemas Distribuídos e Direito Cibernético são inaptas)\n- Acompanhamento: peça o número do processo ao Setor de Protocolo e consulte na **Pesquisa Pública do SEI**\n\n**Aproveitamento de Estudos de outra IES ou curso (CONSEPE Res. 23/2019, Art. 123–126)**\n- Pode ser solicitado em qualquer época via **Protocolo/CORES**\n- Documentos: **histórico autenticado** e programas/ementas assinados (programas dispensados se cursada no próprio IFBA)\n- Exige compatibilidade mínima de **75% da carga horária e do conteúdo**; a dispensa só vale após deferimento\n\n**Transferência e Portador de Diploma (Art. 39–47)**\n- Ingresso por edital específico, conforme disponibilidade de vagas\n- Transferência exige curso similar e mínimo de **3 semestres** ou **35% da carga horária** cursados com aprovação",
       "actions": [
         {
           "label": "Lista de disciplinas aptas ACP (PDF)",
@@ -5142,6 +5146,34 @@
       "source": {
         "title": "PPC BSI 2024 — IFBA Vitória da Conquista (PDF)",
         "url": "documents/01_ppc/ifba-vca_bsi_ppc_2024.pdf"
+      }
+    },
+    {
+      "id": "conectividade-offline-wifi",
+      "priority": 87,
+      "title": "Wi-Fi do Campus (eduroam) e Modo Offline do HUB",
+      "subject": "Wi-Fi eduroam e modo offline",
+      "patterns": [
+        "\\b(?:sem\\s+internet|sem\\s+conexao|sem\\s+sinal|internet\\s+caiu|wi\\s*fi\\s+caiu|campus\\s+sem\\s+internet|modo\\s+offline|funciona\\s+offline|usar\\s+offline|offline\\s+no\\s+hub|sem\\s+wi\\s*fi|sem\\s+eduroam)\\b"
+      ],
+      "text": "**Sem internet ou Wi-Fi no campus? Veja o que fazer:**\n\n**1. Conectar na rede Wi-Fi oficial (`eduroam`)**\n- Selecione a rede **`eduroam`** no campus\n- Faça login com seu e-mail institucional (`<sua_matricula>@ifba.edu.br`) e a senha do SUAP\n- Se a autenticação falhar, verifique se sua conta institucional está ativa ou abra chamado de suporte no SUAP\n\n**2. O que continua funcionando offline no HUB (PWA)**\n- **Horários 2027.1, professores e FAQ do Assistente** (motor local offline)\n- **Montador de Grade**, **Fluxogramas**, **Calendário 2027**, **Barema (ACC)**, **Protocolos** e **Média/Final/Faltas**\n- **Dica:** adicione o HUB à tela inicial do celular para abrir tudo mesmo sem sinal no campus — e na página inicial, digite `/runner` para jogar o **F-Runner** offline!",
+      "actions": [
+        {
+          "label": "Montador de Grade BSI (offline)",
+          "url": "apps/grade/"
+        },
+        {
+          "label": "Calendário Acadêmico 2027 (offline)",
+          "url": "apps/calendario/"
+        },
+        {
+          "label": "Fluxogramas Curriculares (offline)",
+          "url": "apps/fluxogramas/"
+        }
+      ],
+      "source": {
+        "title": "HUB SI — Modo Offline (PWA)",
+        "url": "offline.html"
       }
     }
   ],

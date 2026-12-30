@@ -159,15 +159,32 @@ def _exec_wrangler_sql(sql: str, db_name: str = "hub-assistente-db", remote: boo
 
 
 def fetch_rows_from_wrangler(db_name: str = "hub-assistente-db", remote: bool = True) -> list[dict[str, Any]]:
-    try:
-        raw_rows = _exec_wrangler_sql(QUERY_SQL, db_name=db_name, remote=remote)
-    except Exception:
-        legacy_sql = (
+    queries = (
+        QUERY_SQL,
+        (
             "SELECT id, created_at, message, response_text, intent, "
             "COALESCE(is_fallback, 0) AS is_fallback, COALESCE(disambiguated, 0) AS disambiguated, "
             "COALESCE(feedback, '') AS feedback FROM query_logs ORDER BY id DESC LIMIT 500;"
-        )
-        raw_rows = _exec_wrangler_sql(legacy_sql, db_name=db_name, remote=remote)
+        ),
+        (
+            "SELECT id, created_at, message, '' AS response_text, intent, "
+            "CASE WHEN intent = 'fallback' THEN 1 ELSE 0 END AS is_fallback, "
+            "CASE WHEN intent = 'disambiguation' THEN 1 ELSE 0 END AS disambiguated, "
+            "'' AS feedback, '' AS route, '' AS data_version "
+            "FROM query_logs ORDER BY id DESC LIMIT 500;"
+        ),
+    )
+    last_exc: Exception | None = None
+    raw_rows: list[dict[str, Any]] = []
+    for sql in queries:
+        try:
+            raw_rows = _exec_wrangler_sql(sql, db_name=db_name, remote=remote)
+            last_exc = None
+            break
+        except Exception as exc:
+            last_exc = exc
+    if last_exc is not None:
+        raise last_exc
     return [normalize_row(r) for r in raw_rows if isinstance(r, dict)]
 
 

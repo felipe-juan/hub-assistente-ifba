@@ -1898,62 +1898,108 @@ function searchCatalogAndDocs(query) {
   };
 }
 
-async function handlePopular(env, period, request = null) {
-  const clean = ['today', 'week', 'month'].includes(period) ? period : 'today';
-  const hours = clean === 'month' ? 24 * 30 : clean === 'week' ? 24 * 7 : 24;
-  const now = Date.now();
-  const startIso = new Date(now - hours * 3600_000).toISOString();
-  const prevStartIso = new Date(now - hours * 2 * 3600_000).toISOString();
+const POPULAR_WINDOWS = ['24h', '7d', '30d'];
+const POPULAR_PERIOD_TO_WINDOW = { today: '24h', '24h': '24h', week: '7d', '7d': '7d', month: '30d', '30d': '30d', all: 'all' };
+const POPULAR_WINDOW_TO_PERIOD = { '24h': 'today', '7d': 'week', '30d': 'month', all: 'all' };
 
-  if (!env?.DB) return json({ ok: true, period: clean, startIso, series: 'human_question_v2', items: [] }, 200, request);
+function emptyPopularWindows() {
+  return { '24h': [], '7d': [], '30d': [] };
+}
+
+function buildRollingPopularWindows(rows, limit = 5) {
+  const cap = Math.max(1, Math.min(5, Number(limit) || 5));
+  const buckets = emptyPopularWindows();
+  for (const row of rows || []) {
+    const subject = String(row?.subject || '').trim();
+    if (!subject || subject.length < 3) continue;
+    const c24 = Number(row.count_24h || 0);
+    const c7 = Number(row.count_7d || 0);
+    const c30 = Number(row.count_30d || 0);
+    if (c24 > 0) buckets['24h'].push({ subject, prompt: String(row.prompt_24h || row.prompt_7d || row.prompt_30d || subject).trim(), count: c24 });
+    if (c7 > 0) buckets['7d'].push({ subject, prompt: String(row.prompt_7d || row.prompt_30d || subject).trim(), count: c7 });
+    if (c30 > 0) buckets['30d'].push({ subject, prompt: String(row.prompt_30d || subject).trim(), count: c30 });
+  }
+  const sortItems = (list) => list
+    .sort((a, b) => b.count - a.count || a.subject.localeCompare(b.subject, 'pt-BR'))
+    .slice(0, cap);
+  return {
+    '24h': sortItems(buckets['24h']),
+    '7d': sortItems(buckets['7d']),
+    '30d': sortItems(buckets['30d'])
+  };
+}
+
+async function handlePopular(env, rawWindow = 'all', request = null, rawLimit = 5) {
+  const normalized = String(rawWindow || 'all').trim().toLowerCase();
+  const selectedWindow = POPULAR_PERIOD_TO_WINDOW[normalized] || 'all';
+  const cleanPeriod = POPULAR_WINDOW_TO_PERIOD[selectedWindow] || 'all';
+  const limit = Math.max(1, Math.min(5, Number(rawLimit) || 5));
+  const generatedAt = new Date().toISOString();
+  const fallbackPayload = {
+    ok: true,
+    mode: 'rolling',
+    window: selectedWindow,
+    period: cleanPeriod,
+    generatedAt,
+    series: 'human_question_v3',
+    windows: emptyPopularWindows(),
+    items: []
+  };
+
+  if (!env?.DB) return json(fallbackPayload, 200, request);
 
   try {
-    const popularFilter = `
-       AND COALESCE(intent, '') NOT IN ('fallback', 'greeting', 'clarification')
-       AND COALESCE(is_fallback, 0) = 0
+    const baseFilter = `
+       AND COALESCE(intent, '') NOT IN ('fallback', 'greeting', 'clarification', 'humor')
+       AND COALESCE(session_id, '') != ''
+       AND COALESCE(session_id, '') NOT LIKE 'anon%'
        AND COALESCE(session_id, '') NOT LIKE 'golden-%'
        AND COALESCE(session_id, '') NOT LIKE 'live-smo%'
        AND COALESCE(session_id, '') NOT LIKE 'verify-%'
-       AND LOWER(TRIM(normalized_subject)) NOT IN ('gay', 'teste', 'test', 'oi', 'ola')`;
-    let curr;
-    let prev;
+       AND COALESCE(session_id, '') NOT IN ('golden-live-smoke', 'live-smoke-check', 'verify-live-2027')
+       AND TRIM(COALESCE(normalized_subject, '')) != ''
+       AND LENGTH(TRIM(COALESCE(normalized_subject, ''))) >= 3
+       AND LOWER(TRIM(normalized_subject)) NOT IN ('gay', 'teste', 'test', 'oi', 'ola', 'olá', 'hi', 'hello', 'bom dia', 'boa tarde', 'boa noite', 'ok', 'obrigado', 'valeu', 'nada', 'ajuda', 'menu')`;
+    const rollingSelect = (extraFilter = '') => `
+      SELECT
+        TRIM(normalized_subject) AS subject,
+        MIN(CASE WHEN datetime(created_at) >= datetime('now', '-24 hours') THEN message END) AS prompt_24h,
+        MIN(CASE WHEN datetime(created_at) >= datetime('now', '-7 days') THEN message END) AS prompt_7d,
+        MIN(message) AS prompt_30d,
+        SUM(CASE WHEN datetime(created_at) >= datetime('now', '-24 hours') THEN 1 ELSE 0 END) AS count_24h,
+        SUM(CASE WHEN datetime(created_at) >= datetime('now', '-7 days') THEN 1 ELSE 0 END) AS count_7d,
+        COUNT(*) AS count_30d
+      FROM query_logs
+      WHERE created_at >= strftime('%Y-%m-%d', 'now', '-31 days')
+        AND datetime(created_at) >= datetime('now', '-30 days')
+        ${extraFilter}
+        ${baseFilter}
+      GROUP BY TRIM(normalized_subject)`;
+
+    let rows;
     try {
-      curr = await env.DB.prepare(
-        `SELECT normalized_subject AS subject, MIN(message) AS prompt, COUNT(*) AS count
-         FROM query_logs WHERE created_at >= ? ${popularFilter} GROUP BY normalized_subject ORDER BY count DESC LIMIT 8`
-      ).bind(startIso).all();
-      prev = await env.DB.prepare(
-        `SELECT normalized_subject AS subject, COUNT(*) AS count
-         FROM query_logs WHERE created_at >= ? AND created_at < ? ${popularFilter} GROUP BY normalized_subject`
-      ).bind(prevStartIso, startIso).all();
+      const res = await env.DB.prepare(rollingSelect('AND COALESCE(is_fallback, 0) = 0')).all();
+      rows = res?.results || [];
     } catch {
-      curr = await env.DB.prepare(
-        `SELECT normalized_subject AS subject, MIN(message) AS prompt, COUNT(*) AS count
-         FROM query_logs WHERE created_at >= ? AND COALESCE(intent, '') NOT IN ('fallback', 'greeting', 'clarification')
-         AND COALESCE(session_id, '') NOT LIKE 'golden-%' AND COALESCE(session_id, '') NOT LIKE 'live-smo%' AND COALESCE(session_id, '') NOT LIKE 'verify-%'
-         GROUP BY normalized_subject ORDER BY count DESC LIMIT 8`
-      ).bind(startIso).all();
-      prev = await env.DB.prepare(
-        `SELECT normalized_subject AS subject, COUNT(*) AS count
-         FROM query_logs WHERE created_at >= ? AND created_at < ? AND COALESCE(intent, '') NOT IN ('fallback', 'greeting', 'clarification')
-         GROUP BY normalized_subject`
-      ).bind(prevStartIso, startIso).all();
+      const res = await env.DB.prepare(rollingSelect('')).all();
+      rows = res?.results || [];
     }
 
-    const prevMap = new Map((prev.results || []).map((r) => [r.subject, Number(r.count || 0)]));
-    const items = (curr.results || []).map((r) => {
-      const count = Number(r.count || 0);
-      return {
-        subject: r.subject,
-        prompt: r.prompt || r.subject,
-        count,
-        trend: count - (prevMap.get(r.subject) || 0)
-      };
-    });
+    const windows = buildRollingPopularWindows(rows, limit);
+    const items = selectedWindow === 'all' ? windows['24h'] : (windows[selectedWindow] || []);
 
-    return json({ ok: true, period: clean, startIso, series: 'human_question_v2', items }, 200, request);
+    return json({
+      ok: true,
+      mode: 'rolling',
+      window: selectedWindow,
+      period: cleanPeriod,
+      generatedAt,
+      series: 'human_question_v3',
+      windows,
+      items
+    }, 200, request);
   } catch {
-    return json({ ok: true, period: clean, startIso, series: 'human_question_v2', items: [] }, 200, request);
+    return json(fallbackPayload, 200, request);
   }
 }
 
@@ -2229,7 +2275,9 @@ export default {
     }
 
     if (request.method === 'GET' && path.endsWith('/api/assistant/popular')) {
-      return handlePopular(env, url.searchParams.get('period') || 'today', request);
+      const rawWindow = url.searchParams.get('window') || url.searchParams.get('period') || 'all';
+      const rawLimit = url.searchParams.get('limit') || '5';
+      return handlePopular(env, rawWindow, request, rawLimit);
     }
 
     if (request.method === 'GET' && path.endsWith('/api/assistant/tccs')) {

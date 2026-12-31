@@ -3257,7 +3257,10 @@
       "algoritmos e programação",
       "algoritmos",
       "SISV53",
-      "SISV53 - 1288 - 2027.1"
+      "SISV53 - 1288 - 2027.1",
+      "Algoritmo",
+      "Lógica de Programação",
+      "Logica de Programacao"
     ],
     "Análise e Modelagem de Sistemas": [
       "AMS",
@@ -3334,7 +3337,13 @@
       "cálculo",
       "calculo",
       "MATV15",
-      "MATV15 - 1288 - 2027.1"
+      "MATV15 - 1288 - 2027.1",
+      "Cálculo I",
+      "Calculo I",
+      "Cálculo 1",
+      "Calculo 1",
+      "Calc 1",
+      "Calc I"
     ],
     "Complexidade de Algoritmos": [
       "CA",
@@ -3380,7 +3389,9 @@
       "eng software",
       "eng de software",
       "SISV20",
-      "SISV20 - 1288 - 2027.1"
+      "SISV20 - 1288 - 2027.1",
+      "EngSoft",
+      "Eng Soft"
     ],
     "Estágio Supervisionado": [
       "Estágio Curricular",
@@ -3392,7 +3403,10 @@
       "ED",
       "Estrutura de Dados",
       "SISV06",
-      "SISV06 - 1288 - 2027.1"
+      "SISV06 - 1288 - 2027.1",
+      "ED1",
+      "ED 1",
+      "Estrutura Dados"
     ],
     "Fundamentos de Sistemas de Informação": [
       "FSI",
@@ -3416,7 +3430,8 @@
     "Inteligência Artificial": [
       "IA",
       "SISV68",
-      "SISV68 - 1288 - 2027.1"
+      "SISV68 - 1288 - 2027.1",
+      "Inteligencia Artificial"
     ],
     "Interface Homem-Máquina": [
       "IHM",
@@ -3424,7 +3439,10 @@
       "Interface Homem Máquina",
       "Interface Homem Maquina",
       "SISV19",
-      "SISV19 - 1288 - 2027.1"
+      "SISV19 - 1288 - 2027.1",
+      "Interação Humano-Computador",
+      "Interacao Humano-Computador",
+      "Interação Humano-Máquina"
     ],
     "Introdução à Ciência da Computação": [
       "ICC",
@@ -3539,7 +3557,9 @@
       "programação mobile",
       "programacao mobile",
       "SISV73",
-      "SISV73 - 1288 - 2027.1"
+      "SISV73 - 1288 - 2027.1",
+      "App Mobile",
+      "Android"
     ],
     "Programação Web I": [
       "PW I",
@@ -3579,7 +3599,11 @@
       "RC",
       "Redes",
       "SISV78",
-      "SISV78 - 1288 - 2027.1"
+      "SISV78 - 1288 - 2027.1",
+      "Redes I",
+      "Redes 1",
+      "Redes de Computadores I",
+      "Redes de Computadores 1"
     ],
     "Segurança da Informação": [
       "SI",
@@ -3604,7 +3628,8 @@
     "Sistemas Operacionais": [
       "SO",
       "SISV07",
-      "SISV07 - 1288 - 2027.1"
+      "SISV07 - 1288 - 2027.1",
+      "Sist Operacionais"
     ],
     "Trabalho de Conclusão de Curso I": [
       "TCC I",
@@ -3614,7 +3639,10 @@
       "SISV34",
       "SUP42 - 1288 - 2027.1",
       "SISV34 - 246 - 2027.1",
-      "TCCI"
+      "TCCI",
+      "PFC I",
+      "PFC 1",
+      "PFC1"
     ],
     "Trabalho de Conclusão de Curso II": [
       "TCC II",
@@ -3622,7 +3650,17 @@
       "TCC2",
       "SISV35",
       "SISV35 - 246 - 2027.1",
-      "TCCII"
+      "TCCII",
+      "PFC II",
+      "PFC 2",
+      "PFC2"
+    ],
+    "Probabilidade e Estatística": [
+      "PE",
+      "Estatística",
+      "Estatistica",
+      "Probabilidade",
+      "Probabilidade e Estatistica"
     ]
   },
   "disciplineCodes": {
@@ -4498,6 +4536,42 @@
           "kind": "document"
         }
       ]
+    },
+    {
+      "id": "quebra-pre-requisito",
+      "priority": 92,
+      "title": "Quebra de Pré-requisito — BSI",
+      "subject": "Quebra de Pré-requisito",
+      "patterns": [
+        "\\b(?:quebra\\s+(?:de\\s+)?pre\\s*requisito|quebra\\s+(?:de\\s+)?requisito|sem\\s+pre\\s*requisito|cursar\\s+sem\\s+pre|dispensa\\s+de\\s+pre\\s*requisito)\\b"
+      ],
+      "exclude": [
+        "\\bmatricula\\b.*\\breajuste\\b"
+      ],
+      "text": "**Quebra de Pré-requisito — BSI (Art. 77 · CONSEPE Res. 23/2019)**\n\nÉ um pedido **excepcional** para cursar uma disciplina sem ter sido aprovado formalmente no pré-requisito, analisado pelo **Colegiado do BSI**.\n\n**Quando solicitar (janelas de reajuste 2027)**\n- **2027.1:** **15/03 a 16/03/2027** (reajustes de matrícula)\n- **2027.2:** **19/08 a 20/08/2027** (reajustes de matrícula)\n\n**Como pedir e o que anexar**\n- Gere o texto pronto no app **Protocolos** (atalho abaixo) e envie pelo **Formulário oficial de Protocolo / SEI** direcionado à Coordenação do BSI (`csi.vdc@ifba.edu.br`).\n- Anexe o **Histórico Escolar do SUAP** e uma **justificativa objetiva** (ex.: reprovação anterior com aproveitamento próximo, conhecimento prévio/experiência ou conclusão próxima do curso).\n- Confira antes no **Fluxograma** qual é o pré-requisito exato na sua matriz (PPC 2024 ou 2017).",
+      "actions": [
+        {
+          "label": "Abrir Protocolo: Quebra de Pré-requisito",
+          "url": "apps/protocolos/#quebra-requisito"
+        },
+        {
+          "label": "Conferir pré-requisitos no Fluxograma",
+          "url": "apps/fluxogramas/#sistemas-de-informacao/matriz-2024"
+        }
+      ],
+      "options": [
+        {
+          "id": "qpr-cal",
+          "label": "Ver datas de matrícula e reajuste 2027",
+          "value": "Quando abre a matrícula?",
+          "kind": "choice"
+        }
+      ],
+      "source": {
+        "title": "Resolução CONSEPE nº 23/2019 — Normas Acadêmicas (Art. 77)",
+        "url": "documents/05_normas_ifba/ifba_consepe_resolucao-023-2019_normas-academicas-ensino-superior.pdf",
+        "kind": "document"
+      }
     },
     {
       "id": "matricula-reajuste",

@@ -531,6 +531,7 @@ function isSafeDisciplineAliasMatch(qNorm, alias, { allowShortStandalone = false
   if (alias.length > 2) return true;
   if (alias === 'si' && /\b(?:curso\s+de\s+si|hub\s+si|bsi|si\s+ifba|si\s+vca)\b/.test(qNorm)) return false;
   if (alias === 'so' && /\bso\s+(?:quero|queria|preciso|precisa|tem|ha|na|no|para|pra|hoje|amanha|um|uma|que|se|o|a|os|as|nao|com|sem|pra)\b/.test(qNorm)) return false;
+  if (alias === 'pe' && (/\b(?:a\s+pe|pe\s+de)\b/.test(qNorm) || (/\bde\s+pe\b/.test(qNorm) && !/\b(?:horario|horarios|sala|salas|aula|aulas|professor|professora|prof|disciplina|materia|turma|pre\s+requisito|carga\s+horaria)\s+de\s+pe\b/.test(qNorm)))) return false;
   if (allowShortStandalone && qNorm === alias) return true;
   if (AMBIGUOUS_SHORT_DISCIPLINE_ALIASES.has(alias)) {
     return new RegExp(`(?:^|\\s)(?:horario|horarios|sala|salas|aula|aulas|professor|professora|prof|disciplina|materia|turma|pre\\s+requisito|carga\\s+horaria)\\s+(?:de\\s+|da\\s+|do\\s+)?${alias}(?:\\s|$)|(?:^|\\s)${alias}\\s+(?:horario|horarios|sala|salas|professor|aula|aulas)(?:\\s|$)`).test(qNorm);
@@ -583,7 +584,7 @@ function matchOptativasFromQuery(qNorm) {
   return [...letters].map((l) => `Optativa ${l}`);
 }
 
-const OPTATIVA_TITLE_NOTE = '\n\nℹ️ **Sobre o nome específico das optativas:** na prévia 2027.1 as turmas aparecem apenas como _Optativa A / C / D_; os títulos específicos são definidos pelo Colegiado do BSI (após consulta de oferta) antes da matrícula. Confira o catálogo oficial de optativas do PPC 2024 no app **Fluxogramas**.';
+const OPTATIVA_TITLE_NOTE = '\n\n**Sobre o nome específico das optativas:** na prévia 2027.1 as turmas aparecem apenas como _Optativa A / C / D_; os títulos específicos são definidos pelo Colegiado do BSI (após consulta de oferta) antes da matrícula. Confira o catálogo oficial de optativas do PPC 2024 no app **Fluxogramas**.';
 
 function isSubjectiveRankingQuery(qNorm) {
   return /\b(?:professor(?:es|as?)?|docentes?|materias?|disciplinas?|cadeiras?|aulas?)\b.*\b(?:mais\s+(?:dificil|dificeis|facil|faceis|puxad[oa]s?|pesad[oa]s?|chat[oa]s?|legais?|legal|boas?|bons?)|pior(?:es)?|melhor(?:es)?|carrasco|carrascos|reprova\s+mais)\b/.test(qNorm)
@@ -634,6 +635,7 @@ function buildScheduleClarification({ temporal = null, customIntro = '' } = {}) 
   if (temporal?.holiday) notes.push(`Feriado no Calendário 2027: **${temporal.holiday}**.`);
   if (temporal?.periodNote) notes.push(temporal.periodNote);
   notes.push('Para mostrar exatamente as suas aulas, informe o **semestre**, a **disciplina** ou o **professor(a)** — ou escolha um semestre abaixo:');
+  notes.push('_Dica:_ digite direto um docente ou disciplina (ex.: **"aula Allan"** ou **"Redes"**), ou salve sua grade no **Montador de Grade** para ver **Hoje** e **Amanhã** automaticamente em **Hoje no IFBA**.');
 
   const options = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => ({
     id: `sem-${n}`,
@@ -1048,7 +1050,45 @@ function searchSpecialShortcuts(query) {
         alt: 'GIF de humor sobre como passar em Cálculo',
         url: 'https://media1.tenor.com/m/BCrME2FPFTYAAAAd/d9luxe-cry.gif'
       },
+      components: [{
+        type: 'hub-actions',
+        title: 'Atalhos úteis para Cálculo',
+        actions: [
+          { id: 'calc-flux', label: 'Ver Fluxograma BSI', kind: 'open-url', url: 'apps/fluxogramas/#sistemas-de-informacao/matriz-2024' },
+          { id: 'calc-media', label: 'Calculadora Média e Final', kind: 'open-url', url: 'index.html#media-final' }
+        ]
+      }],
+      options: [
+        { id: 'calc-canais', label: 'Canais gratuitos de Cálculo', value: 'Onde estudar matemática básica e cálculo?', kind: 'choice' }
+      ],
       sources: [{ title: 'Repositório BSI 2.0 (Notion)', url: notionUrl, verified: true }],
+      clearsContext: true
+    };
+  }
+  if (/^(?:e\s+)?(?:(?:qual|quais)\s+(?:e\s+|seria\s+|serao\s+|sao\s+)?)?(?:o\s+|a\s+|os\s+|as\s+)?(?:nome|nomes|titulo|titulos)(?:\s+(?:real|reais|especifico|especificos|verdadeiro|verdadeiros|oficial|oficiais))?\s+(?:das?\s+)?optativas?(?:\s+(?:[a-d]|2027\s*1))?$/.test(qNorm)) {
+    return {
+      intent: 'faq',
+      cardId: 'optativas-nomes-colegiado',
+      subject: 'Nomes das Optativas 2027.1',
+      text: [
+        '**Nomes das disciplinas optativas (Optativas 2027.1)**',
+        '',
+        'Na planilha de prévia **2027.1**, as ofertas constam apenas como **Optativa A**, **Optativa C** e **Optativa D** — os títulos específicos ainda não foram divulgados nesta prévia e dependem da definição/consulta de oferta pelo **Colegiado do BSI** antes da matrícula.',
+        '',
+        'Você pode consultar todas as optativas previstas no PPC 2024 no PDF oficial abaixo ou falar com a Coordenação (`csi.vdc@ifba.edu.br`).'
+      ].join('\n'),
+      components: [{
+        type: 'hub-actions',
+        title: 'Optativas BSI',
+        actions: [
+          { id: 'opt-name-pdf', label: 'Matriz de Optativas 2024 (PDF)', kind: 'open-url', url: 'documents/02_matrizes_curriculares/ifba-vca_bsi_matriz-curricular_optativas_2024.pdf' },
+          { id: 'opt-name-flux', label: 'Abrir Fluxogramas BSI', kind: 'open-url', url: 'apps/fluxogramas/#sistemas-de-informacao/matriz-2024' }
+        ]
+      }],
+      sources: dedupeSources([
+        { title: 'Matriz Curricular de Optativas 2024 (PDF)', url: 'documents/02_matrizes_curriculares/ifba-vca_bsi_matriz-curricular_optativas_2024.pdf', kind: 'document' },
+        ...scheduleSources()
+      ], 2),
       clearsContext: true
     };
   }
@@ -1168,11 +1208,24 @@ function searchAcademic(query, nowMs = Date.now()) {
         text = `${text}\n\n${sectionHeading}\n\nNão encontrei aulas de **${pName}** em **${dayFilter}** em ${periodLabel}.${regular ? `\n\n**Turmas semanais de ${pName}**\n\n${regular}` : ''}`;
       }
     }
+    const profComponents = [{
+      type: 'hub-actions',
+      title: 'Ferramentas de horários',
+      actions: [{ id: 'prof-grade', label: 'Abrir Montador de Grade', kind: 'open-url', url: 'apps/grade/' }]
+    }];
+    const profOptions = wantsContactOnly
+      ? [{ id: 'prof-sched', label: 'Ver horários 2027.1', value: 'Quais horários nesta semana?', kind: 'choice' }]
+      : [
+          { id: 'prof-today', label: 'Ver aulas de hoje', value: 'Aulas de hoje', kind: 'choice' },
+          { id: 'prof-tomorrow', label: 'Ver aulas de amanhã', value: 'Aulas de amanhã', kind: 'choice' }
+        ];
     return {
       intent: 'professor',
       cardId: 'professor',
       subject: pName,
       text,
+      components: profComponents,
+      options: profOptions,
       sources: scheduleSources(),
       context: { kind: 'professor', professor: pName, lastProfessor: pName, title: pName }
     };
@@ -1198,6 +1251,9 @@ function searchAcademic(query, nowMs = Date.now()) {
             { id: 'opt-pdf', label: 'Matriz de Optativas 2024 (PDF)', kind: 'open-url', url: 'documents/02_matrizes_curriculares/ifba-vca_bsi_matriz-curricular_optativas_2024.pdf' }
           ]
         }],
+        options: [
+          { id: 'opt-real-names', label: 'Qual o nome real das optativas?', value: 'Qual o nome real das optativas?', kind: 'choice' }
+        ],
         sources: scheduleSources(),
         context: { kind: 'discipline', discipline: heading, lastDiscipline: matchedOptativas[0], isOptativa: true, title: heading }
       };
@@ -1223,6 +1279,26 @@ function searchAcademic(query, nowMs = Date.now()) {
       const redes2Note = matchedDisc === 'Projeto e Administração de Redes' && /\bredes\s*(?:ii|2)\b/i.test(qNorm)
         ? '_(No BSI, a sequência de Redes de Computadores é **Projeto e Administração de Redes** — `SISV65`, 5º semestre.)_\n\n'
         : '';
+      const discComponents = isOptativa
+        ? [{
+            type: 'hub-actions',
+            title: 'Optativas e Matriz',
+            actions: [
+              { id: 'opt-flux', label: 'Abrir Fluxogramas (PPC 2024)', kind: 'open-url', url: 'apps/fluxogramas/#sistemas-de-informacao/matriz-2024' },
+              { id: 'opt-pdf', label: 'Matriz de Optativas 2024 (PDF)', kind: 'open-url', url: 'documents/02_matrizes_curriculares/ifba-vca_bsi_matriz-curricular_optativas_2024.pdf' }
+            ]
+          }]
+        : [{
+            type: 'hub-actions',
+            title: 'Grade e Fluxograma',
+            actions: [
+              { id: 'disc-grade', label: 'Abrir Montador de Grade', kind: 'open-url', url: 'apps/grade/' },
+              { id: 'disc-flux', label: 'Abrir Fluxogramas', kind: 'open-url', url: 'apps/fluxogramas/#sistemas-de-informacao/matriz-2024' }
+            ]
+          }];
+      const discOptions = isOptativa
+        ? [{ id: 'opt-real-names', label: 'Qual o nome real das optativas?', value: 'Qual o nome real das optativas?', kind: 'choice' }]
+        : [{ id: 'disc-prereq', label: 'Ver pré-requisitos', value: 'E o pré-requisito?', kind: 'choice' }];
       const discRows = dayFilter ? allDiscRows.filter((s) => s.day === dayFilter) : allDiscRows;
       if (temporal?.isSunday || (dayFilter && !discRows.length)) {
         const regular = groupOfferRows(allDiscRows).slice(0, 16).map((s) => formatScheduleItem(s)).join('\n\n');
@@ -1234,6 +1310,8 @@ function searchAcademic(query, nowMs = Date.now()) {
           cardId: 'schedule-discipline',
           subject: matchedDisc,
           text: `**${matchedDisc} — ${periodLabel}**\n\n${redes2Note}${reason}\n\n${regular}${optNote}${prelimNote}`,
+          components: discComponents,
+          options: discOptions,
           sources: scheduleSources(),
           context: { kind: 'discipline', discipline: matchedDisc, lastDiscipline: matchedDisc, isOptativa, title: matchedDisc }
         };
@@ -1247,6 +1325,8 @@ function searchAcademic(query, nowMs = Date.now()) {
         cardId: 'schedule-discipline',
         subject: matchedDisc,
         text,
+        components: discComponents,
+        options: discOptions,
         sources: scheduleSources(),
         context: { kind: 'discipline', discipline: matchedDisc, lastDiscipline: matchedDisc, isOptativa, title: matchedDisc }
       };
@@ -1257,12 +1337,21 @@ function searchAcademic(query, nowMs = Date.now()) {
   if (semesterNum && /\b(?:horario|horarios|aula|aulas|disciplina|disciplinas|sala|salas|grade|semestre|sem|periodo|quadro|hoje|amanha|ontem|tem|quais)\b/.test(qNorm)) {
     const allSemRows = schedules.filter((s) => Number(s.semesterNumber) === semesterNum);
     if (allSemRows.length) {
+      const semComponents = [{
+        type: 'hub-actions',
+        title: 'Grade e Fluxograma',
+        actions: [
+          { id: 'sem-grade', label: 'Abrir Montador de Grade', kind: 'open-url', url: 'apps/grade/' },
+          { id: 'sem-flux', label: 'Abrir Fluxogramas', kind: 'open-url', url: 'apps/fluxogramas/#sistemas-de-informacao/matriz-2024' }
+        ]
+      }];
       if (temporal?.isSunday) {
         return {
           intent: 'schedule',
           cardId: 'schedule-semester',
           subject: `Horários ${semesterNum}º semestre`,
           text: `**${semesterNum}º semestre — Horários ${periodLabel}**\n\nNão há aulas regulares aos domingos.\n\n${groupOfferRows(allSemRows).slice(0, 20).map((s) => formatScheduleItem(s, { includeSemester: false })).join('\n\n')}${prelimNote}`,
+          components: semComponents,
           sources: scheduleSources(),
           context: { kind: 'semester', semester: semesterNum, title: `${semesterNum}º semestre` }
         };
@@ -1274,6 +1363,7 @@ function searchAcademic(query, nowMs = Date.now()) {
           cardId: 'schedule-semester',
           subject: `Aulas de ${dayFilter} — ${semesterNum}º semestre`,
           text: `**Aulas de ${dayFilter} — ${semesterNum}º semestre · ${periodLabel}**\n\nNão há aulas do **${semesterNum}º semestre** cadastradas para **${dayFilter}** nesta prévia.\n\nUse o botão abaixo para ver todas as turmas do ${semesterNum}º semestre.${prelimNote}`,
+          components: semComponents,
           options: [{ id: `all-sem-${semesterNum}`, label: `Ver semana completa do ${semesterNum}º semestre`, value: `Horários do ${semesterNum}º semestre 2027.1`, kind: 'choice' }],
           sources: scheduleSources(),
           context: { kind: 'semester', semester: semesterNum, title: `${semesterNum}º semestre` }
@@ -1285,11 +1375,16 @@ function searchAcademic(query, nowMs = Date.now()) {
         : `**${semesterNum}º semestre — Horários ${periodLabel}**`;
       const extra = [temporal?.holiday ? `Feriado no Calendário 2027: **${temporal.holiday}**.` : '', temporal?.periodNote || ''].filter(Boolean).join(' ');
       const blocks = rowsToShow.slice(0, 20).map((s) => formatScheduleItem(s, { includeSemester: false })).join('\n\n');
+      const semOptions = dayFilter
+        ? [{ id: `all-sem-${semesterNum}`, label: `Ver semana completa do ${semesterNum}º sem.`, value: `Horários do ${semesterNum}º semestre 2027.1`, kind: 'choice' }]
+        : [{ id: `sem-${semesterNum}-today`, label: `Aulas de hoje (${semesterNum}º sem.)`, value: `Aula hoje ${semesterNum}º semestre`, kind: 'choice' }];
       return {
         intent: 'schedule',
         cardId: 'schedule-semester',
         subject: `Horários ${semesterNum}º semestre`,
         text: `${heading}${extra ? `\n\n${extra}` : ''}\n\n${blocks}${prelimNote}`,
+        components: semComponents,
+        options: semOptions,
         sources: scheduleSources(),
         context: { kind: 'semester', semester: semesterNum, title: `${semesterNum}º semestre` }
       };
@@ -1737,8 +1832,8 @@ function resolveWithContext(query, priorContext, nowMs = Date.now()) {
     if (disc) return formatPrereqResponse(disc, { usedPrior: true });
   }
 
-  // Follow-up asking for the actual name/title of an active discipline/optativa or professor (e.g. "o nome?")
-  const isNameFollowUp = /^(?:e\s+)?(?:(?:qual|quais)\s+(?:e\s+|seria\s+|serao\s+|sao\s+)?)?(?:o\s+|a\s+|os\s+|as\s+)?(?:nome|nomes|titulo|titulos|ementa|assunto)(?:\s+(?:dela|delas|dele|disso|das\s+optativas?|da\s+disciplina))?$/.test(qNorm);
+  // Follow-up asking for the actual name/title of an active discipline/optativa or professor (e.g. "o nome?", "qual o nome real das optativas?")
+  const isNameFollowUp = /^(?:e\s+)?(?:(?:qual|quais)\s+(?:e\s+|seria\s+|serao\s+|sao\s+)?)?(?:o\s+|a\s+|os\s+|as\s+)?(?:nome|nomes|titulo|titulos|ementa|assunto)(?:\s+(?:real|reais|especifico|especificos|verdadeiro|verdadeiros|oficial|oficiais))?(?:\s+(?:dela|delas|dele|disso|das?\s+optativas?|da\s+disciplina))?$/.test(qNorm);
   if (isNameFollowUp) {
     const activeDisc = String(priorContext.discipline || priorContext.lastDiscipline || '').trim();
     const activeProf = String(priorContext.professor || priorContext.lastProfessor || '').trim();

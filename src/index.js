@@ -596,7 +596,7 @@ function isCalculusHumorQuery(qNorm) {
 }
 
 function isGreetingQuery(qNorm) {
-  return /^(?:oi|ola|bom\s+dia|boa\s+tarde|boa\s+noite|eae|e\s+ai|salve|hello|hi|tudo\s+bem|obrigado|obrigada|valeu|vlw|tchau|ate\s+mais|perfeito|beleza|blz|ok|certo|entendi|show|massa|legal)$/.test(qNorm);
+  return /^(?:oi|ola|bom\s+dia|boa\s+tarde|boa\s+noite|eae|e\s+ai|salve|hello|hi|tudo\s+bem|obrigado|obrigada|valeu|vlw|tchau|ate\s+mais|perfeito|beleza|blz|ok|okay|certo|entendi|show|massa|legal)$/.test(qNorm);
 }
 
 function isHelpOverviewQuery(qNorm) {
@@ -962,7 +962,7 @@ function searchTopicDisambiguationOrClass(query) {
 function searchSpecialShortcuts(query) {
   const qNorm = norm(query);
   if (isGreetingQuery(qNorm)) {
-    const isThanks = /^(?:obrigado|obrigada|valeu|vlw|perfeito|beleza|blz|ok|certo|entendi|show|massa|legal|tchau|ate\s+mais)$/.test(qNorm);
+    const isThanks = /^(?:obrigado|obrigada|valeu|vlw|perfeito|beleza|blz|ok|okay|certo|entendi|show|massa|legal|tchau|ate\s+mais)$/.test(qNorm);
     return {
       intent: 'greeting',
       cardId: 'greeting',
@@ -1793,6 +1793,30 @@ function resolveWithContext(query, priorContext, nowMs = Date.now()) {
     }
   }
 
+  const turnAge = Number(priorContext.turnAge || 0);
+  if (turnAge >= 2) return null;
+  const nextAge = turnAge + 1;
+
+  // Follow-up asking for prerequisites of active discipline (e.g. "e o pré-requisito?")
+  const isPrereqFollowUp = /^(?:e\s+)?(?:(?:qual|quais|tem|ha|existe|existem|precisa(?:\s+de)?)\s+)?(?:o\s+|os\s+|a\s+|as\s+|de\s+)?pre\s+requisitos?(?:\s+(?:dela|dele|disso|dessa(?:\s+disciplina|\s+materia)?))?$/.test(qNorm);
+  if (isPrereqFollowUp) {
+    const activeDisc = String(priorContext.discipline || priorContext.lastDiscipline || '').trim();
+    if (activeDisc) {
+      const res = formatPrereqResponse(activeDisc, { usedPrior: true });
+      if (res) return { ...res, context: { ...(res.context || {}), usedPrior: true, turnAge: nextAge } };
+    }
+  }
+
+  // Follow-up asking for deadline or how-to on active topic (e.g. "qual o prazo?", "como pedir?")
+  const isDeadlineOrHow = /^(?:e\s+)?(?:(?:qual|quais|quando)\s+(?:e\s+|sao\s+|fica\s+)?)?(?:o\s+|os\s+)?(?:prazo|prazos|data|datas|limite|ate\s+quando|quando\s+termina|como\s+(?:pedir|solicitar|fazer|abrir|protocolar)|onde\s+(?:pedir|solicitar|abrir|protocolar))(?:\s+(?:disso|dela|dele))?$/.test(qNorm);
+  if (isDeadlineOrHow) {
+    const topic = String(priorContext.topic || priorContext.title || priorContext.discipline || '').trim();
+    if (topic) {
+      const res = searchCalendar(`${qNorm} ${topic}`) || searchFaqGuides(`${qNorm} ${topic}`);
+      if (res) return { ...res, context: { ...(res.context || priorContext), usedPrior: true, turnAge: nextAge } };
+    }
+  }
+
   // Active professor/discipline/semester concise follow-up (e.g. "e o email?", "qual a sala?", "e amanhã?")
   const isFollowUp = /^(?:e\s+)?(?:(?:qual|quais)\s+)?(?:o\s+|a\s+|os\s+|as\s+)?(?:sala|salas|horario|horarios|email|e\s+mail|contato|professor|professora|hoje|amanha|segunda|terca|quarta|quinta|sexta|sabado|domingo)\b/.test(qNorm);
   if (isFollowUp) {
@@ -1801,13 +1825,13 @@ function resolveWithContext(query, priorContext, nowMs = Date.now()) {
     const activeSem = Number(priorContext.semester || 0);
     if (activeProf) {
       const res = searchAcademic(`${qNorm} professor ${activeProf}`, nowMs);
-      if (res) return { ...res, context: { ...(res.context || {}), usedPrior: true } };
+      if (res) return { ...res, context: { ...(res.context || {}), usedPrior: true, turnAge: nextAge } };
     } else if (activeDisc) {
       const res = searchAcademic(`${qNorm} ${activeDisc}`, nowMs);
-      if (res) return { ...res, context: { ...(res.context || {}), usedPrior: true } };
+      if (res) return { ...res, context: { ...(res.context || {}), usedPrior: true, turnAge: nextAge } };
     } else if (activeSem) {
       const res = searchAcademic(`${qNorm} ${activeSem}o semestre`, nowMs);
-      if (res) return { ...res, context: { ...(res.context || {}), usedPrior: true } };
+      if (res) return { ...res, context: { ...(res.context || {}), usedPrior: true, turnAge: nextAge } };
     }
   }
 
